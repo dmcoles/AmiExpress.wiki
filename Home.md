@@ -5,7 +5,7 @@ All Rights Reserved
 @Remark AmigaGuide database for the /X Documentation
 
 @node MAIN "/X Documentation (c)1993-94 L.Speed Technologies Inc.(August 02 1994, 01:06:01)"
-#            .: C O N T E N T S  O F  D O C U M E N T A T I O N :.
+###            .: C O N T E N T S  O F  D O C U M E N T A T I O N :.
 
     @{" Introduction                 " Link Cap01}    @{" Copyrights Information       " Link Cap02}
     @{" Requirements                 " Link Cap03}    @{" Installation of AmiExpress   " Link Cap04}
