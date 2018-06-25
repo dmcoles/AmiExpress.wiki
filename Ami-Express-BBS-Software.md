@@ -1,8 +1,8 @@
-Copyright (c) 1993-94  LightSpeed Technologies Inc.
-All Rights Reserved
+Copyright (c) 1993-94  LightSpeed Technologies Inc. All Rights Reserved
 
- /X Documentation (c)1993-94 L.Speed Technologies Inc.(August 02 1994, 01:06:01)
-            .: C O N T E N T S  O F  D O C U M E N T A T I O N :.
+# Complete Run-Thru Docs for AmiExpress Professional v4.0
+
+.: C O N T E N T S  O F  D O C U M E N T A T I O N :.
 
 * [[Introduction|introduction]]
 * [[Copyright Information|Copyright Information]]
@@ -23,9 +23,8 @@ All Rights Reserved
 * [[Trouble Shooting|Troubleshooting]]
 * [[Future planned Enhancements|Future Improvements]]
 
-          --------------------------------------------------------
-          Complete Run-Thru Docs for AmiExpress Professional v4.0
-          --------------------------------------------------------
+ /X Documentation (c)1993-94 L.Speed Technologies Inc.(August 02 1994, 01:06:01)
+
   Original 3.36 Documentation written by Jens Langner (/X DocWriter).
   Original 4.0  Documentation written by The Outlaw (Andy)
   Copyright (c) 1993-94 LightSpeed Technologies Inc.  All Rights Reserved.
