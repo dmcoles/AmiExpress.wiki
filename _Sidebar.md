@@ -2,3 +2,4 @@
 * [[Introduction|Introduction]]
 * [[Copyright Information|Copyright Information]]
 * [[Requirements|Requirements]]
+* [[Installation|Installation]]
