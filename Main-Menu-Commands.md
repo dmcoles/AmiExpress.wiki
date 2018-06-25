@@ -161,23 +161,7 @@ This Command is exactly the same as the normal User Text View command, and has t
 
 These commands are explained in detail. All the commands here can be chosen in the ACCESS ICONS for EXPRESS.
 
-    @{" [<][>].....Fast Conf.joining " Link Cap100201}    @{" [ A ].......Alter File Flags " Link Cap100202}
-    @{" [ B ]......Bulletins reading " Link Cap100203}    @{" [ C ].......Comment to Sysop " Link Cap100204}
-    @{" [ D ].......Download File(s) " Link Cap100205}    @{" [ E ]..........Enter Message " Link Cap100206}
-    @{" [ F ]..........File Listings " Link Cap100207}    @{" [ FS ]......Full Status View " Link Cap100208}
-    @{" [ G ]........GoodBye(LOGOFF) " Link Cap100209}    @{" [ H ]..............Help Page " Link Cap100210}
-    @{" [ J ]........Join Conference " Link Cap100211}    @{" [ M ]......(COLOR/MONO) Mode " Link Cap100212}
-    @{" [ RZ].....Zmodem Upload      " Link Cap100213}    @{" [ ^ ]..Extended Help Command " Link Cap100214}
-    @{" [ N ]...New Files Since Date " Link Cap100215}    @{" [ O ]..........Operator Page " Link Cap100216}
-    @{" [ Q ].............Quiet Node " Link Cap100217}    @{" [ R ]..............Read Mail " Link Cap100218}
-    @{" [ RL ]...............ReLogon " Link Cap100219}    @{" [ S ].Status of On-Line User " Link Cap100220}
-    @{" [ T ]...................Time " Link Cap100221}    @{" [ U ].........Upload File(s) " Link Cap100222}
-    @{" [ V ].......View a Text File " Link Cap100223}    @{" [ W ]..Write User Parameters " Link Cap100224}
-    @{" [ WHO ].....Node Information " Link Cap100225}    @{" [ X ].....Expert Mode Toggle " Link Cap100226}
-    @{" [ Z ]......Zippy Text Search " Link Cap100227}    @{" [ ZOOM ].........Zoo Mailing " Link Cap100228}
-    @{" [ CF ].Set Conference Config " Link Cap100229}    @{" [ VO ]..........Voting Booth " Link Cap100230}
-
-  [ < ] - Joining Conference Up&Down:
+  [ < ] - Joining Conference Up & Down:
   [ > ]
 
     These two commands allows the user to join conferences by only using
