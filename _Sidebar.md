@@ -8,7 +8,7 @@
   * [[All ToolTypes Information|ToolTypes]]
   * [[The Standard Documentation|Standard Documentation]]
   * [[Programlogic of AmiExpress|Program Logic]]
-  * [[MainMenu Commands of /X|Main Menu Commands]]
+  * [[MainMenu Commands|Main Menu Commands]]
   * [[AmiExpress HOST Addresses|Host Addresses]]
   * [[MCI imbedded ControlSequence|Mci Control Sequences]]
   * [[Notable Features|Notable Features]]
