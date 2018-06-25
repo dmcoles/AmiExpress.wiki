@@ -2,7 +2,9 @@ Copyright (c) 1993-94  LightSpeed Technologies Inc. All Rights Reserved
 
 Complete Run-Thru Docs for AmiExpress Professional v4.0
 
-### Contents of documentation
+### Ami-Express BBS Software Documentation
+
+#### Contents of documentation
 
 * [[Introduction|introduction]]
 * [[Copyright Information|Copyright Information]]
