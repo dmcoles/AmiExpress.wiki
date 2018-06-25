@@ -1,1 +1,1 @@
-[Home|Home]
+[Main Page|Ami-Express-BBS-Software]
