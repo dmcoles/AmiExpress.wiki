@@ -16,15 +16,15 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * * [Module.INFO](#moduleinfo)
 * * [NodexCmd.INFO](#nodexcmdinfo)
 * * * [Module.INFO](#moduleinfo)
-
 * [COMPUTERLIST.INFO](#computerlistinfo)
 * [\<CONF\>.INFO](#confinfo)
 * [CONFCONFIG.INFO](#confconfiginfo)
 * [DRIVES.INFO](#drivesinfo)
 * [FCHECK\<Directory\>](#fcheckdir)
+* * [\<extension\>.INFO](#extensioninfo)
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
 * [NODE(x)\<Directory\>](#nodedir)
-* [NODE(x).INFO](#nodeinfo)
+* [NODE(x).INFO](#nodexinfo-1)
 * [PROTOCOLS\<Directory\>](#protocolsdir)
 * [SCREENTYPES.INFO](#screentypesinfo)
 * [STORAGE\<Directory\>](#storagedir)
@@ -208,3 +208,135 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
  | STACK= \<numb\>        | tells /X the stacksize to use when launching this module. Default is 4096. |
  | TYPE= \<XIM \| AIM \| TIM \| IIM \| SIM \| MCI \> | tells /X which type of module it is to support:<BR>XIM = /X Standard Module<BR>AIM = Arexx Module (requires REXXDOOR in BBS:Utils directory)<BR>TIM = Traditional BBS Module (requires PARADOOR in the BBS:Utils directory)<BR>IIM = NO INTERFACE | This type of Module will SPAWN the specified MODULE and not wait on it to finish.<BR>SIM = Script BBS Module - This type will execute any normal BatchScript.<BR>MCI = MCI Commanding.|
 |  TRAPON               | This makes LOGON Output go to a Log for Error Checking.|
+
+### COMPUTERLIST.INFO
+This ICON tooltypes specifies the ComputerTypes which the Users can select.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  COMPUTER.NUM=\<numb\>   | Specifies the total number of ComputerTypes you have in your BBS System.|
+|  COMPUTER.\<numb\>=\<name\> | Specifies the Computer Description the users can choose from there own USERDATA.|
+
+### \<CONF\>.INFO
+This Icon will specify some information about how to install the Conference. <CONF> = ConfName
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  CONFDB_SHARED=\<confnum\> | This tooltype allows you to tell a conference to use another conference's CONF.DB file for storing and retrieving user's file credits, and ratios. NOTE: ACS.CONFERENCE_ACCOUNTING is needed for this to take effect. |
+|  CUSTOM             | This will tell express that THIS conference is using AmiX-Net Mail.|
+|  DLPATH.\<numb\>=\<str\>| Required for all conferences which allow downloads and file viewing. Specifies the directory of files available for downloading. <numb> is the number occurrence of the DLPATH tooltype. If the download path is a directory then the directory name in tooltype must have a trailing '/'.|
+|  FREEDOWNLOADS      | Tell /X that the current conference allows free downloads.|
+|  FORWARDMAIL=\<str\> | Redirects Comments to the SYSOP to another user.|
+|  FORCE_NEWSCAN      | This will force your users to have a New Mail scan whether they have selected it or not.|
+|  INTERNETNAME       | This will tell Express what INTERNETNAME to use for the current conference mail. If this tooltype is not set, then express will default to login name. This is optional.|
+|  MENU_PROMPT=       | This tooltype lets you specify the MenuPrompt to use in this Conference.|
+|  NDIRS=\<numb\>      | Required for all conferences which allow file transfers. Specifies the number of file catalogs for the conference.|
+|  NO_NEWSCAN         | This will Force No New Mail scan whether a users has turned it off or not.|
+|  REALNAME           | This will turn on the realname option in the current conference. This is optional.|
+|  SHOW_NEW_FILES     | If used in the CONF icon, will act like the above force command for messages. IE: Force your users to get a new file scan whether they have chosen it or not.|
+|  ULPATH.\<numb\>=\<str\>| Specifies an overflow directory for uploads to goto, this is useful in instances where the default upload directory does not room for anymore files. \<numb\> is the nth occurrence of the ULPATH tooltype. If the upload path is a directory then the directory name in the tooltype must have a trailing '/'.|
+
+### CONFCONFIG.INFO
+This ICON is required to be in the BBS directory This defines your conferences.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  NCONFS=\<numb\>     | tells /X the number of conferences your BBS has. |
+|  NAME.\<numb>=<name\> | tells /X the name of your conferences.|
+|  LOCATION.\<numb\>=   | tells /X the location of conference (DIR). |
+|  RELATIVE_CONFERENCES | tells /X to only show user accessible confs VS. showing all conferences on the system.|
+
+### DRIVES.INFO
+This ICON should be placed in the BBS: Directory Here you place in your Upload directories.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  DRIVE.\<numb\>=\<name\>| tells /X which drives to use in determining free space for uploads. IE: <BR>DRIVE.1=DH0: <BR>DRIVE.2=DH1:|
+
+### FCHECK.INFO
+This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
+
+ABOUT: This directory will contain Checker definitions for AmiExpress.
+
+The following list are ICONS which should be placed in this directory:
+* [\<extension\>.INFO](#extensioninfo)
+
+### EXTENSION.INFO
+These ICONS are used for the FCHECK in Express and should be placed in the directory BBS:FCHECK <EXT> = The Extension of Files like "DMS", "WRP" & "LHA"
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  CHECKER=\<comp.Path\>  | Specifies the complete Path to the FileChecker you want to have for the extension.|
+|  ERROR.\<numb\>=\<name\>  | Specifies the Error Message if a file is corrupt and have to move to the Hold Directory. You can specify unlimited Error Messages by changing the \<numb\>.|
+|  OPTIONS=\<options\>    | Specifies the option you want to start with the FileChecker. This Will be put after the executing of FileChecker.|
+|  PRIORITY=\<numb\>      | Here you can specify the Taskpriority on which the FileChecker will be run.|
+|  SCRIPT=\<script path\> | This will tell express to run that script after it finishes testing the file. Once that is finished then express will go ahead and move the file to where ever.<BR>NOTE: express will pass the file name as the first command line argument to the SCRIPT.|
+|  STACK=\<numb\>         | Here you can specify the Stack which you want to have for the checker.|
+
+### NAMESNOTALLOWED.INFO
+This ICON tooltype specifies UserNames you don`t want to use in your BBS System. In this tooltype Names like: ALL,EALL,SYSOP should be there, to prevent user to log in the BBS with these Names This ICON should be placed in the BBS: directory.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| NAME.\<numb\>=        | Specifies the Name you want to prevent to be used in your BBS System.|
+
+### NODE(x).INFO
+This Icon will specify some information about how to install the Node in AmiExpress (x) = Nodenumber
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| CALLERS_LOG        | tells /X to record all events to a file called CallersLog in the node directory.|
+|  CAPITOL_FILES      | tells /X to make all upload files names UPPER_CASE letters.|
+|  CHAT_ON            | tells /X that the node should have the CHAT FLAG ON, when the node is started.|
+|  COPYBUFFER= \<numb\> | this allows you to specify the maximum amount of memory that you wish express to use when copying files from one partition to another. If you do not specify this, then express will try and allocate memory enough to copy the file with 1 WRITE. Of course,if there is not enough memory, it will decrement by 8Kblocks, until it can copy it, regardless of the COPYBUFFER. ie: <BR>COPYBUFFER=100000<BR> ^---------100K copy buffer|
+|  CONF_DB=\<string\>   | This tooltype will specify the filename (not filepath) to use when loading msgbase pointers for a given node. The default is CONF.DB|
+|  DEBUG_LOG          | This turns on the DEBUGGING Log for Express|
+|  DEF_SCREENS        |DEF_SCREENS tells AmiExpress to use non security screens before looking for security screens. ie:<BR>           BULL30.TXT<BR>             BULL.TXT<BR>In the above case, express would start it's search for screens with BULL.TXT, this can be a considerable time savings if the majority of your screens are not security oriented. Under this scheme, BULL0.TXT is now a valid security designator. AmiExpress searches for security oriented text in increments of 5 based on the user's password. So if a user has an access level of 255, and there is only a BULL30.TXT, then express would have to check for the existence of 88 screens prior to locking in on BULL30.TXT. By default express does this now. We are just saying, if if you do not have security text or most of your texts aren't security oriented, then we recommend using the DEF_SCREENS.<BR> NOTE: if you use the DEF_SCREENS option, but you have security oriented menus to display, then instead of having:<BR>         BULL30.TXT<BR>       BULL.TXT<BR>use:<BR>        BULL30.TXT<BR>        BULL0.TXT<BR>and simply do not have a BULL.TXT for that bulletin.|
+|  DISABLE_QUICK_LOGONS | Allows you to prevent a user from using the skipping of the Logon/off texts in your BBS.|
+|  DOOR_LOG           | tells /X to record the start and end time for Module use.|
+|  EXPFONT=           | tells Express what font you would like to have. IE: EXPFONT=cleanibm.font|
+|  FILESNOTALLOWED=\<pathname\> | \<pathname\> is a full path and file name to a ASCII file which lists filenames you do not wish uploaded to your system.|
+|  FREE_RESUMING      | This tells Express to allow the FREE RESUMING of uploaded files for ALL Users in the BBS.|
+|  HDTRANSBUFFER= \<buffers\> | HDTRANSBUFFER allows you to change the buffer size from serial to HardDisk. This option is a better alternative than using a RAMPEN because it works on a file by file basis, whereas the RAMPEN method has to wait until all uploads are complete. You may specify as many buffers as you like. The number of buffers default to 8 if this tooltype is not used. Here is a formula for determining how much memory will be allocated for transfers when the node is started:<BR>((buffers+2)*1024)*2<BR>^--- This is required due tothe double buffering. ie:<BR>HDTRANSBUFFER=20 would require 45,056 bytes of memory<BR>1. ((20+2)*1024)*2<BR>2. (22*1024)*2<BR>3. (22528)*2<BR>4. 45056|
+|  IDLENODE           | tells ACP not to start the node and wait for click.|
+|  KEEP_UPLOAD_CREDIT= \<numb\> | specifies the user which upload credit will be kept if he downloaded something. Can have 1 of 2 values '0' or '1'. There meaning is as follows:<BR>'0' = Do not penalize a user 'time' for uploads.<BR>'1' = Do not penalize a user 'time' for uploads and give them an additional %50 time increase to the remaining time on-line.|
+|  MAX_MSG_QUE        | this allows you to specify the maximum number of messages (olm/chat) that can be queued to that node. Anything that is sent after the maximum will be ignored. If this tooltype is not specified then express defaults to 5.|
+|  NAME_PROMPT=       | This tooltype lets you specify the prompt to use for the LOGON procedure.|
+|  NEWUSER_PASSWORD=  | tells ACP that a user is required to enter the specified password prior to join as a new user.|
+|  NODESTART=         | tells ACP where Express is located to start node.|
+|  NO_TIMEOUT         | tells /X to disable the keyboard TIMEOUT option.|
+|  NO_MCI_MSG         | tells /X to disable the ability to use MCI commands in the message base.|
+|  NO_WILDCARD_EXPANSION|This tells Express to not allow the using of WILDCARD expansions (*) in the specified NODE.|
+|  PRIORITY= \<numb\>   | tells ACP the priority for this Node in respects to the system.|
+|  PHONECHECK         | If this tooltype is activated, express will ask for the 4 last digits of the specified user phonenumber at every LOGON.|
+|  PLAYPEN= \<dir\>     | tells ACP that this node is going to use a SYSOP directory for initial uploads to go into. !! USING RAM: FOR THIS IS HIGHLY DISCOURAGED !! You must create this directory for running.|
+|  QUIETNODE          | tells ACP to make this node quiet to the WHO command, and some 3rd party modules.|
+|  RAMWORK            | This tells the Node not to check for FREE SPACE like when wanting to use RAM: for Playpen.|
+|  RINGCOUNT=\<rings\>  | This tooltype will instruct the node, to what the specified number of rings to come across the modem sequentially before answering the modem.|
+|  RIPSCRIPT=\<numb\>   | This tooltype will tell the node to enable RIP cabability. This is a new graphics term language. The number is in 10th's of a second. If you do not specify a number express will default to 10. What this does is delay the login sequence, so express can determine if the term calling has RIP capability.|
+|  REMOTE_PASSWORD=   | tells ACP that a user is required to enter the specified password prior to gaining access to SHELL.|
+|  SCREENS=\<location\> | This will tell express to use one common area for locating .TXT files, if you use this option for conferences, then you will need to have a bulletins drawer in that directory as well so the bulletins can be found.|
+|  SCREENPENS         | this tooltype is primarily there for testing the color configurations of the upload file requestor and overall screen color appearances, It is hard to explain how this works, but we have 12 color pens we can configure that make up the look of the screen, the SYSOP can define what those 12 colors will be, so here is an example:<BR>SCREENPENS=101010110110<BR><BR>0 = BLACK<BR>1 = WHITE<<BR>2 = GREEN<BR>3 = YELLOW<BR>4 = BLUE<BR>5 = MAGENTA<BR>6 = CYAN<BR>7 = RED<BR><BR>Now for a 1 bitplane screen (2 colors) you will use only 1 and 0, so you experiment with this, and see what you can come up with.|
+|  SENTBY_FILES       | tells /X that you wish to have user`s handle placed at the end of his/her files descriptions.|
+|  STEALTH_MODE       | This will have express ask for the system password before the connect message and BBS name.|
+|  START_LOG          | tells /X to record the start & end times of the NODE.|
+|  SYSTEM_PASSWORD=   | tells ACP that this node is going to require users to enter a password before allowing access to the system.|
+|  SYS_PWRD_PROMPT=   | This tooltype lets you specify the prompt to use for the system password prompt. default is \>:|
+|  SYSOP_CHAT_COLOR=  | tells /X which ANSI color to use when display the SYSOPS Chat. (Range 31-37)|
+|  TRAPDOOR           | tells ACP that this node is going to run Express indirectly via another program. If this option is used then you should specify the program to be run externally in the NODESTART= tooltype.|
+|  TRAP_SERIAL        | This will Trap the A2232 Error Messages|
+|  UD_LOG             | tells /X to record all uploads & downloads to a file called UDLOG in the node directory.|
+|  USER_CHAT_COLOR=   | tells /X which ANSI color to use when displaying the User`s Chat. (Range 31-37)|
+|  USERDATA_NAME=\<path\>|This lets you specify an alternate location for USERDATA.|
+|  USERKEYS_NAME=\<path\>|This lets you specify an alternate location for your USERKEYS.|
+|  USERMISC_NAME=\<path\>|This lets you specify an alternate location for your USER.MISC.|
+|  USERNUMBER_LOGIN   | tells acp to allow a user to login with his account number instead of his name/handle.|
+|  VIEW_PASSWORD      | This tooltype will allow you to see what users are typing in for there passwords and new user passwords.|
+
+### SCREENTYPES.INFO
+This ICON should be placed in the BBS: Directory Here you can put in information for different ScreenTypes like different languages.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| TYPE.\<numb\>=\<EXT\>  | This specifies the Extension for the ScreenTypes like "TXT","GER" & "ENG". you can make your own.|
+|  TITLE.\<numb\>=\<name\>|This specifies the name of the ScreenTypes you want to have like "AMIGA ANSI","GERMAN" & "ENGLISH". You can specify your own Title.|
