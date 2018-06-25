@@ -1,103 +1,116 @@
+Any text file may contain imbedded control sequences which will send out variable text or cause certain things to happen.
 
-  Any text file may contain imbedded control sequences which will send out
-  variable text or cause certain things to happen.
+#### MCI - Introducer:
+~ This is the MCI introducer, this must be at the beginning of each text file by itself in order for Express to switch to the MCI interpreter for displaying the text file.
 
-  MCI - Introducer:
-  ~~~~~~~~~~~~~~~~
-  ~ This is the MCI introducer, this must be at the beginning of
-    each text file by itself in order for Express to switch to the MCI
-    interpreter for displaying the text file.
-
-  MCI - User Specification:
-  ~~~~~~~~~~~~~~~~~~~~~~~~
+#### MCI - User Specification:
 
   ~N       User Name
+
   ~IN      User Internet Name
+
   ~RN      User Realname
+
   ~UL      User Location
+
   ~P       User Password
+
   ~#       User Phone
+
   ~TC      Total User Calls
+
   ~LC      User Last Call to the system
+
   ~M       User Message Posted
+
   ~A       User Access Level
+
   ~S       User Slot Number
+
   ~CA      User Conf. Access    **** NOTE CHANGED FROM X ****
+
   ~BR      User BaudRate
+
   ~HW      User Computer Equipment
+
   ~TL      User Initial Time Limit at logon in Minutes
+
   ~TR      User Number of Mins Remaining today
+
   ~UB      User Bytes Uploaded
+
   ~DB      User Bytes Downloaded
+
   ~FU      User Files Uploaded
+
   ~FD      User Files Downloaded
+
   ~BD      User Byte Download Limit
+
   ~LG      User Logged On-Node
+
   ~DX      Change the MCI command terminator.
            i.e.: ~D.| will change the '|' to '.'
 
 
   ~OD      Online Since Date
+
   ~OT      Online Since Time
+
   ~CX      Change foreground ansi color to anything from 0-f.
+
   ~BX      Change background ansi color to anything from 0-f.
+
   ~H       Back Space
+
   ~Q       Change to default ANSI mode.
+
   ~F       Clear Screen.
+
   ~Nx      Newlines where x is the number of them you would like
-  ~~       This indicates you wish the ~ symbol to appear, you can
-           have as many of them as you like after the first ~ to display
-           them (NOTE: no ',' on this command)
+
+  ~~       This indicates you wish the ~ symbol to appear, you can have as many of them as you like after the first ~ to display them (NOTE: no ',' on this command)
+
   ~xN      Goto X position on screen. ie: ~x10
+
   ~yN      Goto Y position on screen. ie: ~y10
 
-  NOTE: The above commands allow you to specify a width identifier before
-  ~~~~  the action test.. ie:
+NOTE: The above commands allow you to specify a width identifier before the action test.. ie:
         ~10N would only display the first 10 letters of the username.
 
-  MCI - System Specification:
-  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#### MCI - System Specification:
 
   ~SC     System Total calls
+
   ~CT     Show current Time
+
   ~DT     Show current Date
 
-  MCI - Extra Specification:
-  ~~~~~~~~~~~~~~~~~~~~~~~~~
+#### MCI - Extra Specification:
 
   ~CR         will wait for any key to be pressed.
+
   ~CR_Prompt  will wait for and prompt the user to press any key.
               ie: ~CR_PressAnyKey
-  ~SP         will do a standard pause, this is useful to put in
-              between each ~SS command.
 
-  ~<xx>SR_<screens>
-              This allows you to have random textfiles by using this
-              MCI Command. <xx> represents the maximal number of
-              random file you want to change. and <screens> is the full
-              path to the textfiles you want to be random displayed.
-              (without .TXT)
+  ~SP         will do a standard pause, this is useful to put in between each ~SS command.
+
+  ~<xx>SR_<screens>  This allows you to have random textfiles by using this MCI Command. <xx> represents the maximal number of random file you want to change. and <screens> is the full path to the textfiles you want to be random displayed. (without .TXT)
 
   ~SS_Name    Show <name> file. This file may also be an MCI file.
 
-            WARNING: This command could cause a serious loop problem if
-            ~~~~~~~  you tell it to show the same file you are viewing.
-            WARNING: You may need to increase STACK if you nest to many
-            ~~~~~~~  of these files.
+WARNING: This command could cause a serious loop problem if you tell it to show the same file you are viewing.
+WARNING: You may need to increase STACK if you nest to many of these files.
 
-            NOTE: If this command is accessed via the message base or the
-            ~~~~  View or ViewSysop commands, then the file you are going
-                  to view has to have a file comment of
-                  'Allowed' or '{xxx}Allowed'
+NOTE: If this command is accessed via the message base or the View or ViewSysop commands, then the file you are going to view has to have a file comment of 'Allowed' or '{xxx}Allowed'
 
-                 {xxx} specifies security level or above ie:
+{xxx} specifies security level or above ie:
 
-                 {050}Allowed, indicates that only those over or equal to
-                               access level of 50 are allowed to view the
-                               file.
+{050}Allowed, indicates that only those over or equal to access level of 50 are allowed to view the file.
 
   ~SR  - Show Random Files
 
+```
   SYNTAX: ~<numb>SR_<fileid>
 
            ^    ^  ^
@@ -108,22 +121,20 @@
            ------------------ Number of Random files
 
   IE: ~10SR_BBS:Logon
+```
+This will look for a random file between 1-10, the syntax for the file to display is:
 
-  This will look for a random file between 1-10, the syntax for the file
-  to display is:
-
+```
   SYNTAX: PathName<seq>.FileName[security level]<extension>
 
   IE: BBS:001.Logon200.TXT
+```
 
-
-  This would be the first of ten files to create to be displayed
-  by the random function, the '200' is the security level which is
-  optional.
-
+This would be the first of ten files to create to be displayed by the random function, the '200' is the security level which is optional.
 
   ~SX  - Show Sequentual Files
 
+```
   SYNTAX: ~SX_<fileid>
 
            ^  ^
@@ -133,51 +144,41 @@
            ------------- Command to show sequentual file
 
   IE: ~SX_BBS:Logon
+```
+1. This will look for a file called BBS:Logon which will store the last sequence of the <fileid> that was displayed. If this file does not exist, the 'SX' command will create it.
+2. Then it will construct a display file name based on the next sequence number as follows:
 
-  1. This will look for a file called BBS:Logon which will store the last
-     sequence of the <fileid> that was displayed. If this file does not
-     exist, the 'SX' command will create it.
-  2. Then it will construct a display file name based on the next sequence
-     number as follows:
-
+```
      SYNTAX: PathName<seq>.FileName
+```
 
-  3. It will then look for the appropriate file to display. The actual
-     ASCII file should contain the following information for the filename:
-
+3. It will then look for the appropriate file to display. The actual ASCII file should contain the following information for the filename:
+```
      SYNTAX: PathName<seq>.FileName[security level]<extension>
 
      IE: BBS:001.Logon200.TXT --v
          BBS:001.Logon100.TXT ----- notice the different security levels
                                     keeping in mind that they are optional.
          BBS:002.Logon200.TXT
+```
 
-
-  ~CC_Name    Launch a door 'Name' is the door's name.
-              ie: ~CC_WHO will look in SYSCMD, BBSCmd and CONF<x>CMD
-                  directory which must be located in the
-                  BBS:Commands directory.
+  ~CC_Name    Launch a door 'Name' is the door's name. ie: ~CC_WHO will look in SYSCMD, BBSCmd and CONF<x>CMD directory which must be located in the BBS:Commands directory.
 
   ~CC_WHO
 
-  NOTE: It is important to realize that most MENU COMMANDS should only
-        be run from the MENU PROMPT. For Instance , forcing the READING
-        of mail at the FRONTEND of express would not be wise because the
-        BBS does not know who is logging onto the system. So use your
-        own judgement on these matters.
+NOTE: It is important to realize that most MENU COMMANDS should only be run from the MENU PROMPT. For Instance , forcing the READING of mail at the FRONTEND of express would not be wise because the BBS does not know who is logging onto the system. So use your own judgement on these matters.
 
-  ~CL         this command will display a list of conferences,
-              commonly used in the JoinConf.TXT file
+  ~CL         this command will display a list of conferences, commonly used in the JoinConf.TXT file
 
-      *******************************************************************
-      NOTE: ALL MCI COMMANDS MUST END WITH EITHER A SPACE OR A '|' SYMBOL
-                     ALL COMMANDS ARE CASE SENSITIVE!!!!!!!!
-      *******************************************************************
+*******************************************************************
+NOTE: ALL MCI COMMANDS MUST END WITH EITHER A SPACE OR A '|' SYMBOL
+                  ALL COMMANDS ARE CASE SENSITIVE!!!!!!!!
+*******************************************************************
 
-      Having a line in a text file that contains:
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      ~N , I hope everything is going well in ~L .
+Having a line in a text file that contains:
 
-      Might show:
-      ~~~~~~~~~~
-      Joseph Hodge, I hope everything is going well in Virginia.
+~N , I hope everything is going well in ~L .
+
+Might show:
+
+Joseph Hodge, I hope everything is going well in Virginia.
