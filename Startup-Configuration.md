@@ -1,12 +1,9 @@
 In order to get AmiExpress work perfectly you have to add the following things at your User-StartUp or Startup-equence file in the S: directory:
 
-   -----cut here-----------
-
-   `ASSIGN BBS: SYS:BBS`
-
-   `PATH BBS:UTILS ADD`
-
-   -----cut here-----------
+```
+   ASSIGN BBS: SYS:BBS
+   PATH BBS:UTILS ADD
+```
 
   NOTE*
 
@@ -16,17 +13,15 @@ Making AmiExpress resident:
 
 1. change all nodestart tooltypes in the NODE icons to reflect the
      following:
-
-     `NODESTART=express`
-
+```
+     NODESTART=express
+```
 2. Update your s:User-StartUp script by adding the following after
      your BBS Assignment:
 
-     ---------cut here-----------
-
-     `RESIDENT EXPRESS BBS:EXPRESS`
-
-     ---------cut here-----------
+```
+     RESIDENT EXPRESS BBS:EXPRESS
+```
 
 Now to start the ACP.SERVER you should copy the ACP.CTRL & INFO FILE into the WBSTARTUP directory at your HardDisk directory.
 
