@@ -1,187 +1,52 @@
-                   AmiExpress HOST Addresses
-                         ~~~~~~~~~~~~~~~~~~~~~~~~~
-  AmiExpress allows the use of external HOST Addresses to start Modules,
-  which can be executed by the user by a specified key. These host
-  addresses can be used by programmers to code Modules working with
-  AmiExpress. These HOST Addresses can be used in many programming languages
-  (AREXX,C,ASSEMBLER Aso.). To give the programmer more abilities,
-  AmiExpress provides many COMMANDS via the HOST Address to get and put
-  Information to the running AmiExpress nodes. These commands are
-  shared in different areas.
+### AmiExpress HOST Addresses
 
-    @{" Standard HOST Commands       " Link Cap1101}    @{" Special Arexx HOST Cmds (AIM)" Link Cap1102}
-    @{" Traditional HOST Cmds   (TIM)" Link Cap1103}    @{" AmiExpress Interface    (XIM)" Link Cap1104}
-    @{" AmiExpress Script HOST  (SIM)" Link Cap1105}    @{" AmiExpress CLI Interface(XIM)" Link Cap1106}
+AmiExpress allows the use of external HOST Addresses to start Modules, which can be executed by the user by a specified key. These host addresses can be used by programmers to code Modules working with AmiExpress. These HOST Addresses can be used in many programming languages (AREXX,C,ASSEMBLER Aso.). To give the programmer more abilities, AmiExpress provides many COMMANDS via the HOST Address to get and put Information to the running AmiExpress nodes. These commands are shared in different areas.
 
-  =======================================================================
-@endnode
-@node Cap1102 "Special Arexx HOST Cmds (AIM)...."
-  =======================================================================
-  The Arexx door interface requires a file called REXXDOOR, It must be
-  located in your UTILS: path. This will also require an icon to run the
-  door(s) in your BBSCmd or CONF{x} and to be located in the BBS:Commands
-  directory. REXXDOOR will be launched each time an Arexx door is
-  requested. Arexx must also be set up on your amiga system correctly to
-  work with /X. First you must have all the necessary Arexx files installed,
-  EXAMPLE in your DH0:Rexxc dir. Then in your startup-sequence make sure
-  this line exists:
+#### Special Arexx HOST Cmds (AIM)....
+
+The Arexx door interface requires a file called REXXDOOR, It must be located in your UTILS: path. This will also require an icon to run the door(s) in your BBSCmd or CONF{x} and to be located in the BBS:Commands directory. REXXDOOR will be launched each time an Arexx door is requested. Arexx must also be set up on your amiga system correctly to work with /X. First you must have all the necessary Arexx files installed, EXAMPLE in your DH0:Rexxc dir. Then in your startup-sequence make sure this line exists:
 
                     Assign >NIL: REXX: SYS:REXXC
 
-  Next, (I put mine in the user-startup) add these lines:
+Next, (I put mine in the user-startup) add these lines:
 
                     Rpstart >Nil:
 
-  Your system is now Arexx ready.
+Your system is now Arexx ready.
 
-  NOTE: If a CARRIER LOSS is detected or a keyboard TIMEOUT is detect then
-  ~~~~  an error code of 10 will be sent to the Arexx Script and REXXDOOR
-        will orderly close any ports to the BBS and itself from the Arexx
-        Script.
+NOTE: If a CARRIER LOSS is detected or a keyboard TIMEOUT is detect then an error code of 10 will be sent to the Arexx Script and REXXDOOR will orderly close any ports to the BBS and itself from the Arexx Script.
 
-  Now we want to discuss all the Arexx Commands which can be used to
-  read & write information of the User & the BBS. These Arexx commands
-  are only useful if you want to program some tools for AmiExpress, and
-  for that it is very hard to understand for a guy who never programmed
-  Arexx. But now lets go on:
+Now we want to discuss all the Arexx Commands which can be used to read & write information of the User & the BBS. These Arexx commands are only useful if you want to program some tools for AmiExpress, and for that it is very hard to understand for a guy who never programmed Arexx. But now lets go on:
 
-  NOTE: These are internal and do not pertain to the Module Glue routines
-  ~~~~  for designing doors.
+NOTE: These are internal and do not pertain to the Module Glue routines for designing doors.
 
-  To register an AREXX Module to AmiExpress you must have the following
-  lines at first at your AREXX Modules:
+To register an AREXX Module to AmiExpress you must have the following lines at first at your AREXX Modules:
 
-  ------ cut here ------
-  /* Arexx Module TEST */
+```
+    /* Arexx Module TEST */
 
-  parse arg NODE
+    parse arg NODE
   options results
   address value "AERexxControl"NODE
-  ------ cut here ------
+```
 
-  Without this Command at the first lines in your modules, the modules
-  will not work together with AmiExpress, so be sure you have these
-  Command at the beginning of each AIM Module.
+Without this Command at the first lines in your modules, the modules will not work together with AmiExpress, so be sure you have these Command at the beginning of each AIM Module.
 
-  The following Commands are AmiExpress Arexx HOST Commands which are
-  used to give the ability to the programmer to design his modules.
-  To use this Command the Initializing of AmiExpress Module must be
-  made as listed above.
+The following Commands are AmiExpress Arexx HOST Commands which are used to give the ability to the programmer to design his modules. To use this Command the Initializing of AmiExpress Module must be made as listed above.
 
-COMMAND NAME   FUNCTION
-=========================================================================
-GETUSER <x>    This command will read DATA from the FUNCTION <x> of the
-               decimal HOST Commands. This DATA will be transferred to
-               the normal RESULT function of AREXX. With this command
-               you are able to get the BBSNAME or other things.
-               For more Information about the FUNCTION numbers, please
-               look at the 'Standard HOST Commands' of Express.
-=========================================================================
-PUTUSER <x>    This command is exactly the same as the GETUSER command
-               with the difference that it will store DATA and not read
-               it from the FUNCTION <x>. To store the DATA to a
-               FUNCTION <x> you also need the PUTUSTR together with
-               PUTUSER because PUTUSER must know what to store into the
-               FUNCTION <x>.
-=========================================================================
-PUTUSTR <x>    This Arexx command will define the DATA depending to the
-               PUTUSER command for the HOST commands of AmiExpress
-               Use these TWO Arexx HOST Commands together to execute
-               Commands which belongs to Express.
-               example:
+| COMMAND NAME |  FUNCTION |
+|--------------|-----------|
+|GETUSER <x>   | This command will read DATA from the FUNCTION <x> of the decimal HOST Commands. This DATA will be transferred to the normal RESULT function of AREXX. With this command you are able to get the BBSNAME or other things. For more Information about the FUNCTION numbers, please look at the 'Standard HOST Commands' of Express.|
+|PUTUSER <x>   | This command is exactly the same as the GETUSER command with the difference that it will store DATA and not read it from the FUNCTION <x>. To store the DATA to a FUNCTION <x> you also need the PUTUSTR together with PUTUSER because PUTUSER must know what to store into the FUNCTION <x>.|
+|PUTUSTR <x>   | This Arexx command will define the DATA depending to the PUTUSER command for the HOST commands of AmiExpress Use these TWO Arexx HOST Commands together to execute Commands which belongs to Express. example: PUTUSTR "g" <- the variable you want to put into the PUTUSER 136 <- FUNCTION 136. These two commands together will execute the internal GOOD-BYE Main Menu Command and will leave the BBS. The '136' depending on the other HOST COMMANDS programmed with decimal Codes.|
+|TRANSMIT ""  |  This command is the most important HOST Command of the AREXX HOST Commands of AmiExpress. This command will send text over the serial depending in "" to the NODE Window the module was executed. example: TRANSMIT "HELLO" Now HELLO should appear in the NODE Window the Module was executed. |
+| SENDMESSAGE | This Command is exactly the same as the TRANSMIT command with the only difference that it will not send an carriage return after executing the command, so you can store text behind other text. |
+| GETCHAR     | This Command will wait for input from the User to insert and this input will be later transferred to the RESULT Command of normal AREXX. With this command you are able to ask the user questions and transfer the answer to different variables.
+| PROMPT ""   | This Command is the mix of the TRANSMIT & GETCHAR commands. After displaying the TEXT in the "" it will PROMPT the user to insert something until he pressed return. Then the DATA will go to the normal RESULT routine of AREXX. |
 
-               PUTUSTR "g" <- the variable you want to put into the
-               PUTUSER 136 <- FUNCTION 136.
-
-               These two commands together will execute the internal
-               GOOD-BYE Main Menu Command and will leave the BBS.
-               The '136' depending on the other HOST COMMANDS programmed
-               with decimal Codes.
-=========================================================================
-TRANSMIT ""    This command is the most important HOST Command of
-               the AREXX HOST Commands of AmiExpress. This command
-               will send text over the serial depending in "" to
-               the NODE Window the module was executed.
-               example:
-               TRANSMIT "HELLO"
-
-               Now HELLO should appear in the NODE Window the Module
-               was executed.
-=========================================================================
-SENDMESSAGE    This Command is exactly the same as the TRANSMIT command
-               with the only difference that it will not send an carriage
-               return after executing the command, so you can store
-               text behind other text.
-=========================================================================
-GETCHAR        This Command will wait for input from the User to insert
-               and this input will be later transferred to the RESULT
-               Command of normal AREXX. With this command you are able
-               to ask the user questions and transfer the answer to
-               different variables.
-=========================================================================
-PROMPT ""      This Command is the mix of the TRANSMIT & GETCHAR
-               commands. After displaying the TEXT in the "" it will
-               PROMPT the user to insert something until he pressed
-               return. Then the DATA will go to the normal RESULT
-               routine of AREXX.
-=========================================================================
-@endnode
-@node Cap1101 "Standard AmiExpress HOST Commands...."
-=========================================================================
-                    Standard AmiExpress HOST Commands
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-  The following list is a list of all AmiExpress HOST Commands which
-  can be used in every program language to get/store information to the
-  AmiExpress Host Port. With this Command you can get Information
-  like BBSNAME, USERNAME etc. Click on the Buttons for more Information.
-
-    @{" JH_LI            <Func: 000> " Link Cap1101000}    @{" JH_REGISTER      <Func: 001> " Link Cap1101001}
-    @{" JH_SHUTDOWN      <Func: 002> " Link Cap1101002}    @{" JH_WRITE         <Func: 003> " Link Cap1101003}
-    @{" JH_SM            <Func: 004> " Link Cap1101004}    @{" JH_PM            <Func: 005> " Link Cap1101005}
-    @{" JH_HK            <Func: 006> " Link Cap1101006}    @{" JH_SG            <Func: 007> " Link Cap1101007}
-    @{" JH_SF            <Func: 008> " Link Cap1101008}    @{" JH_EF            <Func: 009> " Link Cap1101009}
-    @{" JH_CO            <Func: 010> " Link Cap1101010}    @{" JH_BBSNAME       <Func: 011> " Link Cap1101011}
-    @{" JH_SYSOP         <Func: 012> " Link Cap1101012}    @{" JH_FLAGFILE      <Func: 013> " Link Cap1101013}
-    @{" DT_NAME          <Func: 100> " Link Cap1101100}    @{" DT_PASSWORD      <Func: 101> " Link Cap1101101}
-    @{" DT_LOCATION      <Func: 102> " Link Cap1101102}    @{" DT_PHONENUMBER   <Func: 103> " Link Cap1101103}
-    @{" DT_SLOTNUMBER    <Func: 104> " Link Cap1101104}    @{" DT_ACCESSLEVEL   <Func: 105> " Link Cap1101105}
-    @{" DT_RATIOTYPE     <Func: 106> " Link Cap1101106}    @{" DT_RATIO         <Func: 107> " Link Cap1101107}
-    @{" DT_COMPTYPE      <Func: 108> " Link Cap1101108}    @{" DT_MESSAGESPOSTED<Func: 109> " Link Cap1101109}
-    @{" DT_UPLOADS       <Func: 110> " Link Cap1101110}    @{" DT_DOWNLOADS     <Func: 111> " Link Cap1101111}
-    @{" DT_TIMESCALLED   <Func: 112> " Link Cap1101112}    @{" DT_TIMELASTON    <Func: 113> " Link Cap1101109}
-    @{" DT_TIMEUSED      <Func: 114> " Link Cap1101114}    @{" DT_TIMELIMIT     <Func: 115> " Link Cap1101115}
-    @{" DT_TIMETOTAL     <Func: 116> " Link Cap1101116}    @{" DT_BYTESUPLOAD   <Func: 117> " Link Cap1101117}
-    @{" DT_BYTEDOWNLOAD  <Func: 118> " Link Cap1101118}    @{" DT_DAILYBYTELIMIT<Func: 119> " Link Cap1101119}
-    @{" DT_DAILYBYTEDLD  <Func: 120> " Link Cap1101120}    @{" DT_EXPERT        <Func: 121> " Link Cap1101121}
-    @{" DT_LINELENGTH    <Func: 122> " Link Cap1101122}    @{" ACTIVE_NODES     <Func: 123> " Link Cap1101123}
-    @{" DT_DUMP          <Func: 124> " Link Cap1101124}    @{" DT_TIMEOUT       <Func: 125> " Link Cap1101125}
-    @{" BB_CONFNAME      <Func: 126> " Link Cap1101126}    @{" BB_CONFLOCAL     <Func: 127> " Link Cap1101127}
-    @{" BB_LOCAL         <Func: 128> " Link Cap1101128}    @{" BB_STATUS        <Func: 129> " Link Cap1101129}
-    @{" BB_MAINLINE      <Func: 131> " Link Cap1101131}    @{" RETURNCOMMAND    <Func: 136> " Link Cap1101136}
-    @{" ZMODEMSEND       <Func: 137> " Link Cap1101137}    @{" ZMODEMRECEIVE    <Func: 138> " Link Cap1101138}
-    @{" SCREEN_ADDRESS   <Func: 139> " Link Cap1101139}    @{" BB_TASKPRI       <Func: 140> " Link Cap1101140}
-    @{" RAWSCREEN_ADDRESS<Func: 141> " Link Cap1101141}    @{" BB_CHATFLAG      <Func: 142> " Link Cap1101142}
-    @{" DT_STAMP_LASTON  <Func: 143> " Link Cap1101143}    @{" DT_STAMP_CTIME   <Func: 144> " Link Cap1101144}
-    @{" DT_CURR_TIME     <Func: 145> " Link Cap1101145}    @{" DT_CONFACCESS    <Func: 146> " Link Cap1101146}
-    @{" BB_NODEID        <Func: 149> " Link Cap1101149}    @{" BB_CALLERSLOG    <Func: 150> " Link Cap1101150}
-    @{" BB_UDLOG         <Func: 151> " Link Cap1101151}    @{" EXPRESS_VERSION  <Func: 152> " Link Cap1101152}
-    @{" BB_CHATSET       <Func: 162> " Link Cap1101162}    @{" ENVSTAT          <Func: 163> " Link Cap1101163}
-    @{" NODE_DEVICE      <Func: 503> " Link Cap1101503}    @{" NODE_UNIT        <Func: 504> " Link Cap1101504}
-    @{" NODE_BAUD        <Func: 505> " Link Cap1101505}    @{" JH_MCI           <Func: 507> " Link Cap1101507}
-    @{" PRV_COMMAND      <Func: 508> " Link Cap1101508}    @{" BB_CONFNUM       <Func: 510> " Link Cap1101510}
-    @{" BB_DROPDTR       <Func: 511> " Link Cap1101511}    @{" BB_GETTASK       <Func: 512> " Link Cap1101512}
-    @{" NODE_BAUDRATE    <Func: 516> " Link Cap1101516}    @{" BB_LOGONTYPE     <Func: 517> " Link Cap1101517}
-    @{" BB_SCRLEFT       <Func: 518> " Link Cap1101518}    @{" BB_SCRTOP        <Func: 519> " Link Cap1101519}
-    @{" BB_SCRWIDTH      <Func: 520> " Link Cap1101520}    @{" BB_SCRHEIGHT     <Func: 521> " Link Cap1101521}
-    @{" BB_PURGELIN      <Func: 522> " Link Cap1101522}    @{" BB_PURGELINESTART<Func: 523> " Link Cap1101523}
-    @{" BB_PURGELINEEND  <Func: 524> " Link Cap1101524}    @{" BB_NONSTOPTEXT   <Func: 525> " Link Cap1101525}
-    @{" BB_LINECOUNT     <Func: 526> " Link Cap1101526}    @{" DT_LANGUAGE      <Func: 527> " Link Cap1101527}
-    @{" DT_QUICKFLAG     <Func: 528> " Link Cap1101528}    @{" DT_GOODFILE      <Func: 529> " Link Cap1101529}
-
-=========================================================================
-@endnode
-@node Cap1101000 "JH_LI             <Func: 000>"
-=========================================================================
+####  Standard AmiExpress HOST Commands
+The following list is a list of all AmiExpress HOST Commands which can be used in every program language to get/store information to the AmiExpress Host Port. With this Command you can get Information like BBSNAME, USERNAME etc. Click on the Buttons for more Information.
+#### JH_LI             <Func: 000>
 JH_LI          Requests a string of information from the user with a
                default string.
 
@@ -194,10 +59,8 @@ JH_LI          Requests a string of information from the user with a
 
                msg->String will be the response string from the user.
 (FUNCTION #: 0 )
-=========================================================================
-@endnode
-@node Cap1101001 "JH_REGISTER       <Func: 001>"
-=========================================================================
+
+#### JH_REGISTER       <Func: 001>
 JH_REGISTER    Registers a door or XIM with the current node.
 
                msg->Command = 1
@@ -206,10 +69,8 @@ JH_REGISTER    Registers a door or XIM with the current node.
                This increments the number of doors active for the current
                node.
 (FUNCTION #: 1 )
-=========================================================================
-@endnode
-@node Cap1101002 "JH_SHUTDOWN       <Func: 002>"
-=========================================================================
+
+#### JH_SHUTDOWN       <Func: 002>
 JH_SHUTDOWN   Tells the node that a door is shutting down, this decreases
               the number of active doors indicator , which once at 0,
               the AEDoorPort will close.
@@ -217,20 +78,16 @@ JH_SHUTDOWN   Tells the node that a door is shutting down, this decreases
               msg->Command = 2
               msg->Data    = N/A
 (FUNCTION #: 2 )
-=========================================================================
-@endnode
-@node Cap1101003 "JH_WRITE          <Func: 003>"
-=========================================================================
+
+#### JH_WRITE          <Func: 003>
 JH_WRITE        Allows you to send a text string to the user.
 
                 msg->Command = 3
                 msg->String  = text
                 msg->Data    = N/A
 (FUNCTION #: 3 )
-=========================================================================
-@endnode
-@node Cap1101004 "JH_SM             <Func: 004>"
-=========================================================================
+
+#### JH_SM             <Func: 004>
 JH_SM           Allows you to send a text string to the user.
 
                 msg->Command = 4
@@ -239,10 +96,8 @@ JH_SM           Allows you to send a text string to the user.
 
                 if msg->Data = 1, then a CR/LF combination will be sent.
 (FUNCTION #: 4 )
-=========================================================================
-@endnode
-@node Cap1101005 "JH_PM             <Func: 005>"
-=========================================================================
+
+#### JH_PM             <Func: 005>
 JH_PM           Allows you to prompt the user for a specified number of
                 characters.
 
@@ -255,10 +110,8 @@ JH_PM           Allows you to prompt the user for a specified number of
 
                 msg->String will be the user response.
 (FUNCTION #: 5 )
-=========================================================================
-@endnode
-@node Cap1101006 "JH_HK              <Func: 006>"
-=========================================================================
+
+#### JH_HK              <Func: 006>
 JH_HK           Allows you to get a 1 character response from the user.
 
                 msg->Command = 6
@@ -270,10 +123,8 @@ JH_HK           Allows you to get a 1 character response from the user.
 
                 msg->String will be the result string.
 (FUNCTION #: 6 )
-=========================================================================
-@endnode
-@node Cap1101007 "JH_SG             <Func: 007>"
-=========================================================================
+
+#### JH_SG             <Func: 007>
 JH_SG           Allows you to display a text file to the user.
 
                 msg->Command = 7
@@ -291,10 +142,8 @@ JH_SG           Allows you to display a text file to the user.
 
                 Bull10.TXT, Bull100.TXT
 (FUNCTION #: 7 )
-=========================================================================
-@endnode
-@node Cap1101008 "JH_SF             <Func: 008>"
-=========================================================================
+
+#### JH_SF             <Func: 008>
 JH_SF           Allows you to display a text file to the user.
 
                 msg->Command = 8
@@ -307,10 +156,8 @@ JH_SF           Allows you to display a text file to the user.
 
                 This would show the file if it exists.
 (FUNCTION #: 8 )
-=========================================================================
-@endnode
-@node Cap1101009 "JH_EF             <Func: 009>"
-=========================================================================
+
+#### JH_EF             <Func: 009>
 JH_EF          Allows you to use the internal msgbase editor to edit your
                own files.
 
@@ -321,10 +168,8 @@ JH_EF          Allows you to use the internal msgbase editor to edit your
                if msg->Data = -1, then a loss carrier has occurred or a
                TIMEOUT has occurred, otherwise msg->Data will be 1.
 (FUNCTION #: 9 )
-=========================================================================
-@endnode
-@node Cap1101010 "JH_CO             <Func: 010>"
-=========================================================================
+
+#### JH_CO             <Func: 010>
 JH_CO          Allows you to send text string to the console only.
 
                msg->Command = 10
@@ -334,10 +179,8 @@ JH_CO          Allows you to send text string to the console only.
                if msg->Data = 1, then a CR/LF combination will be sent in
                addition to the text.
 (FUNCTION #: 10 )
-=========================================================================
-@endnode
-@node Cap1101011 "JH_BBSNAME        <Func: 011>"
-=========================================================================
+
+#### H_BBSNAME        <Func: 011>
 JH_BBSNAME      Allows you to retrieve the BBS Name.
 
                 msg->Command = 11
@@ -345,10 +188,8 @@ JH_BBSNAME      Allows you to retrieve the BBS Name.
 
                 msg->String will be the BBS name.
 (FUNCTION #: 11 )
-=========================================================================
-@endnode
-@node Cap1101012 "JH_SYSOP          <Func: 012>"
-=========================================================================
+
+#### JH_SYSOP          <Func: 012>
 JH_SYSOP        Allows you to retrieve the Sysop's Name.
 
                 msg->Command = 12
@@ -356,10 +197,8 @@ JH_SYSOP        Allows you to retrieve the Sysop's Name.
 
                 msg->String will be the Sysop name.
 (FUNCTION #: 12 )
-=========================================================================
-@endnode
-@node Cap1101013 "JH_FLAGFILE       <Func: 013>"
-=========================================================================
+
+#### JH_FLAGFILE       <Func: 013>
 JH_FLAGFILE     Allows you to add files to the list of flagged files.
 
                 msg->Command = 13
@@ -372,6 +211,8 @@ JH_FLAGFILE     Allows you to add files to the list of flagged files.
                 NOTE: The files must be in the download path for this to
                       work.
 (FUNCTION #: 13 )
+
+
 =========================================================================
 @endnode
 @node Cap1101100 "DT_NAME           <Func: 100>"
@@ -1265,10 +1106,8 @@ struct JHMessage
 } ;
 
 PORTNAME: The portname for the XIMs is 'AEDoorPort(n)' ie: AEDoorPort1
-=========================================================================
-@endnode
-@node Cap1105 "AmiExpress CLI Interface (XIM)...."
-=========================================================================
+
+#### AmiExpress CLI Interface (XIM)...."
 
   This new interface can be used to run CLI doors. Not all doors will
   work correctly. You will have to experiment.
