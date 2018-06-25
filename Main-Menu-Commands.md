@@ -1,52 +1,21 @@
-   This is a list of commands accessible from the main menu prompt:
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-  AmiExpress has many functions that are part of the program code that
-  assist users in what they want out of the system. These commands are
-  mostly single letter commands that the user types and hits return for
-  the execution. AmiExpress does not work with a HOT-KEY type of user
-  input. This means that the user will be saved from having to look at
-  a screen load of data when they accidentally hit a wrong key.
-  A carriage return always indicates an intended execution.
+This is a list of commands accessible from the main menu prompt:
 
-  This section is divided into two parts, The SYSOP ONLY COMMANDS, and the
-  Standard User Commands.
+AmiExpress has many functions that are part of the program code that assist users in what they want out of the system. These commands are mostly single letter commands that the user types and hits return for the execution. AmiExpress does not work with a HOT-KEY type of user input. This means that the user will be saved from having to look at a screen load of data when they accidentally hit a wrong key. A carriage return always indicates an intended execution.
 
-    @{" SYSOP Only Main Commands     " Link Cap1001}    @{" STANDARD USER Main Commands  " Link Cap1002}
+This section is divided into two parts, The SYSOP ONLY COMMANDS, and the Standard User Commands.
 
-  =======================================================================
-@endnode
-@node Cap1001 "SYSOP Only Commands....."
-  =======================================================================
-                           SYSOP ONLY COMMANDS:
-                           ~~~~~~~~~~~~~~~~~~~
-  These commands are the only commands that are called up by single digit
-  number codes.  They are available only to users with SYSOP SECURITY
-  LEVELS as defined in the Config file by AmiConfig under ACCOUNT EDITING.
+### SysOp Only Commands:
 
-    @{" Command: '1' <AccountEditing>" Link Cap100101}    @{" Command: '2' <CallerslogView>" Link Cap100102}
-    @{" Command: '3' <Edit File Dirs>" Link Cap100103}    @{" Command: '4' <Edit Text File>" Link Cap100104}
-    @{" Command: '5' <View Directory>" Link Cap100105}    @{" Command: '0' < Remote Shell >" Link Cap100106}
-    @{" Command: 'DS'<Sysop Download>" Link Cap100107}    @{" Command: 'VS'<  Sysop View  >" Link Cap100108}
+These commands are the only commands that are called up by single digit number codes.  They are available only to users with SYSOP SECURITY LEVELS as defined in the Config file by AmiConfig under ACCOUNT EDITING.
 
-  =======================================================================
-@endnode
-@node Cap100101 "[ 1 ] - Account Editing...."
-  =======================================================================
-  [ 1 ] - Account Editing:
-          ~~~~~~~~~~~~~~~
-    This is used to either review existing accounts and modify them, or
-    scan for any new user LOGONS that wish to be validated.  The account
-    editing module is very easy to use in that it is basically menu
-    driven. You can also get into the BBSInfo CONF. from here.
-    Before Express will start the normal Account Editing it will try
-    to open a MODULE called "ACCOUNTS" which should be located in the
-    SYSCMD Directory. This is for further coming releases of different
-    Account Editors.
+#### [ 1 ] - Account Editing:
 
-    The AccountEditing will look like this:
+This is used to either review existing accounts and modify them, or scan for any new user LOGONS that wish to be validated.  The account editing module is very easy to use in that it is basically menu driven. You can also get into the BBSInfo CONF. from here. Before Express will start the normal Account Editing it will try to open a MODULE called "ACCOUNTS" which should be located in the SYSCMD Directory. This is for further coming releases of different Account Editors.
 
---------------------------------------------------------------------------------
-  ACTIVE [1]   BAUD: 14400
+The Account Editing screen will look like this:
+
+```
+ACTIVE [1]   BAUD: 14400
 A> Name: ByteMaster                      B> Location ......: Location
 C> Pass ..........: ENCRYPTED
 D> Phone Number ..: 318-793-4101   F> Area Name......: Standard
@@ -63,196 +32,134 @@ U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
 
 X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
 TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
---------------------------------------------------------------------------------
+```
 
-  Press the following keys to change the data of the User:
-  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Press the following keys to change the data of the User:
+
   A> Lets you change the name of the User you are looking at
-  B> Lets you change the location where the user is living
-  C> Lets you change the password of the user you are looking at
-  D> Lets you change the phonenumber of the current user
-  E> Lets you change the Ratio of the user you are looking at
-  F> Here you can change the Conf.Access of the User
-  G> Lets you change the Ratio Type of the User. From here you have 3
-     different Ratio Types:
-                            - Ratio Type 0 = Bytes only
-                            - Ratio Type 1 = Bytes & Files
-                            - Ratio Type 2 = Files only
 
-     This ratio type are for choosing in which way the Ratio will be
-     calculated.
+  B> Lets you change the location where the user is living
+
+  C> Lets you change the password of the user you are looking at
+
+  D> Lets you change the phonenumber of the current user
+
+  E> Lets you change the Ratio of the user you are looking at
+
+  F> Here you can change the Conf.Access of the User
+
+  G> Lets you change the Ratio Type of the User. From here you have 3 different Ratio Types:
+*    Ratio Type 0 = Bytes only
+*    Ratio Type 1 = Bytes & Files
+*    Ratio Type 2 = Files only
+
+The ratio type determines the way the Ratio will be calculated.
+
   H> Lets you change the Security Level of the user you are looking at
+
   I> Lets you change the number of Upload the user has done.
-  J> Lets you change the Conference at which the User logged in the last
-     time he called the system.
+
+  J> Lets you change the Conference at which the User logged in the last time he called the system.
+
   K> Lets you change the number of downloads the user has done.
+
   L> Lets you change the number of Messages the user posted in the BBS.
+
   M> Lets you change the number of Bytes the user uploaded.
-  N> Lets you change if the user is a NEW USER or not. this is a flag
-     function. if it is in the "YES" mode the user will be found if you
-     search for new users. After you edit the USERDATA with a present
-     the flag will be changed automatically to "NO".
+
+  N> Lets you change if the user is a NEW USER or not. this is a flag function. if it is in the "YES" mode the user will be found if you search for new users. After you edit the USERDATA with a present the flag will be changed automatically to "NO".
+
   O> Lets you change the number of Bytes the user downloaded.
+
   P> Lets you change the Time Total for the day.
+
   Q> Lets you change the number Bytes which the can download at a day.
+
   R> Lets you change the Time Limit for a day.
+
   S> Lets you change the Time the user has already used today.
+
   T> Lets you change if the User is a User of UUCP or not.
+
   U> Lets you change the chat limit time a user has.
+
   V> Lets you change the chat limit used for the day.
+
   Y> Lets you change the Top Upload CPS the User ever had.
+
   Z> Lets you change the Top Download CPS the User ever had.
+
   #> Lets you change the Number of Calls a user has done to your System.
 
-  Now follows the normal commands in the Account Editing:
-  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Now follows the normal commands in the Account Editing:
+
   [ X ]   - Exit the Account editing without saving the current changes
-  [ TAB ] - Lets you go to the next user who matches to the USERNAME
-            you entered before.
+
+  [ TAB ] - Lets you go to the next user who matches to the USERNAME you entered before.
+
   [ ~ ]   - Will save the current changes of the USERDATA.
+
   [ 1-8 ] - Will set the USERDATA to a Present of ACP.STARTUP
+
   [ 9 ]   - This command will re-activate a deleted user.
-  [ DEL ] - This command will delete the user you are looking at.
-            you can re-activate a user by typing "9" at the AccountEditing
+
+  [ DEL ] - This command will delete the user you are looking at. you can re-activate a user by typing "9" at the AccountEditing
+
   [ + ]   - Will go on the next user in the USERDATA.
+
   [ - ]   - Will go on the previews user in the USERDATA.
-  [ ! ]   - This will activate the ACCOUNT CREDIT MAINTENANCE.  This feature
-            allows you to keep track of paying users, The assumption is that
-            if a user pays, then they are paying for a DISABLED ratio. CREDIT
-            MAINTENANCE will let you establish the number of days that the
-            credit account is to be in effect. During this time period the
-            user will be given an 'EFFECTIVE' DISABLED ratio. Their ratio
-            does not actually change, but express will treat there account as
-            a disabled ratio. So during the credit period an 'FS' command or
-            'S' command will reflect a DISABLED ratio. Once the credit
-            account has expired, express will then use the ratio established
-            for the user.
-  [ @ ]   - Will bring you into the Conference Accounting. You MUST! have
-            conference accounting on for this to work. Once in this area,
-            you will be shown each conference, screen by screen, there you
-            can edit the user's STATS for each conference. You go from
-            conference to conference by using the +/- keys. Follow the
-            screens to save and exit.
-  =======================================================================
-@endnode
-@node Cap100102 "[ 2 ] - View CallersLog...."
-  =======================================================================
-  [ 2 ] - View CallersLog:
-          ~~~~~~~~~~~~~~~
-    This lets the sysop view the BBS:NODE{x}/CALLERSLOG file backwards.
-    The last line written to the CALLERSLOG will be displayed first
-    and the first line of the CALLERSLOG will be displayed last.
-    On system running more than one node, this command will ask which
-    NODE's CALLERSLOG to view.
-  =======================================================================
-@endnode
-@node Cap100103 "[ 3 ] - Edit File Directories (EDITOR/EMACS)...."
-  =======================================================================
-  [ 3 ] - Edit File Directories (EDITOR/EMACS):
-          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    If you started this Command, the BBS will check if the one who started
-    the command is a remote or a local one. If the one who started it is
-    a local one it will search for a Door called "EDITOR" in the SYSCMD
-    and if it exists it will be executed and the normal starting of the
-    EMACS will be skipped.
 
-    If the one who started the command is in REMOTE_LOGON then the command
-    will be executed as follows:
-    This command uses the command line version of MicroEmacs for on-line
-    directory editing.  For more information on how to use EMACS, you
-    should refer to the section on COMMON EMACS COMMANDS.
-    This command asks the user which directory to edit before it opens
-    up the appropriate AUX: or CNN: channel and executing EMACS.
-    NOTE: AUX{x}: is used only on remote connections and if active
-    ~~~~  a watchdog task that checks for carrier loss is also invoked.
-          If carrier is lost while editing directories, the computer
-          will be reset within two seconds.
-          A special note to MULTI NODE systems: The watchdog resets the
-          computer if a carrier is lost regardless of what the other
-          nodes are doing.  If users are logged in on other nodes, they
-          will be disconnected when the computer resets.  A later version
-          of AmiExpress will send a notification to the other nodes and
-          a time-out requestor locally will inform the sysop and users
-          that express wants to reset the computer and that everyone
-          should finish up what they're doing.
+  [ ! ]   - This will activate the ACCOUNT CREDIT MAINTENANCE.  This feature allows you to keep track of paying users, The assumption is that if a user pays, then they are paying for a DISABLED ratio. CREDIT MAINTENANCE will let you establish the number of days that the credit account is to be in effect. During this time period the
+            user will be given an 'EFFECTIVE' DISABLED ratio. Their ratio does not actually change, but express will treat there account as a disabled ratio. So during the credit period an 'FS' command or 'S' command will reflect a DISABLED ratio. Once the credit account has expired, express will then use the ratio established for the user.
 
-    Exiting from EMACS with CTRL-X CTRL-C key combination will return the
-    user to the MAIN MENU PROMPT.  While a user is in EMACS, the BBS will
-    notify the sysop by placing a line like:
+  [ @ ]   - Will bring you into the Conference Accounting. You MUST! have conference accounting on for this to work. Once in this area, you will be shown each conference, screen by screen, there you can edit the user's STATS for each conference. You go from conference to conference by using the +/- keys. Follow the screens to save and exit.
+
+####   [ 2 ] - View CallersLog:
+
+This lets the sysop view the BBS:NODE{x}/CALLERSLOG file backwards. The last line written to the CALLERSLOG will be displayed first and the first line of the CALLERSLOG will be displayed last. On system running more than one node, this command will ask which NODE's CALLERSLOG to view.
+
+####   [ 3 ] - Edit File Directories (EDITOR/EMACS):
+
+If you started this Command, the BBS will check if the one who started the command is a remote or a local one. If the one who started it is a local one it will search for a Door called "EDITOR" in the SYSCMD and if it exists it will be executed and the normal starting of the EMACS will be skipped.
+
+If the one who started the command is in REMOTE_LOGON then the command will be executed as follows:
+This command uses the command line version of MicroEmacs for on-line directory editing.  For more information on how to use EMACS, you should refer to the section on COMMON EMACS COMMANDS. This command asks the user which directory to edit before it opens up the appropriate AUX: or CNN: channel and executing EMACS.
+
+NOTE: AUX{x}: is used only on remote connections and if activea watchdog task that checks for carrier loss is also invoked.
+
+If carrier is lost while editing directories, the computer will be reset within two seconds.
+
+A special note to MULTI NODE systems: The watchdog resets the computer if a carrier is lost regardless of what the other nodes are doing.  If users are logged in on other nodes, they will be disconnected when the computer resets.  A later version of AmiExpress will send a notification to the other nodes and a time-out requestor locally will inform the sysop and users that express wants to reset the computer and that everyone should finish up what they're doing.
+
+Exiting from EMACS with CTRL-X CTRL-C key combination will return the user to the MAIN MENU PROMPT.  While a user is in EMACS, the BBS will notify the sysop by placing a line like:
+
     User in EMACS........
 
-    WARNING! for those of you using the A2232 multi serial card
-             you may run into problems using the editor. We
-             are currently working on a FullScreen editor to
-             take it's place.
-  =======================================================================
-@endnode
-@node Cap100104 "[ 4 ] - Edit any Text File on System (EDITOR/EMACS)...."
-  =======================================================================
-  [ 4 ] - Edit any Text File on System (EDITOR/EMACS):
-          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    This command is basically the same as the previous with the option
-    to specify full path and file name to edit. This commands prompts
-    the user for the necessary information.
-  =======================================================================
-@endnode
-@node Cap100105 "[ 5 ] - List System Directories...."
-  =======================================================================
-  [ 5 ] - List System Directories:
-          ~~~~~~~~~~~~~~~~~~~~~~~
-    This command works just like the AmigaDos List command and displays
-    the directory and sub-directories available for the specified path.
-    The command can also display any comments (FILENOTES), attached to
-    the files themselves.  When selected, AmiExpress will ask for the
-    full path name and whether to include comments or not.
-  =======================================================================
-@endnode
-@node Cap100106 "[ 0 ] - Remote Shell...."
-  =======================================================================
-  [ 0 ] - Remote Shell:
-          ~~~~~~~~~~~~
-    This Command has been removed currently in this version of express.
-    There are some great doors with the same capabilities to replace
-    this command. If you choose one of the great doors that are out, I
-    Personally recommend the MALTESE FALCON's version. If you use
-    FALCON's Shell door, remember that the spy command does not work with
-    this version of Express, it was only able to handle 9 nodes. Express
-    can now handle 32 nodes, so disable this command in the cfg, otherwise
-    Install it as a normal door in your BBSCmd directory and choose the 0
-    button for that.
-  =======================================================================
-@endnode
-@node Cap100107 "[ DS ] - Sysop Download...."
-  =======================================================================
-  [ DS ] - Sysop Download:
-           ~~~~~~~~~~~~~~
-    This Command is exactly the same as the normal User Download
-    command , but has the added ability with which the sysop can
-    download files from any path on the HardDisk. The WILDCARD searching
-    is removed in this command to prevent error in searching for files.
-    All files on the HardDisk can be downloaded with this command unless
-    the files are RESTRICTED for downloading with the File Comment
-    "RESTRICTED", this will prevent downloading of files you want never
-    to be downloaded by your co-sysop, or anyone else with DS enabled.
-  =======================================================================
-@endnode
-@node Cap100108 "[ VS ] - Sysop Text View...."
-  =======================================================================
-  [ VS ] - Sysop Text View:
-           ~~~~~~~~~~~~~~~
-    This Command is exactly the same as the normal User Text View command,
-    and has the added ability, that the sysop can View any file from any
-    path on the HardDisk. All files can be viewed with this command,
-    unless the RESTRICTED file comment "RESTRICTED" is used. This will
-    prevent users from viewing private files of yours.
-  =======================================================================
-@endnode
-@node Cap1002 "REGULAR USER Commands...."
-  =======================================================================
-                          REGULAR USER COMMANDS:
-                          ~~~~~~~~~~~~~~~~~~~~~
-  These commands are explained in detail. All the commands here can be
-  chosen in the ACCESS ICONS for EXPRESS.
+WARNING! for those of you using the A2232 multi serial card you may run into problems using the editor. We are currently working on a FullScreen editor to take it's place.
+
+####     [ 4 ] - Edit any Text File on System (EDITOR/EMACS):
+
+This command is basically the same as the previous with the option to specify full path and file name to edit. This commands prompts the user for the necessary information.
+
+####     [ 5 ] - List System Directories:
+
+This command works just like the AmigaDos List command and displays the directory and sub-directories available for the specified path. The command can also display any comments (FILENOTES), attached to the files themselves.  When selected, AmiExpress will ask for the full path name and whether to include comments or not.
+
+####    [ 0 ] - Remote Shell:
+This Command has been removed currently in this version of express. There are some great doors with the same capabilities to replace this command. If you choose one of the great doors that are out, I Personally recommend the MALTESE FALCON's version. If you use FALCON's Shell door, remember that the spy command does not work with this version of Express, it was only able to handle 9 nodes. Express can now handle 32 nodes, so disable this command in the cfg, otherwise Install it as a normal door in your BBSCmd directory and choose the 0 button for that.
+
+####  [ DS ] - Sysop Download:
+
+This Command is exactly the same as the normal User Download command , but has the added ability with which the sysop can download files from any path on the HardDisk. The WILDCARD searching is removed in this command to prevent error in searching for files. All files on the HardDisk can be downloaded with this command unless the files are RESTRICTED for downloading with the File Comment "RESTRICTED", this will prevent downloading of files you want never to be downloaded by your co-sysop, or anyone else with DS enabled.
+
+####  [ VS ] - Sysop Text View:
+
+This Command is exactly the same as the normal User Text View command, and has the added ability, that the sysop can View any file from any path on the HardDisk. All files can be viewed with this command, unless the RESTRICTED file comment "RESTRICTED" is used. This will prevent users from viewing private files of yours.
+
+
+### Regular User Commands:
+
+These commands are explained in detail. All the commands here can be chosen in the ACCESS ICONS for EXPRESS.
 
     @{" [<][>].....Fast Conf.joining " Link Cap100201}    @{" [ A ].......Alter File Flags " Link Cap100202}
     @{" [ B ]......Bulletins reading " Link Cap100203}    @{" [ C ].......Comment to Sysop " Link Cap100204}
@@ -270,23 +177,17 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
     @{" [ Z ]......Zippy Text Search " Link Cap100227}    @{" [ ZOOM ].........Zoo Mailing " Link Cap100228}
     @{" [ CF ].Set Conference Config " Link Cap100229}    @{" [ VO ]..........Voting Booth " Link Cap100230}
 
-  =======================================================================
-@endnode
-@node Cap100201 "[<][>] Fast Conference Joining Command"
-  =======================================================================
   [ < ] - Joining Conference Up&Down:
-  [ > ]   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+  [ > ]
+
     These two commands allows the user to join conferences by only using
     the '<' '>' keys. This will let the user go up one conference and
     down one conference. Example: User is in CONF. 3 and use the '>' key.
     so he will automatically join the one higher conference he has access
     to, and if he will use the '<' key again he will join CONF. 3 again.
-  =======================================================================
-@endnode
-@node Cap100202 "[ A ] - Alter File Flagging...."
-  =======================================================================
+
   [ A ] - Alter File Flags:
-          ~~~~~~~~~~~~~~~~
+
     This command allows the user to change the flagged file list
     without having to do a file listings and get a PAUSE...MORE
     prompt to change the flags.
@@ -314,12 +215,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
     Once a user exits the Clear prompt, it will once
     again show the list of flagged files and drop back
     to the MAIN MENU PROMPT.
-  =======================================================================
-@endnode
-@node Cap100203 "[ B ] - Bulletins reading...."
-  =======================================================================
+
   [ B ] - Bulletins:
-          ~~~~~~~~~
+
     This command allows the user to view bulletins that the sysop
     has made available.
     - First, the BBS checks to see if the file
@@ -332,12 +230,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
       returns back to the bulletin prompt.
     - If a user selects an invalid bulletin #, the BBS informs the user
       that there is no bulletin #{x} where {x} = the specified bulletin.
-  =======================================================================
-@endnode
-@node Cap100204 "[ C ] - Comment to Sysop...."
-  =======================================================================
+
   [ C ] - Comment to Sysop:
-          ~~~~~~~~~~~~~~~~
+
     This command is exactly the same as the regular ENTER MESSAGE command
     except that the message is addressed privately to the System-Operator.
     The TO: field is automatically filled with the User name on SLOT 1,
@@ -347,12 +242,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
     the <str>. This is very useful if you go to holiday and want your
     co-sysop to read the messages to you without typing "R" for read
     messages.
-  =======================================================================
-@endnode
-@node Cap100205 "[ D ] - Download File(s)...."
-  =======================================================================
+
   [ D ] - Download File(s):
-          ~~~~~~~~~~~~~~~~
+
     This command accesses the file transfer procedure for sending files
     from the system to the remote user. The flow-chart for this command
     is quite complex and is outlined below:
@@ -427,12 +319,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
    16. At this point, the download sequence is completed, and the BBS tells
        the user his new STATS before returning back to the MAIN MENU
        PROMPT.
-  =======================================================================
-@endnode
-@node Cap100206 "[ E ] - Enter a Message...."
-  =======================================================================
+
   [ E ] - Enter a Message:
-          ~~~~~~~~~~~~~~~
+
     This command allows the user to leave private or public mail to other
     users on the system.  There are several options with this command and
     they are outlined below.
@@ -516,12 +405,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
                        ACCESS ICON. If the Message the User writes is
                        an ALL or EALL message the user must have
                        "ACS.PUB_MSGFILES" turned on to do this.
-  =======================================================================
-@endnode
-@node Cap100207 "[ F ] - File Listings...."
-  =======================================================================
+
   [ F ] - File Listings:
-          ~~~~~~~~~~~~~
+
     This command allows a user to get Full directory listings of the
     catalogs maintained by the BBS. As mentioned before, this is
     specified in the Tooltype NDIRS=<numb> in the CONF ICON.
@@ -543,22 +429,16 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
        lines per screen point.
 
     5. On the pause prompt, you can select 'F' for flagging files.
-  =======================================================================
-@endnode
-@node Cap100208 "[ FS ] - Full Status View...."
-  =======================================================================
+
   [ FS ] - Full Status View:
-           ~~~~~~~~~~~~~~~~
+
     This option is used to allow the user to have a full view over his
     access status in each conference. It will display Bytes Down/Uploaded
     in each conference the user has access to and will display the RATIO
     too.
-  =======================================================================
-@endnode
-@node Cap100209 "[ G ] - GoodBye (LOGOFF)...."
-  =======================================================================
+
   [ G ] - Goodbye (LOGOFF):
-          ~~~~~~~~~~~~~~~~
+
     This option is used to end the current session with the host
     system by the remote user.  When the user hits 'G', the BBS
     performs several clean-up functions.
@@ -587,23 +467,17 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
     4. Now the BBS will try to open a Module called "LOGOFF" or
        "LOGOFF<node>". If the BBS will find such a module, it will
        be started.
-  =======================================================================
-@endnode
-@node Cap100210 "[ H ] - Help Page...."
-  =======================================================================
+
   [ H ] - Help:
-          ~~~~
+
     This command displays the on-line help text file for the user to
     refer to.
     At this command, the BBS looks for and displays the file :
     BBS:BBSHELP.TXT and if not found will say that No help is
     currently available.
-  =======================================================================
-@endnode
-@node Cap100211 "[ J ] - Join Conference...."
-  =======================================================================
+
   [ J ] - Join Conference:
-          ~~~~~~~~~~~~~~~
+
     This command is used to switch from the current conference to
     another conference that the user has access privilege to.
     The BBS looks for the file BBS:NODE{x}/JOINCONF{SEC}.TXT and
@@ -619,40 +493,28 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
     If the Option "RELATIVE_CONFERENCES" is turned on in the CONF.DEF
     ICON the BBS will only display the Conferences which the User has
     access to.
-  =======================================================================
-@endnode
-@node Cap100212 "[ M ] - Mode Select...."
-  =======================================================================
+
   [ M ] - Mode Select:
-          ~~~~~~~~~~~
+
     This command switches between ANSI color output or Plain Monochrome
     output on the users end.  When ANSI is on, the BBS tries to display
     files that have the extension by default. The normal plain
     (.TXT) files are reverted to if extension files are not
     found.
-  =======================================================================
-@endnode
-@node Cap100213 "[ RZ ] - Zmodem Upload Command...."
-  =======================================================================
+
   [ RZ ] - Zmodem Upload Command:
-           ~~~~~~~~~~~~~~~~~~~~~
+
     This command executes an immediate Zmodem upload.
-  =======================================================================
-@endnode
-@node Cap100214 "[ ^ ] - Extended Help Command...."
-  =======================================================================
+
   [ ^ ] - Extended Help Command:
-          ~~~~~~~~~~~~~~~~~~~~~
+
     This command allows a user to read the help files that yu have put in the
     BBS:help directory. The help commands may include MCI commands,
     like displaying UserNames to personalize the help commands or some other
     data over MCI.
-  =======================================================================
-@endnode
-@node Cap100215 "[ N ] - New Files Since Date...."
-  =======================================================================
+
   [ N ] - New Files Since Date:
-          ~~~~~~~~~~~~~~~~~~~~
+
     This command allows the user to list files from a specified date onwards
     or from the last time they called the system. In other words, with
     this command, users can see what the system has to offer in terms of
@@ -675,12 +537,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
 
     4. The Pause prompt works the same as described in the file
        listing section.
-  =======================================================================
-@endnode
-@node Cap100216 "[ O ] - Operator Page...."
-  =======================================================================
+
   [ O ] - Operator Page:
-          ~~~~~~~~~~~~~
+
     This command is used by the remote user to call the system operator
     for on-line chat.
 
@@ -717,21 +576,14 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
        chat when you are finished and the BBS will display the File
        BBS:NODE{x}/ENDCHAT.TXT. During chat, if ANSI mode is
        selected, your text will be a different color than the user ones.
-  =======================================================================
-@endnode
-@node Cap100217 "[ Q ] - Quiet Node...."
-  =======================================================================
+
   [ Q ] - Quiet Node:
-          ~~~~~~~~~~
+
     This command will change the Quiet Node option you choose for a node.
     With this command a user can prevent other users from  seeing them on
-    a node and can make him/herself like invisible.
-  =======================================================================
-@endnode
-@node Cap100218 "[ R ] - Read Mail...."
-  =======================================================================
+
   [ R ] - Read Mail:
-          ~~~~~~~~~
+
     This command is used to access the on-line mailing system to read
     mail either to the user or for all users.  It is also used when a
     certain message will be replied to.
@@ -791,23 +643,17 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
                 editing for the account the message is from. With this way
                 you can fast validate a NEWUSER by reading the message and
                 go to account editing.
-  =======================================================================
-@endnode
-@node Cap100219 "[ RL ] - RELOGON...."
-  =======================================================================
+
   [ RL ] - RELOGON:
-           ~~~~~~~
+
     This command will make a RELOGON at the Node you start it. This will
     drop the user back to the Normal LOGON and will start a Module called
     "RELOGON" or "RELOGON<node>" in SYSCMD Directory. If this Module
     is available it will be started and if it is finished the user will
     be dropped back to the LogonString.
-  =======================================================================
-@endnode
-@node Cap100220 "[ S ] - Status of On-Line User...."
-  =======================================================================
+
   [ S ] - Status of On-Line User:
-          ~~~~~~~~~~~~~~~~~~~~~~
+
     This command simply reports the users' current information pertaining
     to his account. This is in the form of:
 
@@ -828,20 +674,14 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
             Conf  Files    Bytes     Files    Bytes     Bytes Avail  Ratio
             ----  -------  --------- -------  --------- -----------  -----
                2>       0          0       0          0           0  DSBLD
-  =======================================================================
-@endnode
-@node Cap100221 "[ T ] - Time, at the system site...."
-  =======================================================================
+
   [ T ] - Time, at the system site:
-          ~~~~~~~~~~~~~~~~~~~~~~~~
+
     This command reports back to the user what the internal battery backed
     up clock at the BBS site is set at.  Local time/date stamp function.
-  =======================================================================
-@endnode
-@node Cap100222 "[ U ] - Upload File(s)...."
-  =======================================================================
+
   [ U ] - Upload File(s):
-          ~~~~~~~~~~~~~~
+
     This command puts the BBS in the file receive mode, where the remote
     user can send files to the system.
 
@@ -974,12 +814,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
        directory, if there are the BBS then moves the files to
        BBS:CONF/PARTUPLOAD as partially uploaded files from the
        current user ONLINE.
-  =======================================================================
-@endnode
-@node Cap100223 "[ V ] - View a Text File...."
-  =======================================================================
+
   [ V ] - View a Text File:
-          ~~~~~~~~~~~~~~~~
+
     This command allows the user to view the contents of a TEXT file
     located in the BBS:CONFNAME/UPLOAD directory. For Co-Sysop's with
     Access to SYSOP_VIEW in Access ICONS, TEXT files can be viewed
@@ -1006,12 +843,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
          ~~~~  will not be able to view the file. If an attempt was
                made then the users name will be annotated in the
                BBS:NODE{x}/CallersLog
-  =======================================================================
-@endnode
-@node Cap100224 "[ W ] - Write User Parameters...."
-  =======================================================================
+
   [ W ] - Write User Parameters:
-          ~~~~~~~~~~~~~~~~~~~~~
+
     This command allows the user to change some personal items pertaining
     to his account on the system.
     When called, this command brings up the following:
@@ -1040,44 +874,32 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
      that users without the necessary security cannot change their
      Name, Location, Phone or Password. For more information, refer to the
      documentation for the AmiConfig program.
-  =======================================================================
-@endnode
-@node Cap100225 "[ WHO ] - Node Information...."
-  =======================================================================
+
   [ WHO ] - Node Information:
-            ~~~~~~~~~~~~~~~~
+
     This command shows the user which users are ONLINE on the other nodes
     and what they are doing actually. If you choose QUIETNODE for a
     specified node, this node will be skipped in displaying this
     information.
-  =======================================================================
-@endnode
-@node Cap100226 "[ X ] - Expert Mode Toggle...."
-  =======================================================================
+
   [ X ] - Expert Mode Toggle:
-          ~~~~~~~~~~~~~~~~~~
+
     This command allows the user to switch between eXpert and Novice mode
     where expert mode will not display the menu unless a '?' is specified
     at the command line and Novice will Redisplay the menu after every
     command issued and completed.
-  =======================================================================
-@endnode
-@node Cap100227 "[ Z ] - Zippy Text Search...."
-  =======================================================================
+
   [ Z ] - Zippy Text Search:
-          ~~~~~~~~~~~~~~~~~
+
     This command allows the user to scan thru all the BBS:CONFNAME/DIR{x}
     files for a match for a specified string.
     When it finds a match, it displays the whole filespec including the
     description.
     If the NDIRS=<numb> tooltype reports zero or does not exist, then
     zippy search will not be functional.
-  =======================================================================
-@endnode
-@node Cap100228 "[ ZOOM ] - Zoo Mail...."
-  =======================================================================
+
   [ ZOOM ] - Zoo Mail:
-             ~~~~~~~~
+
        Zoo mail has been reinstalled into Ami-Express and now relies
        on current compression schemes provided by modem manufacturers
        instead of Zoo, as zoo has a tendency to crash the Amiga
@@ -1085,12 +907,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
        mail, (in LHA format if requested) from ALL accessible conferences
        into a freely downloadable file that will be automatically added
        to the flaglist for downloading.
-  =======================================================================
-@endnode
-@node Cap100229 "[ CF ] - Set Conference Configuration...."
-  =======================================================================
+
   [ CF ] - Set Conference Configuration:
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
        This command will allow your users to set the way express handles
        conferences. From here they can set the 'NEW FILE SCAN',
        'NEW MESSAGE SCAN', and turn 'OFF' and 'ON' what conferences they
@@ -1098,12 +917,9 @@ TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
 
        In the Conference Maintenance option in the Account editor you can
        also Globally set these options (F5).
-  =======================================================================
-@endnode
-@node Cap100230 "[ VO ] - Voting Booth...."
-  =======================================================================
+
   [ VO ] - Voting Booth:
-           ~~~~~~~~~~~~
+
        This Command requires ACS.MODIFY_VOTE for SYSOPS and ACS.VOTE
        for the users in the access icon.
 
