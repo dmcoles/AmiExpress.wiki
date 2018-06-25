@@ -24,6 +24,12 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * [\<extension\>.INFO](#extensioninfo)
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
 * [NODE(x)\<Directory\>](#nodedir)
+* * [CONNECT.DEF.INFO](#connectdefinfo)
+* * [WINDOW.DEF.INFO](#windowdefinfo)
+* * [TIMES.DEF.INFO](#timesdefinfo)
+* * [NRAMS<Directory>](#nramsdirectory)
+* * [SERIAL<Directory>](#serialdirectory)
+* * [MODEM<Directory>](#modemdirectory)
 * [NODE(x).INFO](#nodexinfo-1)
 * [PROTOCOLS\<Directory\>](#protocols-directory)
 * * [XPRTypes.INFO](#xprtypesinfo)
@@ -337,6 +343,48 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  USERMISC_NAME=\<path\>|This lets you specify an alternate location for your USER.MISC.|
 |  USERNUMBER_LOGIN   | tells acp to allow a user to login with his account number instead of his name/handle.|
 |  VIEW_PASSWORD      | This tooltype will allow you to see what users are typing in for there passwords and new user passwords.|
+
+### NODE<Directory>
+This ICON represents a Directory. This Directory is required to be within the BBS: directory.
+
+The following list are ICONS which should be placed in this directory:
+
+* [CONNECT.DEF.INFO](#connectdefinfo)
+* [WINDOW.DEF.INFO](#windowdefinfo)
+* [TIMES.DEF.INFO](#timesdefinfo)
+* [NRAMS<Directory>](#nramsdirectory)
+* [SERIAL<Directory>](#serialdirectory)
+* [MODEM<Directory>](#modemdirectory)
+
+### CONENECT.DEF.INFO
+This ICON should be placed in the NODE<x> directory and specifies special Connect Messages to change the BaudRate.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| \<connectmsg\>=\<baud\>  | if the Connect Message is the same the BaudRate will be changed to the specifies one.<BR>example:<BR>  CONNECT 2400/ARQ/MNP/MNP5=9600<BR>if the Connect message is the above one the hardware BaudRate will be changed to 9600 baud.<BR>NOTE:     This tooltype is not mandatory. It was basically introduced to allow older modems to show correct connect strings. i.e.: Older HST modems even though connected at 14400, only showed a connect string that wasdisplayed through the modem hardware as 9600. |
+
+### WINDOW.DEF.INFO
+This ICON should be placed in the NODE<x> directory and specifies the Window Prefs of the node.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  WINDOW.NUM_COLORS=   | Specifies the Number of Colors you want to have for the Node Window.|
+|  WINDOW.INTERLACE=    | Specifies that you want to have this window in HighRes-Interlace Mode.|
+|  WINDOW.LEFTEDGE=     | Specifies the beginning of the Node Window in the Left Edge.|
+|  WINDOW.TOPEDGE=      | Specifies the beginning of the Node Window in the Top Edge.|
+|  WINDOW.WIDTH=\<numb\>  | Specifies the WIDTH of the Node Window.|
+|  WINDOW.HEIGHT=\<numb\> | Specifies the HEIGHT of the Node Window.|
+|  WINDOW.STATBAR       | This turns on the STATBAR in the Node Window|
+|  WINDOW.ICONIFIED     | Specifies if you want to have the Node Window ICONIFIED if you start the ACP.CTRL.|
+|  WINDOW.TO_FRONT      | Specifies if you want the Node Window to pop up automatically when starting ACP.|
+
+### TIMES.DEF.INFO
+This ICON should be placed in the NODE<x> directory and specifies the special Times in which specifies BaudRate can call or not.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  START.\<baud\>=\<time\>  | Specifies the Start Time of the BaudRate |
+|  END.\<baud\>=\<time\>    | Specifies the End Time of the BaudRate<BR> - for maximal calling time place in:<BR> START.<baud>=0000<BR>END.<baud>=2359<BR>or choose the OVERRIDE_TIMES|
 
 ### Protocols Directory
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
