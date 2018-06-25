@@ -1,8 +1,8 @@
 Copyright (c) 1993-94  LightSpeed Technologies Inc. All Rights Reserved
 
-## Complete Run-Thru Docs for AmiExpress Professional v4.0
+Complete Run-Thru Docs for AmiExpress Professional v4.0
 
-### .: C O N T E N T S  O F  D O C U M E N T A T I O N :.
+### Contents of documentation
 
 * [[Introduction|introduction]]
 * [[Copyright Information|Copyright Information]]
