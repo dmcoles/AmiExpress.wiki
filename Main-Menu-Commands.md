@@ -42,16 +42,16 @@ Press the following keys to change the data of the User:
 
   C> Lets you change the password of the user you are looking at
 
-  D> Lets you change the phonenumber of the current user
+  D> Lets you change the phone number of the current user
 
   E> Lets you change the Ratio of the user you are looking at
 
   F> Here you can change the Conf.Access of the User
 
   G> Lets you change the Ratio Type of the User. From here you have 3 different Ratio Types:
-*    Ratio Type 0 = Bytes only
-*    Ratio Type 1 = Bytes & Files
-*    Ratio Type 2 = Files only
+* Ratio Type 0 = Bytes only
+* Ratio Type 1 = Bytes & Files
+* Ratio Type 2 = Files only
 
 The ratio type determines the way the Ratio will be calculated.
 
@@ -109,8 +109,7 @@ Now follows the normal commands in the Account Editing:
 
   [ - ]   - Will go on the previews user in the USERDATA.
 
-  [ ! ]   - This will activate the ACCOUNT CREDIT MAINTENANCE.  This feature allows you to keep track of paying users, The assumption is that if a user pays, then they are paying for a DISABLED ratio. CREDIT MAINTENANCE will let you establish the number of days that the credit account is to be in effect. During this time period the
-            user will be given an 'EFFECTIVE' DISABLED ratio. Their ratio does not actually change, but express will treat there account as a disabled ratio. So during the credit period an 'FS' command or 'S' command will reflect a DISABLED ratio. Once the credit account has expired, express will then use the ratio established for the user.
+  [ ! ]   - This will activate the ACCOUNT CREDIT MAINTENANCE.  This feature allows you to keep track of paying users, The assumption is that if a user pays, then they are paying for a DISABLED ratio. CREDIT MAINTENANCE will let you establish the number of days that the credit account is to be in effect. During this time period the user will be given an 'EFFECTIVE' DISABLED ratio. Their ratio does not actually change, but express will treat there account as a disabled ratio. So during the credit period an 'FS' command or 'S' command will reflect a DISABLED ratio. Once the credit account has expired, express will then use the ratio established for the user.
 
   [ @ ]   - Will bring you into the Conference Accounting. You MUST! have conference accounting on for this to work. Once in this area, you will be shown each conference, screen by screen, there you can edit the user's STATS for each conference. You go from conference to conference by using the +/- keys. Follow the screens to save and exit.
 
@@ -143,14 +142,20 @@ This command is basically the same as the previous with the option to specify fu
 
 ####     [ 5 ] - List System Directories:
 
-This command works just like the AmigaDos List command and displays the directory and sub-directories available for the specified path. The command can also display any comments (FILENOTES), attached to the files themselves.  When selected, AmiExpress will ask for the full path name and whether to include comments or not.
+This command works just like the AmigaDos List command and displays the directory and sub-directories available for the specified path.
+
+The command can also display any comments (FILENOTES), attached to the files themselves.  When selected, AmiExpress will ask for the full path name and whether to include comments or not.
 
 ####    [ 0 ] - Remote Shell:
-This Command has been removed currently in this version of express. There are some great doors with the same capabilities to replace this command. If you choose one of the great doors that are out, I Personally recommend the MALTESE FALCON's version. If you use FALCON's Shell door, remember that the spy command does not work with this version of Express, it was only able to handle 9 nodes. Express can now handle 32 nodes, so disable this command in the cfg, otherwise Install it as a normal door in your BBSCmd directory and choose the 0 button for that.
+This Command has been removed currently in this version of express. There are some great doors with the same capabilities to replace this command.
+
+If you choose one of the great doors that are out, I Personally recommend the MALTESE FALCON's version. If you use FALCON's Shell door, remember that the spy command does not work with this version of Express, it was only able to handle 9 nodes. Express can now handle 32 nodes, so disable this command in the cfg, otherwise Install it as a normal door in your BBSCmd directory and choose the 0 button for that.
 
 ####  [ DS ] - Sysop Download:
 
-This Command is exactly the same as the normal User Download command , but has the added ability with which the sysop can download files from any path on the HardDisk. The WILDCARD searching is removed in this command to prevent error in searching for files. All files on the HardDisk can be downloaded with this command unless the files are RESTRICTED for downloading with the File Comment "RESTRICTED", this will prevent downloading of files you want never to be downloaded by your co-sysop, or anyone else with DS enabled.
+This Command is exactly the same as the normal User Download command , but has the added ability with which the sysop can download files from any path on the HardDisk. The WILDCARD searching is removed in this command to prevent error in searching for files.
+
+All files on the HardDisk can be downloaded with this command unless the files are RESTRICTED for downloading with the File Comment "RESTRICTED", this will prevent downloading of files you want never to be downloaded by your co-sysop, or anyone else with DS enabled.
 
 ####  [ VS ] - Sysop Text View:
 
@@ -161,371 +166,157 @@ This Command is exactly the same as the normal User Text View command, and has t
 
 These commands are explained in detail. All the commands here can be chosen in the ACCESS ICONS for EXPRESS.
 
-####   [ < ] - Joining Conference Up & Down:
-####   [ > ]
+####   [ < ] [ > ] - Joining Conference Up & Down:
 
-    These two commands allows the user to join conferences by only using
-    the '<' '>' keys. This will let the user go up one conference and
-    down one conference. Example: User is in CONF. 3 and use the '>' key.
-    so he will automatically join the one higher conference he has access
-    to, and if he will use the '<' key again he will join CONF. 3 again.
+These two commands allows the user to join conferences by only using the '<' '>' keys. This will let the user go up one conference and down one conference.
+
+Example: User is in CONF. 3 and use the '>' key. so he will automatically join the one higher conference he has access to, and if he will use the '<' key again he will join CONF. 3 again.
 
 ####   [ A ] - Alter File Flags:
 
-    This command allows the user to change the flagged file list
-    without having to do a file listings and get a PAUSE...MORE
-    prompt to change the flags.
-    Chaining data is allowed, or the routine will prompt the user
-    for the information.
+This command allows the user to change the flagged file listwithout having to do a file listings and get a PAUSE...MORE prompt to change the flags. Chaining data is allowed, or the routine will prompt the user for the information.
 
-    First it will show the current list of flags.
+First it will show the current list of flags.
+>        No file flags
+>        Filename(s) to flag: (C)lear, (Enter)=none?
 
-    No file flags
-    Filename(s) to flag: (C)lear, (Enter)=none?
+At this prompt the user can:
+1. Enter new files to add to the flag list
+2. Enter 'C' to goto the clear flag prompt
 
-    At this prompt the user can:
-     1. Enter new files to add to the flag list
-     2. Enter 'C' to goto the clear flag prompt
+>        Filename(s) to Clear: (*)All, (Enter)=none?
 
-    Filename(s) to Clear: (*)All, (Enter)=none?
+At this prompt the user can:
+1. Enter filenames to remove from the flag list, WILDCARDS are valid, however they will only remove the first entry.
+2. Use '*' to remove all entries in the list.
+3. Hit Return to exit.
 
-    At this prompt the user can:
-     1. Enter filenames to remove from the flag list,
-        WILDCARDS are valid, however they will only
-        remove the first entry.
-     2. Use '*' to remove all entries in the list.
-     3. Hit Return to exit.
-
-    Once a user exits the Clear prompt, it will once
-    again show the list of flagged files and drop back
-    to the MAIN MENU PROMPT.
+Once a user exits the Clear prompt, it will once again show the list of flagged files and drop back to the MAIN MENU PROMPT.
 
 ####   [ B ] - Bulletins:
 
-    This command allows the user to view bulletins that the sysop
-    has made available.
-    - First, the BBS checks to see if the file
-      BBS:<CONF>/BULLETINS/BULLHELP.TXT is available; if not, it tells
-      the user that no bulletins are available in that conference.
-    - If the BBS:<CONF>/BULLETINS/BULLHELP.TXT is found, it is displayed
-      and the user is prompted to enter the bulletin # to view or '?' to
-      Redisplay the BULLHELP.TXT which is the bulletins menu.
-    - If a user selects a valid bulletin #, it is displayed and the BBS
-      returns back to the bulletin prompt.
-    - If a user selects an invalid bulletin #, the BBS informs the user
-      that there is no bulletin #{x} where {x} = the specified bulletin.
+This command allows the user to view bulletins that the sysop has made available.
+
+* First, the BBS checks to see if the file BBS:<CONF>/BULLETINS/BULLHELP.TXT is available; if not, it tells the user that no bulletins are available in that conference.
+* If the BBS:<CONF>/BULLETINS/BULLHELP.TXT is found, it is displayed and the user is prompted to enter the bulletin # to view or '?' to Redisplay the BULLHELP.TXT which is the bulletins menu.
+* If a user selects a valid bulletin #, it is displayed and the BBS returns back to the bulletin prompt.
+* If a user selects an invalid bulletin #, the BBS informs the user that there is no bulletin #{x} where {x} = the specified bulletin.
 
 ####   [ C ] - Comment to Sysop:
 
-    This command is exactly the same as the regular ENTER MESSAGE command
-    except that the message is addressed privately to the System-Operator.
-    The TO: field is automatically filled with the User name on SLOT 1,
-    which is the Sysop.
-    If the BBS located the tooltype "FORWARDMAIL= <str>" in the Conference
-    ICON is turned on, the Mail will be forwarded to the User named in
-    the <str>. This is very useful if you go to holiday and want your
-    co-sysop to read the messages to you without typing "R" for read
-    messages.
+This command is exactly the same as the regular ENTER MESSAGE command except that the message is addressed privately to the System-Operator. The TO: field is automatically filled with the User name on SLOT 1, which is the Sysop.
+
+If the BBS located the tooltype "FORWARDMAIL= <str>" in the Conference ICON is turned on, the Mail will be forwarded to the User named in the <str>. This is very useful if you go to holiday and want your co-sysop to read the messages to you without typing "R" for read messages.
 
 ####   [ D ] - Download File(s):
 
-    This command accesses the file transfer procedure for sending files
-    from the system to the remote user. The flow-chart for this command
-    is quite complex and is outlined below:
+This command accesses the file transfer procedure for sending files from the system to the remote user. The flow-chart for this command is quite complex and is outlined below:
 
-    1. If the ToolType NDIRS contains zero, the BBS informs the user
-       that there are no files to download from that conference.
-
-    2. The BBS displays the File BBS:CONF/DOWNLOADMSG.TXT
-
-    3. The BBS displays the users Download/Upload STATS.
-
-    4. The BBS calculates the ratio limits the user has before uploading
-       files to the system.
-
-    5. Next, it displays the transfer protocol the user take for default.
-       The User can change this protocols by using the "W" command.
-
-    6. If the user had specified 'DS' instead of just 'D' the download
-       is considered a sysop download and if the user is allowed to
-       use SYSOPDOWNLOAD, then the download can be made from any valid
-       AmigaDos path on the system.  If this is the case, the BBS asks
-       for the full path and filename. NO WILDCARDS ARE ALLOWED with a
-       Sysop Download.
-
-    7. The BBS asks the user to enter the filename(s).
-
-    8. Checks for special characters in the filename like ":/" etc.
-       If found, tells the users that special symbols may not be included
-       when downloading.
-
-    9. Full WILDCARDS are allowed when doing a regular download, but just
-       the * WILDCARD character alone is not allowed.
-
-   10. Now, the BBS scans the specified paths from the CONF ICON and
-       when it finds the file that the user requested, it displays the
-       file length in Kbytes, time required to download it at current baud
-       rate, and checks if the user has enough credits to download the
-       file.  If so, AmiExpress checks the filename against what is in
-       existing File Flag list and if it isn't already there, it adds it.
-       So, if the download sequence is aborted for any reason, just hitting
-       "D" again will download the flagged file.  To remove from flaglist,
-       the user would use the 'A' command.
-
-   11. Now the BBS checks if there is an Comment at the File like
-       "RESTRICTED" or "FREE DOWNLOAD" ... if there is a Comment like this
-       then the BBS will display some messages when the File has a comment
-       like "RESTRICTED" it is not not allowed to download this file and
-       the BBS will write a comment into the BBS:NODE{x}/CALLERSLOG that a
-       user tried to download this File... and with this comment you can`t
-       download this file with a level of 255 and sysop download also.. so
-       the file is 100% safe for downloading... if there is the comment
-       "FREE DOWNLOAD" the BBS will make this file free download and it
-       will costs no credits to download it...
-
-   12. After hitting return alone on a filespec prompt, the BBS re-checks
-       the totals to see if the batch is within the user's limits.
-
-   13. If so, AmiExpress asks either to start, abort, or automatically
-       logoff at the end of the transfer.  The 'G'oodbye after transfer
-       gives the user 10 seconds to change his mind after the transfer
-       before performing an automatic disconnect sequence.
-
-   14. At this point the download sequence is about to begin and so the
-       necessary information is written to the BBS:NODE{x}/UDLOG, if
-       turned on.
-
-   15. At the end of the download, if the users' security level is below
-       the one you choose for the tooltype KEEP_UPLOAD_CREDIT=<numb>, then
-       the user's number of downloads and number of bytes downloaded get
-       updated with the new download STATS.
-
-   16. At this point, the download sequence is completed, and the BBS tells
-       the user his new STATS before returning back to the MAIN MENU
-       PROMPT.
+1. If the ToolType NDIRS contains zero, the BBS informs the user that there are no files to download from that conference.
+2. The BBS displays the File BBS:CONF/DOWNLOADMSG.TXT
+3. The BBS displays the users Download/Upload STATS.
+4. The BBS calculates the ratio limits the user has before uploading files to the system.
+5. Next, it displays the transfer protocol the user take for default. The User can change this protocols by using the "W" command.
+6. If the user had specified 'DS' instead of just 'D' the download is considered a sysop download and if the user is allowed to use SYSOPDOWNLOAD, then the download can be made from any valid AmigaDos path on the system.  If this is the case, the BBS asks for the full path and filename. NO WILDCARDS ARE ALLOWED with a Sysop Download.
+7. The BBS asks the user to enter the filename(s).
+8. Checks for special characters in the filename like ":/" etc. If found, tells the users that special symbols may not be included when downloading.
+9. Full WILDCARDS are allowed when doing a regular download, but just the * WILDCARD character alone is not allowed.
+10. Now, the BBS scans the specified paths from the CONF ICON and when it finds the file that the user requested, it displays the file length in Kbytes, time required to download it at current baud rate, and checks if the user has enough credits to download the file.  If so, AmiExpress checks the filename against what is in existing File Flag list and if it isn't already there, it adds it. So, if the download sequence is aborted for any reason, just hitting "D" again will download the flagged file.  To remove from flaglist, the user would use the 'A' command.
+11. Now the BBS checks if there is an Comment at the File like "RESTRICTED" or "FREE DOWNLOAD" ... if there is a Comment like this then the BBS will display some messages when the File has a comment like "RESTRICTED" it is not not allowed to download this file and the BBS will write a comment into the BBS:NODE{x}/CALLERSLOG that a user tried to download this File... and with this comment you can`t download this file with a level of 255 and sysop download also.. so the file is 100% safe for downloading... if there is the comment "FREE DOWNLOAD" the BBS will make this file free download and it will costs no credits to download it...
+12. After hitting return alone on a filespec prompt, the BBS re-checks the totals to see if the batch is within the user's limits.
+13. If so, AmiExpress asks either to start, abort, or automatically logoff at the end of the transfer.  The 'G'oodbye after transfer gives the user 10 seconds to change his mind after the transfer before performing an automatic disconnect sequence.
+14. At this point the download sequence is about to begin and so the necessary information is written to the BBS:NODE{x}/UDLOG, if turned on.
+15. At the end of the download, if the users' security level is below the one you choose for the tooltype KEEP_UPLOAD_CREDIT=<numb>, then the user's number of downloads and number of bytes downloaded get updated with the new download STATS.
+16. At this point, the download sequence is completed, and the BBS tells the user his new STATS before returning back to the MAIN MENU PROMPT.
 
 ####   [ E ] - Enter a Message:
 
-    This command allows the user to leave private or public mail to other
-    users on the system.  There are several options with this command and
-    they are outlined below.
-
-    1. Asks for who to send it to.  If a WILDCARD is used the search
-       will find the first user that fits the WILDCARD and will display
-       it and then ask if its correct, if the user says no then it
-       will search forward.  If it doesn't find the user it will
-       exit back to the MainMenu prompt.
-
-    2. If the user just hits return on the TO: prompt it will send
-       the message to ALL.
-
-    3. A feature added in is to be able to leave a message to
-       "EALL" this means to EMAIL ALL people, this is only usable
-       by users you give access to writing EALL Messages by changing
-       the tooltype in the ACCESS ICON for the User. What this does is to
-       leave ONE message to ALL USERS , when a person calls
-       the system it searches for mail in that conference to that
-       user it will say they have mail, from the user that left the
-       "EALL" message.  The TO: will show the user who is receiving
-       the message with "(ALL)" after their name.  The message can
-       only be deleted by the sender or a user with SYSOP access
-
-    4. Another name that is valid in the TO: prompt is SYSOP, this
-       will be replaced by the Name of the SYSOP, in user slot 1
-
-    5. Next prompt is the Subject of the message, if the user just
-       hits return it will exit out of the enter message
-
-    6. The BBS will now ask if the message is to be readable only
-       by the receiver of the message or it will be public.
-
-    7. If you have the optional Full-Screen editor installed, the BBS will
-       now ask you whether you want to use the Full-Screen editor. The user
-       has the option what editor he/she wants with the 'W' command if the
-       sysop has chosen to have it so.
-
-    8. Now the user has entered the message editor. The following commands
-       assume you have entered the internal Line-Editor.
-
-    9. Tabs now work in the editor, they are indicated by a '|' in
-       the header.
-
-   10. CTRL-X in the message editor will delete the current line.
-
-   11. If you hit a return on a blank line you will exit the edit
-       to the edit command prompt.
-
-   12. The options are:
-
-        1. <A>bort   - Abort entering the message
-
-        2. <C>ont    - Continue entering the message, this option will
-                       print the last line with text and put the cursor
-                       at the end of the line.
-
-        3. <D>elete  - Allows a user to delete a specific line.
-
-        4. <E>dit    - Allows the user to change text within a line.
-
-        5. <F>ile    - Allows a user with tooltype SYSOP_DOWNLOAD to attach
-                       a file to download to the message. This option
-                       will ask for the filename to attach to the message
-                       and if you wanted the file deleted with the
-                       message as its deleted.
-
-        6. <M>ci List- If you have a MCI Header in your Message, you are
-                       able to use this function. This function will
-                       display you the whole text with all MCI comment
-                       in it.
-
-        7. <L>ist    - List the message to the screen.
-
-        8. <S>ave    - Saves the message.
-
-        9. <X>fer    - Allows a User to upload a file into the MSGBASE
-                       and make this file automatically ATTACHED at a
-                       Message. To allow the user to do this he must
-                       have the tooltype "ACS.PRI_MSGFILES" in his
-                       ACCESS ICON. If the Message the User writes is
-                       an ALL or EALL message the user must have
-                       "ACS.PUB_MSGFILES" turned on to do this.
+This command allows the user to leave private or public mail to other users on the system.  There are several options with this command and they are outlined below.
+1. Asks for who to send it to.  If a WILDCARD is used the search will find the first user that fits the WILDCARD and will display it and then ask if its correct, if the user says no then it will search forward.  If it doesn't find the user it will exit back to the MainMenu prompt.
+2. If the user just hits return on the TO: prompt it will send the message to ALL.
+3. A feature added in is to be able to leave a message to "EALL" this means to EMAIL ALL people, this is only usable by users you give access to writing EALL Messages by changing the tooltype in the ACCESS ICON for the User. What this does is to leave ONE message to ALL USERS , when a person calls the system it searches for mail in that conference to that user it will say they have mail, from the user that left the "EALL" message.  The TO: will show the user who is receiving the message with "(ALL)" after their name.  The message can only be deleted by the sender or a user with SYSOP access
+4. Another name that is valid in the TO: prompt is SYSOP, this will be replaced by the Name of the SYSOP, in user slot 1
+5. Next prompt is the Subject of the message, if the user justhits return it will exit out of the enter message
+6. The BBS will now ask if the message is to be readable only by the receiver of the message or it will be public.
+7. If you have the optional Full-Screen editor installed, the BBS will now ask you whether you want to use the Full-Screen editor. The user has the option what editor he/she wants with the 'W' command if the sysop has chosen to have it so.
+8. Now the user has entered the message editor. The following commands assume you have entered the internal Line-Editor.
+9. Tabs now work in the editor, they are indicated by a '|' in the header.
+10. CTRL-X in the message editor will delete the current line.
+11. If you hit a return on a blank line you will exit the edit to the edit command prompt.
+12. The options are:
+* \<A\>bort   - Abort entering the message
+* \<C\>ont    - Continue entering the message, this option will print the last line with text and put the cursor at the end of the line.
+* \<D\>elete  - Allows a user to delete a specific line.
+* \<E\>dit    - Allows the user to change text within a line.
+* \<F\>ile    - Allows a user with tooltype SYSOP_DOWNLOAD to attach a file to download to the message. This option will ask for the filename to attach to the message and if you wanted the file deleted with the message as its deleted.
+* \<M\>ci List- If you have a MCI Header in your Message, you are able to use this function. This function will
+                       display you the whole text with all MCI comment in it.
+* \<L\>ist    - List the message to the screen.
+* \<S\>ave    - Saves the message.
+* \<X\>fer    - Allows a User to upload a file into the MSGBASE and make this file automatically ATTACHED at a Message. To allow the user to do this he must have the tooltype "ACS.PRI_MSGFILES" in his ACCESS ICON. If the Message the User writes is an ALL or EALL message the user must have "ACS.PUB_MSGFILES" turned on to do this.
 
 ####   [ F ] - File Listings:
 
-    This command allows a user to get Full directory listings of the
-    catalogs maintained by the BBS. As mentioned before, this is
-    specified in the Tooltype NDIRS=<numb> in the CONF ICON.
+This command allows a user to get Full directory listings of the catalogs maintained by the BBS. As mentioned before, this is specified in the Tooltype NDIRS=<numb> in the CONF ICON.
 
-    1. If the number of directories in the conference is zero
-       or NDIRS is zero, then the BBS will display
-       "No files available in this conference." And drop the user
-       back to the main prompt.
-
-    2. Displays the file BBS:CONF/FILEHELP.TXT only if
-       all the options were not specified on the command line.
-
-    3. It will then ask for the directory to list including the
-       'H'old directory. The hold directory can only be used
-       by a user with access greater than 200.
-
-    4. The specified directory will be displayed and will pause
-       if the NS hasn't already been specified, at the users
-       lines per screen point.
-
-    5. On the pause prompt, you can select 'F' for flagging files.
+1. If the number of directories in the conference is zero or NDIRS is zero, then the BBS will display "No files available in this conference." And drop the user back to the main prompt.
+2. Displays the file BBS:CONF/FILEHELP.TXT only if all the options were not specified on the command line.
+3. It will then ask for the directory to list including the 'H'old directory. The hold directory can only be used by a user with access greater than 200.
+4. The specified directory will be displayed and will pause if the NS hasn't already been specified, at the users lines per screen point.
+5. On the pause prompt, you can select 'F' for flagging files.
 
 ####   [ FS ] - Full Status View:
 
-    This option is used to allow the user to have a full view over his
-    access status in each conference. It will display Bytes Down/Uploaded
-    in each conference the user has access to and will display the RATIO
-    too.
+This option is used to allow the user to have a full view over his access status in each conference. It will display Bytes Down/Uploaded in each conference the user has access to and will display the RATIO too.
 
 ####   [ G ] - Goodbye (LOGOFF):
 
-    This option is used to end the current session with the host
-    system by the remote user.  When the user hits 'G', the BBS
-    performs several clean-up functions.
+This option is used to end the current session with the host system by the remote user.  When the user hits 'G', the BBS performs several clean-up functions.
 
-    1. First checks to see if there was a ZoomMail that hasn't
-       been downloaded, if there was it would ask if the user
-       wanted to leave anyway.
-
-    2. The system then checks to see if there were any partial
-       uploads that the user hasn't finished sending yet.  If
-       so then it would let the user know and ask if he wanted
-       to leave anyway.  If the user didn't want to leave, then
-       the BBS would ask if the user wanted to view the files.
-       If the user did want to view them, then the BBS would go
-       into the resume routine showing the user the filename
-       and filesize, then ask if he wanted to resume on that
-       particular file.  If not then the BBS would ask if the user
-       wanted to delete the file.  If the user didn't want to
-       delete the file then the BBS would go to the next file
-       that was to be resumed.
-
-    3. If the user hadn't specified the 'Q' at the ANSI color
-       prompt, or the SUPPRESS_QLOGON is given the BBS would
-       display the file: BBS:NODE{x}/LOGOFF.TXT.
-
-    4. Now the BBS will try to open a Module called "LOGOFF" or
-       "LOGOFF<node>". If the BBS will find such a module, it will
-       be started.
+1. First checks to see if there was a ZoomMail that hasn't been downloaded, if there was it would ask if the user wanted to leave anyway.
+2. The system then checks to see if there were any partial uploads that the user hasn't finished sending yet.  If so then it would let the user know and ask if he wanted to leave anyway.  If the user didn't want to leave, then the BBS would ask if the user wanted to view the files. If the user did want to view them, then the BBS would go into the resume routine showing the user the filename and filesize, then ask if he wanted to resume on that particular file.  If not then the BBS would ask if the user wanted to delete the file.  If the user didn't want to delete the file then the BBS would go to the next file that was to be resumed.
+3. If the user hadn't specified the 'Q' at the ANSI color prompt, or the SUPPRESS_QLOGON is given the BBS would display the file: BBS:NODE{x}/LOGOFF.TXT.
+4. Now the BBS will try to open a Module called "LOGOFF" or "LOGOFF<node>". If the BBS will find such a module, it will be started.
 
 ####   [ H ] - Help:
 
-    This command displays the on-line help text file for the user to
-    refer to.
-    At this command, the BBS looks for and displays the file :
-    BBS:BBSHELP.TXT and if not found will say that No help is
-    currently available.
+This command displays the on-line help text file for the user to refer to. At this command, the BBS looks for and displays the file :
+
+      BBS:BBSHELP.TXT
+
+If not found will say that No help is currently available.
 
 ####   [ J ] - Join Conference:
 
-    This command is used to switch from the current conference to
-    another conference that the user has access privilege to.
-    The BBS looks for the file BBS:NODE{x}/JOINCONF{SEC}.TXT and
-    tries to display it.  If not found, it will print a message
-    informing the user that the file is missing.
-    Then, prompts the user to enter the number of the conference they
-    wish to join.  If the user does not have access to the requested
-    conference, then the BBS will tell the user that they don't have
-    access to that conference.
-    If the user has access to the requested conference, AmiExpress
-    switches to that conference and checks for mail for the user, and
-    then display any appropriate bulletin files if they exist.
-    If the Option "RELATIVE_CONFERENCES" is turned on in the CONF.DEF
-    ICON the BBS will only display the Conferences which the User has
-    access to.
+This command is used to switch from the current conference to another conference that the user has access privilege to. The BBS looks for the file BBS:NODE{x}/JOINCONF{SEC}.TXT and tries to display it.  If not found, it will print a message informing the user that the file is missing. Then, prompts the user to enter the number of the conference they wish to join.  If the user does not have access to the requested conference, then the BBS will tell the user that they don't have access to that conference.
+
+If the user has access to the requested conference, AmiExpress switches to that conference and checks for mail for the user, and then display any appropriate bulletin files if they exist.
+
+If the Option "RELATIVE_CONFERENCES" is turned on in the CONF.DEF ICON the BBS will only display the Conferences which the User has access to.
 
 ####   [ M ] - Mode Select:
 
-    This command switches between ANSI color output or Plain Monochrome
-    output on the users end.  When ANSI is on, the BBS tries to display
-    files that have the extension by default. The normal plain
-    (.TXT) files are reverted to if extension files are not
-    found.
+This command switches between ANSI color output or Plain Monochrome output on the users end.  When ANSI is on, the BBS tries to display files that have the extension by default. The normal plain (.TXT) files are reverted to if extension  files are not found.
 
 ####   [ RZ ] - Zmodem Upload Command:
 
-    This command executes an immediate Zmodem upload.
+This command executes an immediate Zmodem upload.
 
 ####   [ ^ ] - Extended Help Command:
 
-    This command allows a user to read the help files that yu have put in the
-    BBS:help directory. The help commands may include MCI commands,
-    like displaying UserNames to personalize the help commands or some other
-    data over MCI.
+This command allows a user to read the help files that yu have put in the BBS:help directory. The help commands may include MCI commands, like displaying UserNames to personalize the help commands or some other data over MCI.
 
 ####   [ N ] - New Files Since Date:
 
-    This command allows the user to list files from a specified date onwards
-    or from the last time they called the system. In other words, with
-    this command, users can see what the system has to offer in terms of
-    files since their last call.
-
-    1. If the number of directories in the conference is zero
-       then the BBS will display "No files available in this
-       conference." And drop the user back to the main prompt.
-
-    2. It will then ask for the date they want to list from.
-       The last date they were on will be the default, this is
-       selected by just hitting return alone.  Entering the date
-       to list from must be done as MM-DD-YY.
-
-    3. Next, the BBS asks for the directory to search thru.  An 'A'
-       can be used to list all directories, also 'U' can be
-       specified for the upload directory.  And H for the hold
-       directory. The hold directory can only be used by a user
-       with access greater than 200.
-
-    4. The Pause prompt works the same as described in the file
-       listing section.
+This command allows the user to list files from a specified date onwards  or from the last time they called the system. In other words, with this command, users can see what the system has to offer in terms of files since their last call.
+1. If the number of directories in the conference is zero then the BBS will display "No files available in this conference." And drop the user back to the main prompt.
+2. It will then ask for the date they want to list from. The last date they were on will be the default, this is selected by just hitting return alone.  Entering the date to list from must be done as MM-DD-YY.
+3. Next, the BBS asks for the directory to search thru.  An 'A' can be used to list all directories, also 'U' can be specified for the upload directory.  And H for the hold directory. The hold directory can only be used by a user with access greater than 200.
+4. The Pause prompt works the same as described in the file listing section.
 
 ####   [ O ] - Operator Page:
 
-    This command is used by the remote user to call the system operator
-    for on-line chat.
+This command is used by the remote user to call the system operator for on-line chat.
 
     1. First of all Express will check the SysopPageCounter to see if
        the user already paged the sysop. If the user paged the sysop
