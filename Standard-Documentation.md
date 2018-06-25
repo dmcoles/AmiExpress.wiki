@@ -14,74 +14,51 @@ Now if all nodes are showing 'Awaiting Connect' do the following:
 * Press the NODE 0 button
 
 This will take you into account editing, you should see the following:
+>     S>earch by name  N>ew account editing C>redit Accounts
+>     Edit Which Account?
 
-> S>earch by name  N>ew account editing C>redit Accounts
->
-> Edit Which Account?
-
-#### 1.Type 1 then press **RETURN**
-
+1. Type 1 then press **RETURN**
 This will take you into account number one, which is yours. You should see the following information:
-                                                                                       
+```
  ACTIVE [1]   BAUD: 14400                                                             
-                                                                                       
- A> Name: User Name-------------------30  B> Real Name: Joseph Hodge                   
-
+ A> Name: User Name                 B> Real Name: Joseph Hodge                   
  C> Loc.: location                  D> Pass ..........: ENCRYPTED
-
  E> Phone Number ..: 800-555-1212   G> Area Name......: Standard
-
  F> Ratio .........: 0              I> Sec_Level .....: 255
-
  H> Ratio Type ....: 0     <-Byte)  K> AutoReJoin ....: 1
-
  J> Uploads .......: 0              M> Messages_Posted: 0
-
  L> Downloads .....: 0              O> New_User ......: No  #Calls: 0
-
  N> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
-
  P> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
-
  Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
-
  R> Time_Total: [0       ] mins     Y> Cps Up: 0         Z> Cps DN: 0
-
  S> Time_Limit: [0       ] mins     T> Time_Used: [0       ] mins  W> UUCP: 0
-
  U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
 
- 
-
  X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
-
  TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
+```
 
+2. Press the letter A, this will let you put your user name on your account.
 
-  2> Press the letter A, this will let you put your user name on your
-     account.
+3. Press the letter B, this will let you setup your real name, if you want to have access to internet ect.
 
-  3> Press the letter B, this will let you setup your real name,
-     if you want to have access to internet ect.
+4. Press the letter C, this will let you setup an address, group name or whatever you like.
 
-  4> Press the letter C, this will let you setup an address, group name
-     or whatever you like.
+5. Press the letter D, this will let you assign yourself a password.
 
-  5 Press the letter D, this will let you assign yourself a password.
+6. Press the letter E, this will let you out your phone number in.
 
-  6> Press the letter E, this will let you out your phone number in.
+7. Now you can press a number between 1 and 8 for account defaults.
 
-  7> Now you can press a number between 1 and 8 for account defaults.
+8. Make sure that your Time_Limit is not 0.
 
-  8> Make sure that your Time_Limit is not 0.
+9. Press the tilde '~' to save the account.
 
-  9> Press the tilde '~' to save the account,.
-
-  Here is a sample of a completed sysop account:
-
---------------------------------------------------------------------------------
-  ACTIVE [1]   BAUD: 14400
-A> Name: User Name-------------------30  B> Real Name: Joseph Hodge
+Here is a sample of a completed sysop account:
+```
+ACTIVE [1]   BAUD: 14400
+A> Name: User Name                 B> Real Name: Joseph Hodge
 C> Loc.: location                  D> Pass ..........: ENCRYPTED
 E> Phone Number ..: 800-555-1212   G> Area Name......: Standard
 F> Ratio .........: 0              I> Sec_Level .....: 255
@@ -97,18 +74,13 @@ U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
 
 X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
 TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
+```
+9. Press the TAB key to complete the editing.
 
---------------------------------------------------------------------------------
+Now you should see the following:
+>           S>earch by name  N>ew account editing C>redit Accounts
+>           Edit Which Account?
 
-  9> Press the TAB key to complete the editing.
+10. Press return to exit account editing.
 
-         Now you should see the following:
-         -------------------------------------
-           S>earch by name  N>ew account editing C>redit Accounts
-           Edit Which Account?
-         -------------------------------------
-
-  10> Press return to exit account editing.
-
-  11> Select the close gadget to return to the workbench screen. This
-      will also of course close the BBS Window.
+11. Select the close gadget to return to the workbench screen. This will also of course close the BBS Window.
