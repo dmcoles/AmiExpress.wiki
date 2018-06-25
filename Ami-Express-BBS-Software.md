@@ -1,8 +1,8 @@
 Copyright (c) 1993-94  LightSpeed Technologies Inc.
 All Rights Reserved
 
-## /X Documentation (c)1993-94 L.Speed Technologies Inc.(August 02 1994, 01:06:01)
-###            .: C O N T E N T S  O F  D O C U M E N T A T I O N :.
+# /X Documentation (c)1993-94 L.Speed Technologies Inc.(August 02 1994, 01:06:01)
+##            .: C O N T E N T S  O F  D O C U M E N T A T I O N :.
 
 * [[Introduction|introduction]]
 * [[Copyright Information|Copyright Information]]
