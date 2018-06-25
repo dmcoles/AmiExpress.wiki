@@ -11,13 +11,11 @@ In order to get AmiExpress work perfectly you have to add the following things a
 
 Making AmiExpress resident:
 
-1. change all nodestart tooltypes in the NODE icons to reflect the
-     following:
+1. change all nodestart tooltypes in the NODE icons to reflect the following:
 ```
      NODESTART=express
 ```
-2. Update your s:User-StartUp script by adding the following after
-     your BBS Assignment:
+2. Update your s:User-StartUp script by adding the following after your BBS Assignment:
 
 ```
      RESIDENT EXPRESS BBS:EXPRESS
