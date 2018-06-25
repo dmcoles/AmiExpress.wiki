@@ -1062,33 +1062,16 @@ DT_GOODFILE       Allows you to set the results of a tested file after
                   NOTE: This command is only useful with the SYSCmd door
                   called FILECHECK.
 (FUNCTION #: 529 )
-=========================================================================
-@endnode
-@node Cap1103 "Traditional Interface Module (TIM)
-=========================================================================
 
-  The Traditional interface provides the capability to run "DOORS"
-  designed for other Bulletin  Board Systems. This is not to say that it
-  will interpret all "DOORS" but some may work. The traditional interface
-  requires a file called PARADOOR, which is supplied with AmiExpress and
-  must be located in a path that AmiExpress can find. If a CARRIER LOSS
-  is detected or a keyboard TIMEOUT is detected, the BBS will notify the
-  Module, but it is up to the Module to do an orderly halt.  Most door
-  programmers know how to close their doors properly. AmiExpress
-  automatically launches the PARADOOR so please do not run it yourself.
+#### Traditional Interface Module (TIM)
 
-=========================================================================
-@endnode
-@node Cap1104 "AmiExpress Interface Module System (XIM)...."
-=========================================================================
+The Traditional interface provides the capability to run "DOORS" designed for other Bulletin  Board Systems. This is not to say that it will interpret all "DOORS" but some may work. The traditional interface requires a file called PARADOOR, which is supplied with AmiExpress and must be located in a path that AmiExpress can find. If a CARRIER LOSS is detected or a keyboard TIMEOUT is detected, the BBS will notify the Module, but it is up to the Module to do an orderly halt.  Most door programmers know how to close their doors properly. AmiExpress automatically launches the PARADOOR so please do not run it yourself.
 
-  My interface is by far the best of all of these put together, it
-  allows you to do a lot of stuff. The best part about this interface is
-  you don't need a separate program to access it. There will be a lot of
-  Modules out for this in the near future, we have several being made
-  right now.
+#### AmiExpress Interface Module System (XIM)....
 
+My interface is by far the best of all of these put together, it allows you to do a lot of stuff. The best part about this interface is you don't need a separate program to access it. There will be a lot of Modules out for this in the near future, we have several being made right now.
 
+```
         ___________ message structure for use with the XIMs
        |            NOTE: RexxDoors are translated to the same structure
        v            ~~~~  via the REXXDOOR utility
@@ -1104,38 +1087,29 @@ struct JHMessage
   struct Process *task; <----- see BB_GETTASK below
 
 } ;
+```
 
 PORTNAME: The portname for the XIMs is 'AEDoorPort(n)' ie: AEDoorPort1
 
 #### AmiExpress CLI Interface (XIM)...."
 
-  This new interface can be used to run CLI doors. Not all doors will
-  work correctly. You will have to experiment.
+This new interface can be used to run CLI doors. Not all doors will work correctly. You will have to experiment.
 
-  Setup procedure:
+Setup procedure:
 
-        1st: You must have Fifo-Handler in your L: directory, and also
-             you must have a Fifo.Library in your Libs: directory. You must
-             have at least version 0.4 of the Fifo.Library.
+1. You must have Fifo-Handler in your L: directory, and also you must have a Fifo.Library in your Libs: directory. You must have at least version 0.4 of the Fifo.Library.
 
-        2nd: You must add these lines to your user-startup,
+2. You must add these lines to your user-startup,
 
-             -------> assign AXCLI: DOORS:CliConFigs
-             -------> run >NIL: <NIL: L:Fifo-Handler
+       assign AXCLI: DOORS:CliConFigs
+       run >NIL: <NIL: L:Fifo-Handler
 
-        3rd: You must create a directory in your doors: called cliconfigs.
-             This directory will store the config files for each door run.
-             They must have the door name and a .cfg behind it. These cfg
-             files control the paths to the doors, and the commands allowed
-             and not allowed with your keys.
-
-    THIS IS AN EXAMPLE CFG FILE:
+3. You must create a directory in your doors: called cliconfigs. This directory will store the config files for each door run. They must have the door name and a .cfg behind it. These cfg files control the paths to the doors, and the commands allowed and not allowed with your keys.
 
             doors:contris/contris! ~N
             BREAK_C
 
-        The first line is the execution line. Any following line is the
-        filter options, which are as follows:
+The first line is the execution line. Any following line is the filter options, which are as follows:
 
             BREAK_C -----> Allows Ctrl C
             BREAK_D -----> Allows Ctrl D
@@ -1143,14 +1117,8 @@ PORTNAME: The portname for the XIMs is 'AEDoorPort(n)' ie: AEDoorPort1
             BREAK_F -----> Allows Ctrl F
             RAWMODE -----> Allows Unfiltered IO
 
-                  ~~~~~~~~~~~~ WARNING ~~~~~~~~~~~~~~
+##### WARNING
 
-        As you can see, the CLI Doors are VERY DANGEROUS. If
-        you have a wrong option in the cfg file, you could be
-        opening your whole bbs up for the taking. I really mean
-        taking. A use might be able to Break the CLI and get into
-        your system And you know what that means.
+As you can see, the CLI Doors are VERY DANGEROUS. If you have a wrong option in the cfg file, you could be opening your whole bbs up for the taking. I really mean taking. A use might be able to Break the CLI and get into your system And you know what that means.
 
-        We suggest you research the use of the multi-user file system for
-        security. WE WILL NOT BE HELD RESPONSIBLE IF SOMEONE BREAKS INTO
-        YOUR SYSTEM. YOU HAVE BEEN WARNED.
+We suggest you research the use of the multi-user file system for security. WE WILL NOT BE HELD RESPONSIBLE IF SOMEONE BREAKS INTO YOUR SYSTEM. YOU HAVE BEEN WARNED.
