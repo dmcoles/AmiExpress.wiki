@@ -161,8 +161,8 @@ This Command is exactly the same as the normal User Text View command, and has t
 
 These commands are explained in detail. All the commands here can be chosen in the ACCESS ICONS for EXPRESS.
 
-  [ < ] - Joining Conference Up & Down:
-  [ > ]
+####   [ < ] - Joining Conference Up & Down:
+####   [ > ]
 
     These two commands allows the user to join conferences by only using
     the '<' '>' keys. This will let the user go up one conference and
@@ -170,7 +170,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     so he will automatically join the one higher conference he has access
     to, and if he will use the '<' key again he will join CONF. 3 again.
 
-  [ A ] - Alter File Flags:
+####   [ A ] - Alter File Flags:
 
     This command allows the user to change the flagged file list
     without having to do a file listings and get a PAUSE...MORE
@@ -200,7 +200,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     again show the list of flagged files and drop back
     to the MAIN MENU PROMPT.
 
-  [ B ] - Bulletins:
+####   [ B ] - Bulletins:
 
     This command allows the user to view bulletins that the sysop
     has made available.
@@ -215,7 +215,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     - If a user selects an invalid bulletin #, the BBS informs the user
       that there is no bulletin #{x} where {x} = the specified bulletin.
 
-  [ C ] - Comment to Sysop:
+####   [ C ] - Comment to Sysop:
 
     This command is exactly the same as the regular ENTER MESSAGE command
     except that the message is addressed privately to the System-Operator.
@@ -227,7 +227,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     co-sysop to read the messages to you without typing "R" for read
     messages.
 
-  [ D ] - Download File(s):
+####   [ D ] - Download File(s):
 
     This command accesses the file transfer procedure for sending files
     from the system to the remote user. The flow-chart for this command
@@ -304,7 +304,7 @@ These commands are explained in detail. All the commands here can be chosen in t
        the user his new STATS before returning back to the MAIN MENU
        PROMPT.
 
-  [ E ] - Enter a Message:
+####   [ E ] - Enter a Message:
 
     This command allows the user to leave private or public mail to other
     users on the system.  There are several options with this command and
@@ -390,7 +390,7 @@ These commands are explained in detail. All the commands here can be chosen in t
                        an ALL or EALL message the user must have
                        "ACS.PUB_MSGFILES" turned on to do this.
 
-  [ F ] - File Listings:
+####   [ F ] - File Listings:
 
     This command allows a user to get Full directory listings of the
     catalogs maintained by the BBS. As mentioned before, this is
@@ -414,14 +414,14 @@ These commands are explained in detail. All the commands here can be chosen in t
 
     5. On the pause prompt, you can select 'F' for flagging files.
 
-  [ FS ] - Full Status View:
+####   [ FS ] - Full Status View:
 
     This option is used to allow the user to have a full view over his
     access status in each conference. It will display Bytes Down/Uploaded
     in each conference the user has access to and will display the RATIO
     too.
 
-  [ G ] - Goodbye (LOGOFF):
+####   [ G ] - Goodbye (LOGOFF):
 
     This option is used to end the current session with the host
     system by the remote user.  When the user hits 'G', the BBS
@@ -452,7 +452,7 @@ These commands are explained in detail. All the commands here can be chosen in t
        "LOGOFF<node>". If the BBS will find such a module, it will
        be started.
 
-  [ H ] - Help:
+####   [ H ] - Help:
 
     This command displays the on-line help text file for the user to
     refer to.
@@ -460,7 +460,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     BBS:BBSHELP.TXT and if not found will say that No help is
     currently available.
 
-  [ J ] - Join Conference:
+####   [ J ] - Join Conference:
 
     This command is used to switch from the current conference to
     another conference that the user has access privilege to.
@@ -478,7 +478,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     ICON the BBS will only display the Conferences which the User has
     access to.
 
-  [ M ] - Mode Select:
+####   [ M ] - Mode Select:
 
     This command switches between ANSI color output or Plain Monochrome
     output on the users end.  When ANSI is on, the BBS tries to display
@@ -486,18 +486,18 @@ These commands are explained in detail. All the commands here can be chosen in t
     (.TXT) files are reverted to if extension files are not
     found.
 
-  [ RZ ] - Zmodem Upload Command:
+####   [ RZ ] - Zmodem Upload Command:
 
     This command executes an immediate Zmodem upload.
 
-  [ ^ ] - Extended Help Command:
+####   [ ^ ] - Extended Help Command:
 
     This command allows a user to read the help files that yu have put in the
     BBS:help directory. The help commands may include MCI commands,
     like displaying UserNames to personalize the help commands or some other
     data over MCI.
 
-  [ N ] - New Files Since Date:
+####   [ N ] - New Files Since Date:
 
     This command allows the user to list files from a specified date onwards
     or from the last time they called the system. In other words, with
@@ -522,7 +522,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     4. The Pause prompt works the same as described in the file
        listing section.
 
-  [ O ] - Operator Page:
+####   [ O ] - Operator Page:
 
     This command is used by the remote user to call the system operator
     for on-line chat.
@@ -561,12 +561,12 @@ These commands are explained in detail. All the commands here can be chosen in t
        BBS:NODE{x}/ENDCHAT.TXT. During chat, if ANSI mode is
        selected, your text will be a different color than the user ones.
 
-  [ Q ] - Quiet Node:
+####   [ Q ] - Quiet Node:
 
     This command will change the Quiet Node option you choose for a node.
     With this command a user can prevent other users from  seeing them on
 
-  [ R ] - Read Mail:
+####   [ R ] - Read Mail:
 
     This command is used to access the on-line mailing system to read
     mail either to the user or for all users.  It is also used when a
@@ -628,7 +628,7 @@ These commands are explained in detail. All the commands here can be chosen in t
                 you can fast validate a NEWUSER by reading the message and
                 go to account editing.
 
-  [ RL ] - RELOGON:
+####   [ RL ] - RELOGON:
 
     This command will make a RELOGON at the Node you start it. This will
     drop the user back to the Normal LOGON and will start a Module called
@@ -636,7 +636,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     is available it will be started and if it is finished the user will
     be dropped back to the LogonString.
 
-  [ S ] - Status of On-Line User:
+####   [ S ] - Status of On-Line User:
 
     This command simply reports the users' current information pertaining
     to his account. This is in the form of:
@@ -659,12 +659,12 @@ These commands are explained in detail. All the commands here can be chosen in t
             ----  -------  --------- -------  --------- -----------  -----
                2>       0          0       0          0           0  DSBLD
 
-  [ T ] - Time, at the system site:
+####   [ T ] - Time, at the system site:
 
     This command reports back to the user what the internal battery backed
     up clock at the BBS site is set at.  Local time/date stamp function.
 
-  [ U ] - Upload File(s):
+####   [ U ] - Upload File(s):
 
     This command puts the BBS in the file receive mode, where the remote
     user can send files to the system.
@@ -799,7 +799,7 @@ These commands are explained in detail. All the commands here can be chosen in t
        BBS:CONF/PARTUPLOAD as partially uploaded files from the
        current user ONLINE.
 
-  [ V ] - View a Text File:
+####   [ V ] - View a Text File:
 
     This command allows the user to view the contents of a TEXT file
     located in the BBS:CONFNAME/UPLOAD directory. For Co-Sysop's with
@@ -828,7 +828,7 @@ These commands are explained in detail. All the commands here can be chosen in t
                made then the users name will be annotated in the
                BBS:NODE{x}/CallersLog
 
-  [ W ] - Write User Parameters:
+####   [ W ] - Write User Parameters:
 
     This command allows the user to change some personal items pertaining
     to his account on the system.
@@ -859,21 +859,21 @@ These commands are explained in detail. All the commands here can be chosen in t
      Name, Location, Phone or Password. For more information, refer to the
      documentation for the AmiConfig program.
 
-  [ WHO ] - Node Information:
+####   [ WHO ] - Node Information:
 
     This command shows the user which users are ONLINE on the other nodes
     and what they are doing actually. If you choose QUIETNODE for a
     specified node, this node will be skipped in displaying this
     information.
 
-  [ X ] - Expert Mode Toggle:
+####   [ X ] - Expert Mode Toggle:
 
     This command allows the user to switch between eXpert and Novice mode
     where expert mode will not display the menu unless a '?' is specified
     at the command line and Novice will Redisplay the menu after every
     command issued and completed.
 
-  [ Z ] - Zippy Text Search:
+####   [ Z ] - Zippy Text Search:
 
     This command allows the user to scan thru all the BBS:CONFNAME/DIR{x}
     files for a match for a specified string.
@@ -882,7 +882,7 @@ These commands are explained in detail. All the commands here can be chosen in t
     If the NDIRS=<numb> tooltype reports zero or does not exist, then
     zippy search will not be functional.
 
-  [ ZOOM ] - Zoo Mail:
+####   [ ZOOM ] - Zoo Mail:
 
        Zoo mail has been reinstalled into Ami-Express and now relies
        on current compression schemes provided by modem manufacturers
@@ -892,7 +892,7 @@ These commands are explained in detail. All the commands here can be chosen in t
        into a freely downloadable file that will be automatically added
        to the flaglist for downloading.
 
-  [ CF ] - Set Conference Configuration:
+####   [ CF ] - Set Conference Configuration:
 
        This command will allow your users to set the way express handles
        conferences. From here they can set the 'NEW FILE SCAN',
@@ -902,7 +902,7 @@ These commands are explained in detail. All the commands here can be chosen in t
        In the Conference Maintenance option in the Account editor you can
        also Globally set these options (F5).
 
-  [ VO ] - Voting Booth:
+####   [ VO ] - Voting Booth:
 
        This Command requires ACS.MODIFY_VOTE for SYSOPS and ACS.VOTE
        for the users in the access icon.
@@ -949,15 +949,6 @@ These commands are explained in detail. All the commands here can be chosen in t
        11. At the VOTE MAINTENANCE MENU, you can also edit a vote, topic,
            etc. In case you made a mistake.
 
-        NOTE:
+NOTE:
 
-        Concerning the voting booth. After you setup a TOPIC you cannot add
-        questions to that topic once it is created, when a user votes on a
-        topic they must vote on all questions in the topic for it to be
-        considered a valid vote. This is handled automatically in that once
-        they are in the TOPIC voting process, they cannot get out of it until
-        they answer all the questions for that topic, if they loose carrier
-        while answering the questions, then the answers for that topic will
-        be discarded and the user will have to re-vote on the topic when they
-        log back on. In other words, the questions for a topic are not
-        updated until the user answers all questions in that topic.
+Concerning the voting booth. After you setup a TOPIC you cannot add questions to that topic once it is created, when a user votes on a topic they must vote on all questions in the topic for it to be considered a valid vote. This is handled automatically in that once they are in the TOPIC voting process, they cannot get out of it until they answer all the questions for that topic, if they loose carrier while answering the questions, then the answers for that topic will be discarded and the user will have to re-vote on the topic when they log back on. In other words, the questions for a topic are not updated until the user answers all questions in that topic.
