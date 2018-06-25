@@ -520,39 +520,19 @@ This command puts the BBS in the file receive mode, where the remote user can se
 
 ####   [ V ] - View a Text File:
 
-    This command allows the user to view the contents of a TEXT file
-    located in the BBS:CONFNAME/UPLOAD directory. For Co-Sysop's with
-    Access to SYSOP_VIEW in Access ICONS, TEXT files can be viewed
-    from any valid system path.
+This command allows the user to view the contents of a TEXT file located in the BBS:CONFNAME/UPLOAD directory. For Co-Sysop's with Access to SYSOP_VIEW in Access ICONS, TEXT files can be viewed from any valid system path.
+1. The BBS first checks to see if there are file Dirs in that CONF. by looking in the tooltype NDIRS=<numb>. If this type is unavailable or reports zero, the user is returned back to the MAIN MENU PROMPT after a message stating "No files available in this conference."
+2. The BBS then asks the user for the filename to view.
+3. If the user has ACCESS to the SYSOP_VIEW Option and he specified 'VS' instead of just 'V' then the BBS will allow the filename to include the path. The sysop view is noted at the end of BBS:NODE{x}/CALLERSLOG what file was viewed.
+4. The BBS then displays the file as long as the characters in the file are < 128 in value.  If a character is greater than 127 then the BBS says "This file is not a text file." And drops back to the main prompt.
 
-    1. The BBS first checks to see if there are file Dirs in that CONF.
-       by looking in the tooltype NDIRS=<numb>. If this type is unavailable or
-       reports zero, the user is returned back to the MAIN MENU PROMPT
-       after a message stating "No files available in this conference."
-
-    2. The BBS then asks the user for the filename to view.
-
-    3. If the user has ACCESS to the SYSOP_VIEW Option and he specified
-       'VS' instead of just 'V' then the BBS will allow the filename to
-       include the path. The sysop view is noted at the end
-       of BBS:NODE{x}/CALLERSLOG what file was viewed.
-
-    4. The BBS then displays the file as long as the characters
-       in the file are < 128 in value.  If a character is
-       greater than 127 then the BBS says "This file is not a
-       text file." And drops back to the main prompt.
-
-         NOTE: If a file has a comment of RESTRICTED then the user
-         ~~~~  will not be able to view the file. If an attempt was
-               made then the users name will be annotated in the
-               BBS:NODE{x}/CallersLog
+NOTE: If a file has a comment of RESTRICTED then the user will not be able to view the file. If an attempt was made then the users name will be annotated in the BBS:NODE{x}/CallersLog
 
 ####   [ W ] - Write User Parameters:
 
-    This command allows the user to change some personal items pertaining
-    to his account on the system.
-    When called, this command brings up the following:
+This command allows the user to change some personal items pertaining to his account on the system. When called, this command brings up the following:
 
+```
             1. LOGIN NAME..............ByteMaster
             2. REAL NAME...............Joseph Hodge
             3. INTERNET NAME...........jhodge
@@ -568,105 +548,55 @@ This command puts the BBS in the file receive mode, where the remote user can se
            13. ZOOM TYPE...............QWK
            14. AVAILABLE FOR CHAT/OLM..Yes
 
-
            Which to change <CR>= QUIT ?
+```
 
-     At this prompt, the user can select which item to change, or hit
-     return alone to exit from this routine.
-     The first four items can be security set by the Config program so
-     that users without the necessary security cannot change their
-     Name, Location, Phone or Password. For more information, refer to the
-     documentation for the AmiConfig program.
+At this prompt, the user can select which item to change, or hit return alone to exit from this routine. The first four items can be security set by the Config program so that users without the necessary security cannot change their Name, Location, Phone or Password. For more information, refer to the documentation for the AmiConfig program.
 
 ####   [ WHO ] - Node Information:
 
-    This command shows the user which users are ONLINE on the other nodes
-    and what they are doing actually. If you choose QUIETNODE for a
-    specified node, this node will be skipped in displaying this
-    information.
+This command shows the user which users are ONLINE on the other nodes and what they are doing actually. If you choose QUIETNODE for a specified node, this node will be skipped in displaying this information.
 
 ####   [ X ] - Expert Mode Toggle:
 
-    This command allows the user to switch between eXpert and Novice mode
-    where expert mode will not display the menu unless a '?' is specified
-    at the command line and Novice will Redisplay the menu after every
-    command issued and completed.
+This command allows the user to switch between eXpert and Novice mode where expert mode will not display the menu unless a '?' is specified at the command line and Novice will Redisplay the menu after every command issued and completed.
 
 ####   [ Z ] - Zippy Text Search:
 
-    This command allows the user to scan thru all the BBS:CONFNAME/DIR{x}
-    files for a match for a specified string.
-    When it finds a match, it displays the whole filespec including the
-    description.
-    If the NDIRS=<numb> tooltype reports zero or does not exist, then
-    zippy search will not be functional.
+This command allows the user to scan thru all the BBS:CONFNAME/DIR{x} files for a match for a specified string. When it finds a match, it displays the whole filespec including the description. If the NDIRS=<numb> tooltype reports zero or does not exist, then zippy search will not be functional.
 
 ####   [ ZOOM ] - Zoo Mail:
 
-       Zoo mail has been reinstalled into Ami-Express and now relies
-       on current compression schemes provided by modem manufacturers
-       instead of Zoo, as zoo has a tendency to crash the Amiga
-       in certain instances. ZOOM will compile all the user's unread
-       mail, (in LHA format if requested) from ALL accessible conferences
-       into a freely downloadable file that will be automatically added
-       to the flaglist for downloading.
+Zoo mail has been reinstalled into Ami-Express and now relies on current compression schemes provided by modem manufacturers instead of Zoo, as zoo has a tendency to crash the Amiga in certain instances. ZOOM will compile all the user's unread mail, (in LHA format if requested) from ALL accessible conferences into a freely downloadable file that will be automatically added to the flaglist for downloading.
 
 ####   [ CF ] - Set Conference Configuration:
 
-       This command will allow your users to set the way express handles
-       conferences. From here they can set the 'NEW FILE SCAN',
-       'NEW MESSAGE SCAN', and turn 'OFF' and 'ON' what conferences they
-       want to ZOOM mail from.
+This command will allow your users to set the way express handles conferences. From here they can set the 'NEW FILE SCAN', 'NEW MESSAGE SCAN', and turn 'OFF' and 'ON' what conferences they want to ZOOM mail from.
 
-       In the Conference Maintenance option in the Account editor you can
-       also Globally set these options (F5).
+In the Conference Maintenance option in the Account editor you can also Globally set these options (F5).
 
 ####   [ VO ] - Voting Booth:
 
-       This Command requires ACS.MODIFY_VOTE for SYSOPS and ACS.VOTE
-       for the users in the access icon.
+This Command requires ACS.MODIFY_VOTE for SYSOPS and ACS.VOTE for the users in the access icon.
 
-       NOTE: with the VOTING BOOTH a directory called VOTE will automatically
-       be created in the conference directory when you initialize a voting
-       booth for a conference.
+NOTE: with the VOTING BOOTH a directory called VOTE will automatically be created in the conference directory when you initialize a voting booth for a conference.
 
-       The voting booth can have up to 25 topics per conference, each
-       topic can have up to 99 multiple choice questions to it.
+The voting booth can have up to 25 topics per conference, each topic can have up to 99 multiple choice questions to it. Also there is a new option to the Conference Maintenance screen called RESET VOTING BOOTH, when this is run it will zero out the bits in the CONF.DB that keeps track of which voting topics a user has already voted on. You should do this for each conference that you plan on having a voting booth in.
 
-       Also there is a new option to the Conference Maintenance screen called
-       RESET VOTING BOOTH, when this is run it will zero out the bits in the
-       CONF.DB that keeps track of which voting topics a user has already
-       voted on. You should do this for each conference that you plan on
-       having a voting booth in.
+The Voting booth is conference based, meaning that one conference cannot share the voting booth of another conference.
 
-       The Voting booth is conference based, meaning that one conference
-       cannot share the voting booth of another conference.
-
-       To setup a Voting Booth for a conference simply reset the voted
-       flags in the CONF.DB via conference maintenance then:
-
-        1. type 'VO' from the menu prompt.
-        2. Select the 'CREATE VOTE TOPIC' menu option.
-           (REMEMBER you must have ACS.MODIFY_VOTE access for this to work)
-        3. You will be prompted to enter a TOPIC NUMBER this number can
-           range from 1 - 25, you will probably want to start with '1'.
-        4. You will now be prompted for a ONE LINE DESCRIPTION of the
-           TOPIC. Then you can save, edit, abort, list, delete etc.
-        5. Next you will be asked for the QUESTIONS OF THE TOPIC. YOU CAN
-           have up to 99 questions per TOPIC.
-        6. After you are finished entering a question then enter 'S' for
-           save in order for it to ask you for the multiple choice options.
-           You can have up to 25 multiple choice options per question.
-        7. When you are finished entering 1 choice, then press return and
-           save to submit it and go onto the next choice.
-        8. When you are finished entering choices the when prompted for the
-           next choice , simply press save, this will prompt you for the
-           next question.
-        9. If you have no more questions, then press ABORT at the QUESTION
-           prompt.
-       10. This should bring you back to the VOTE MAINTENANCE MENU.
-       11. At the VOTE MAINTENANCE MENU, you can also edit a vote, topic,
-           etc. In case you made a mistake.
+To setup a Voting Booth for a conference simply reset the voted flags in the CONF.DB via conference maintenance then:
+1. type 'VO' from the menu prompt.
+2. Select the 'CREATE VOTE TOPIC' menu option. (REMEMBER you must have ACS.MODIFY_VOTE access for this to work)
+3. You will be prompted to enter a TOPIC NUMBER this number can range from 1 - 25, you will probably want to start with '1'.
+4. You will now be prompted for a ONE LINE DESCRIPTION of the TOPIC. Then you can save, edit, abort, list, delete etc.
+5. Next you will be asked for the QUESTIONS OF THE TOPIC. YOU CAN have up to 99 questions per TOPIC.
+6. After you are finished entering a question then enter 'S' for save in order for it to ask you for the multiple choice options. You can have up to 25 multiple choice options per question.
+7. When you are finished entering 1 choice, then press return and save to submit it and go onto the next choice.
+8. When you are finished entering choices the when prompted for the next choice , simply press save, this will prompt you for the next question.
+9. If you have no more questions, then press ABORT at the QUESTION prompt.
+10. This should bring you back to the VOTE MAINTENANCE MENU.
+11. At the VOTE MAINTENANCE MENU, you can also edit a vote, topic, etc. In case you made a mistake.
 
 NOTE:
 
