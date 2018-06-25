@@ -318,120 +318,51 @@ This command allows the user to list files from a specified date onwards  or fro
 
 This command is used by the remote user to call the system operator for on-line chat.
 
-    1. First of all Express will check the SysopPageCounter to see if
-       the user already paged the sysop. If the user paged the sysop
-       more then the given maximum number, express will automatically go to
-       comment writing instead of paging the sysop.
-
-    2. If the User is calling up the system operator for the first time
-       on the current session, the users name field will be changed to a red
-       color when 3 bitplanes are active, and will have star preceding
-       his name if the BBS was booted in 1 bitplane. Also, if the
-       ICONFIED window is active, the name filed there will also be
-       highlighted a different color. In this way, a sysop can see if
-       the user on-line has requested to chat.
-
-    3. If the F7 Chat toggle flag is not set to allow paging
-       then the BBS says:
-
-          "Sorry, The SYSOP, is not around right now
-           You can use 'C' to leave a comment."
-
-    4. If the chat toggle flag is set to allow paging, then the
-       BBS adds to BBS:NODE{x}/CALLERSLOG that the user paged,
-       Then displays "Paging SYSOP (CTRL-C to Abort). ." followed
-       by bells and more dots.
-
-    5. If you, the SYSOP, wanted to chat with the user you would
-       Hit F1 to enter chat, then AmiExpress looks for the file
-       BBS:NODE{x}/STARTCHAT.TXT, and if found displays
-       it to the user. This can be a simple greeting to the user.
-       If this file is not found, then the standard sysop chat
-       active message is sent to the screen. The same F1 will exit
-       chat when you are finished and the BBS will display the File
-       BBS:NODE{x}/ENDCHAT.TXT. During chat, if ANSI mode is
-       selected, your text will be a different color than the user ones.
+1. First of all Express will check the SysopPageCounter to see if the user already paged the sysop. If the user paged the sysop more then the given maximum number, express will automatically go to comment writing instead of paging the sysop.
+2. If the User is calling up the system operator for the first time on the current session, the users name field will be changed to a red color when 3 bitplanes are active, and will have star preceding his name if the BBS was booted in 1 bitplane. Also, if the ICONFIED window is active, the name filed there will also be highlighted a different color. In this way, a sysop can see if the user on-line has requested to chat.
+3. If the F7 Chat toggle flag is not set to allow paging then the BBS says:
+          "Sorry, The SYSOP, is not around right now You can use 'C' to leave a comment."
+4. If the chat toggle flag is set to allow paging, then the BBS adds to BBS:NODE{x}/CALLERSLOG that the user paged, Then displays "Paging SYSOP (CTRL-C to Abort). ." followed by bells and more dots.
+5. If you, the SYSOP, wanted to chat with the user you would Hit F1 to enter chat, then AmiExpress looks for the file BBS:NODE{x}/STARTCHAT.TXT, and if found displays it to the user. This can be a simple greeting to the user. If this file is not found, then the standard sysop chat active message is sent to the screen. The same F1 will exit chat when you are finished and the BBS will display the File BBS:NODE{x}/ENDCHAT.TXT. During chat, if ANSI mode is selected, your text will be a different color than the user ones.
 
 ####   [ Q ] - Quiet Node:
 
-    This command will change the Quiet Node option you choose for a node.
-    With this command a user can prevent other users from  seeing them on
+This command will change the Quiet Node option you choose for a node. With this command a user can prevent other users from  seeing them on
 
 ####   [ R ] - Read Mail:
 
-    This command is used to access the on-line mailing system to read
-    mail either to the user or for all users.  It is also used when a
-    certain message will be replied to.
+This command is used to access the on-line mailing system to read mail either to the user or for all users.  It is also used when a certain message will be replied to.
 
-    1. First the BBS shows the read prompt
+1. First the BBS shows the read prompt
 
-    MSG. Options: A,D,F,R,Q,?,<CR> ( QUIT )>:
+      MSG. Options: A,D,F,R,Q,?,<CR> ( QUIT )>:
 
-     (1). <A>gain, displays the message currently on again.
-                   (specified by the 'a' in the above line)
-
-     (2). <D>elete, allows the user to delete a message only
-                    if he left the message or the message is to him.
-                    Also a user with access of 210+ can delete any
-                    mail.
-
-     (3). <F>ile, will test if there is any Attached File to
-                 download.
-
-     (4). <R>eply, allows the user to reply to the current message.
-                   The BBS will place the user on the SUBJECT: field
-                   with the previous subject and place the cursor on
-                   the end of the line. If the user wants to change
-                   the subject he can delete over the existing subject
-                   and enter a new one, or hitting return will keep the
-                   old subject.
-                   After this, the BBS will ask if the reply should
-                   be private, and by default this is set to No.
-                   Next, the BBS will ask whether to quote the current
-                   message in the reply, again the default is No.
-                   If the user selected Yes to quote the message, the
-                   entire message will be re-displayed and the BBS will
-                   prompt the user with the following:
+* \<A\>gain, displays the message currently on again. (specified by the 'a' in the above line)
+* \<D\>elete, allows the user to delete a message only if he left the message or the message is to him. Also a user with access of 210+ can delete any mail.
+* \<F\>ile, will test if there is any Attached File todownload.
+* \<R\>eply, allows the user to reply to the current message. The BBS will place the user on the SUBJECT: field with the previous subject and place the cursor on the end of the line. If the user wants to change the subject he can delete over the existing subject and enter a new one, or hitting return will keep the old subject. After this, the BBS will ask if the reply should be private, and by default this is set to No. Next, the BBS will ask whether to quote the current message in the reply, again the default is No. If the user selected Yes to quote the message, the entire message will be re-displayed and the BBS will prompt the user with the following:
 
                    Enter Startline,Endline or (*=ALL, A=Abort):
 
-                   Where the user would have to type either a '*' to
-                   quote the whole message specify start and end
-                   lines separated by a comma.
-                   Then the user would be put in the on-line message
-                   editor to enter his message. Commands for the editor
-                   work in much the same way as the Enter Message
-                   command. For more information, please re-read the
-                   ENTER MESSAGE Command.
+Where the user would have to type either a '*' to quote the whole message specify start and end lines separated by a comma. Then the user would be put in the on-line message editor to enter his message. Commands for the editor work in much the same way as the Enter Message command. For more information, please re-read the ENTER MESSAGE Command.
 
-    (5). <?>, this will display the full description of the packed
-              Mail Reading line and will help you.
+* \<?\>, this will display the full description of the packed Mail Reading line and will help you.
 
-    (6). <CR=Next>, let you continue search for new messages.
+* \<CR=Next\>, let you continue search for new messages.
 
-    (7). "EH" - This allows the sysop to edit a message
-                Header. You can change who the MSG is to,
-                from, the subject and whether it is to be
-                a private message or not.
+* "EH" - This allows the sysop to edit a message Header. You can change who the MSG is to, from, the subject and whether it is to be a private message or not.
 
-    (8). "U"  - This will let the sysop go automatically to account
-                editing for the account the message is from. With this way
-                you can fast validate a NEWUSER by reading the message and
-                go to account editing.
+* "U"  - This will let the sysop go automatically to account editing for the account the message is from. With this way you can fast validate a NEWUSER by reading the message and go to account editing.
 
 ####   [ RL ] - RELOGON:
 
-    This command will make a RELOGON at the Node you start it. This will
-    drop the user back to the Normal LOGON and will start a Module called
-    "RELOGON" or "RELOGON<node>" in SYSCMD Directory. If this Module
-    is available it will be started and if it is finished the user will
-    be dropped back to the LogonString.
+This command will make a RELOGON at the Node you start it. This will drop the user back to the Normal LOGON and will start a Module called "RELOGON" or "RELOGON<node>" in SYSCMD Directory. If this Module is available it will be started and if it is finished the user will be dropped back to the LogonString.
 
 ####   [ S ] - Status of On-Line User:
 
-    This command simply reports the users' current information pertaining
-    to his account. This is in the form of:
+This command simply reports the users' current information pertaining to his account. This is in the form of:
 
+```
        Caller Num.: 2049
        Lst Date On: 05-14-93
        Security Lv: 30
@@ -444,32 +375,30 @@ This command is used by the remote user to call the system operator for on-line 
        Protocol   : /X Zmodem
        Sysop Pages Remaining: 3
 
-
                      Uploads            Downloads
             Conf  Files    Bytes     Files    Bytes     Bytes Avail  Ratio
             ----  -------  --------- -------  --------- -----------  -----
                2>       0          0       0          0           0  DSBLD
+```
 
 ####   [ T ] - Time, at the system site:
 
-    This command reports back to the user what the internal battery backed
-    up clock at the BBS site is set at.  Local time/date stamp function.
+This command reports back to the user what the internal battery backed up clock at the BBS site is set at.  Local time/date stamp function.
 
 ####   [ U ] - Upload File(s):
 
-    This command puts the BBS in the file receive mode, where the remote
-    user can send files to the system.
+This command puts the BBS in the file receive mode, where the remote user can send files to the system.
 
-    1. The BBS first checks to see if there are file directories to be
+1. The BBS first checks to see if there are file directories to be
        uploaded to, by looking at NDIRS=<numb> tooltype. If this type is
        unavailable or reports zero, the user is returned back to the
        MAIN MENU PROMPT after a message stating "No files available in this
        conference."
 
-    2. If a file called BBS:CONF/UPLOADMSG.TXT exists
+2. If a file called BBS:CONF/UPLOADMSG.TXT exists
        the BBS displays that to the user.
 
-    3. The BBS now calculates free disk space, the first number
+3. The BBS now calculates free disk space, the first number
        displayed, is the amount of free space on all the drives
        listed in DRIVES.DEF.INFO in BBS: directory.
 
@@ -485,22 +414,22 @@ This command is used by the remote user to call the system operator for on-line 
        Currently the BBS is content to allow uploads until the
        free space in BBS:CONF/UPLOAD is less than 2,000,000 bytes.
 
-    4. At this point the BBS calls the resume routine to check
+4. At this point the BBS calls the resume routine to check
        if there are any files to resume on, this works the same way
        as explained under the 'G'oodbye command.
 
-    5. The BBS will then ask the user to enter the filenames of the
+5. The BBS will then ask the user to enter the filenames of the
        files he will be uploading, or he can press return alone to
        have Zmodem tell the BBS the names.  Specifying an 'A' will
        abort out of an upload altogether and drop the user back to the
        main prompt.
 
-    6. If the user enters the filenames, the BBS will check to make
+6. If the user enters the filenames, the BBS will check to make
        sure they don't already exist in the conference, if not the
        BBS will ask him to enter the description for each file.
        Entering a blank line will end the description.
 
-    7. Next the BBS will display:
+7. Next the BBS will display:
        (Enter) to Start, (G)oodbye after transfer, (A)bort?
        this works the same as specified in the download routines.
 
@@ -509,31 +438,31 @@ This command is used by the remote user to call the system operator for on-line 
        selecting files to upload LOCAL into the BBS without starting
        the ZMODEM Transfer over the Serial In/Output.
 
-    8. At this point if the user has not been added to the end of
+8. At this point if the user has not been added to the end of
        BBS:NODE{x}/UDLOG he will be.
 
-    9. If the Upload is now to be started the BBS will check in the file
+9. If the Upload is now to be started the BBS will check in the file
        you specified for the FILESNOTALLOWED=<pathname> option in the NODE
        ICON. If this file is not allowed to be uploaded it will skip
        the upload.
 
-   10. The BBS then displays the STATS from the transfer for all the
+10. The BBS then displays the STATS from the transfer for all the
        files.
 
-   11. The users time is then credited for the uploads.
+11. The users time is then credited for the uploads.
 
-   12. Next the BBS goes thru the files sent and checks to see if
+12. Next the BBS goes thru the files sent and checks to see if
        the name is longer than 12 characters, if so the BBS asks
        the user to rename the file.
 
-   13. The BBS then checks to see if the user has already given
+13. The BBS then checks to see if the user has already given
        the descriptions for the file, if so it posts it accordingly.
 
-   14. If the user has not already given the description for the file the BBS
+14. If the user has not already given the description for the file the BBS
        asks for the description of the file. Again giving 8 lines
        for the description.
 
-   15. If the user gets disconnected while entering the description
+15. If the user gets disconnected while entering the description
        the BBS will put "LOSS CARRIER" for the description.
        and place the file in the BBS:CONF/LCFILES directory,
        along with a Comment in the <usernumber>.lc which will contain
@@ -541,7 +470,7 @@ This command is used by the remote user to call the system operator for on-line 
        when he calls back. The Re-Enter description process is
        done at LOGON with the PartUploads routine.
 
-   16. Once the description has been entered, the BBS checks if there
+16. Once the description has been entered, the BBS checks if there
        is a door called "FILECHECK" in the SYSCMD directory, if so it will
        be executed and this internal "FCHECK" will be used. This is
        where you can use a multiple type of file checker for all formats.
@@ -549,8 +478,7 @@ This command is used by the remote user to call the system operator for on-line 
        file extension. (a file extension is usually on 3 characters
        preceded by a '.'. (IE:.DMS,.LHA.)).
 
-          Express now compares the extension with any ICON
-          of the same extension name in the BBS:FCHECK directory.
+       Express now compares the extension with any ICON of the same extension name in the BBS:FCHECK directory.
 
           ICONS in the FCHECK directory specify that you are using
           external file checkers. The format for each ICON has been
@@ -559,17 +487,17 @@ This command is used by the remote user to call the system operator for on-line 
           If no external checker exists for the file then it
           will be posted with a comment "N" for non checked.
 
-   17. If the archive is checked and it passes the BBS puts
+17. If the archive is checked and it passes the BBS puts
        a 'P' between the filename and filesize in the listing.
 
-   18. If the archive is checked and if found bad then the BBS
+18. If the archive is checked and if found bad then the BBS
        puts a 'F' between the filename and filesize in the listing.
 
-   19. If the file is not one of the above checkable file types
+19. If the file is not one of the above checkable file types
        then the BBS puts a 'N' between the filename and the
        filesize in the listing.
 
-   20. Now the BBS will post the file in the listings area.  If the
+20. Now the BBS will post the file in the listings area.  If the
        user specified a '/' at the beginning of the description
        for the file, or the file failed archive check, or the
        user got disconnected then the BBS posts the file to the
@@ -579,12 +507,12 @@ This command is used by the remote user to call the system operator for on-line 
        end of BBS:CONF/DIR{U} where U is the upload directory (or
        the highest directory available).
 
-   21. If when the BBS goes to move the file, like to the hold
+21. If when the BBS goes to move the file, like to the hold
        directory and there is already a file in the hold with the
        same name, the BBS will add a '_' to the end of the filename
        until it can be renamed.
 
-   22. Once all the file are exhausted the BBS checks to make sure
+22. Once all the file are exhausted the BBS checks to make sure
        there aren't any free floating files in the BBS:NODEx/PLAYPEN
        directory, if there are the BBS then moves the files to
        BBS:CONF/PARTUPLOAD as partially uploaded files from the
