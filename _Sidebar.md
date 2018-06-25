@@ -3,3 +3,4 @@
 * [[Copyright Information|Copyright Information]]
 * [[Requirements|Requirements]]
 * [[Installation|Installation]]
+* [[Configuration|Configuration]]
