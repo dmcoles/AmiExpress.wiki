@@ -7,7 +7,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * [ACS.\<level\>.INFO](#acslevelinfo)
 * * [AREA.\<AXSName\>.INFO](#areaaxsnameinfo)
 * * [PRESET.\<x\>.INFO](#presetxinfo)
-* [COMMANDS <Directory>](#commandsdirectory)
+* [COMMANDS\<Directory\>](#commandsdirectory)
 * * [BBSCmd.INFO](#bbscmdinfo)
 * * * [Module.INFO](#moduleinfo)
 * * [SYSCmd.INFO](#syscmdinfo)
@@ -25,9 +25,14 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
 * [NODE(x)\<Directory\>](#nodedir)
 * [NODE(x).INFO](#nodexinfo-1)
-* [PROTOCOLS\<Directory\>](#protocolsdir)
+* [PROTOCOLS\<Directory\>](#protocols-directory)
+* * [XPRTypes.INFO](#xprtypesinfo)
+* * [\<XFERLib\>.INFO](#xferlibinfo)
+* * [HYDRA.INFO](#hydrainfo)
 * [SCREENTYPES.INFO](#screentypesinfo)
-* [STORAGE\<Directory\>](#storagedir)
+* [STORAGE\<Directory\>](#storagedirectory)
+* * [ICONS\<Directory\>](#iconsdirectory)
+* * * [ICONIFIED.INFO](#iconifiedinfo)
 
 ### ACP.INFO
 This ICON only represents the definition to ACP, and required data for the BBS to operate and locate the other definition files.
@@ -150,7 +155,7 @@ Allows you to choose PRESETS for the Account editing over tooltypes. This ICON s
 | PRESET.RATIO=<numb>  | Specifies the Ratio you want to have for the preset.|
 | PRESET.TIME_LIMIT=   | Specifies the Time Limit for the Preset you want to set.|
 
-### COMMANDS<Directory>
+### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
 
 ABOUT: This directory will contain Module definitions for Modules that are in different directories and will now be listed,
@@ -333,6 +338,52 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  USERNUMBER_LOGIN   | tells acp to allow a user to login with his account number instead of his name/handle.|
 |  VIEW_PASSWORD      | This tooltype will allow you to see what users are typing in for there passwords and new user passwords.|
 
+### Protocols Directory
+This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
+
+ABOUT: This directory will contain XPR definitions for AmiExpress.
+
+IMPORTANT NOTE: - You must have a door called XPR, and have it located in the BBS:COMMANDS/SYSCMD dir for the Xpr's to work properly.
+
+### XPRTypes.INFO
+This ICON tooltypes specify the XFER Protocols you want to be used for your BBS System. This ICON should be placed in the BBS:Protocols/ directory.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  TITLE.\<numb\>=\<title\> | Specifies the Title for the XFER Lib to be displayed in the BBS|
+|  LIBRARY.\<numb\>=\<library \| INTERNAL\> | Specifies the Library you want to use for the \<numb\> Title in your BBS. Use "INTERNAL" for the normal AmiExpress Internal Protocol.|
+
+### \<XFERLib\>.INFO
+This ICON tooltypes specify the options for for each XFERLibrary you use in your BBS system. e.g.: XPRZmodem.INFO = xprzmodem.library XPRYmodem.INFO = xprymodem.library This ICON should be placed in the BBS:Protocols/ directory.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  OPTIONS=<opt>        | Allowed you to specify the Options for the XFERLibraries.  e.g.: OPTIONS=TN,AY,OR,KY,SN,RN,DN,F0,B32|
+|  AE_BATCH             | All batch protocol icons must contain the tooltype AE_BATCH instead of Batch.|
+
+### HYDRA.INFO
+This ICON tooltype specifies the options for the new hydra protocol. To have this option work in express you must:
+
+1. Have the aehydra file in the Doors: directory. (The aehydra library is built into this file, so no library is needed in the Libs: dir.
+2. You must have the correct settings in the in the Hydra.Info icon. e.g.
+    OPTIONS=AEHYDRA
+    TXWINDOW=0
+    RXWINDOW=0
+    STACK=4096
+
+YOU DO NOT NEED AE_BATCH IN THIS ICON. ALSO THIS OPTION REQUIRES YOU TO USE THE NODE/PLAYPEN DIR FOR UPLOADS. YOU MAY NOT SPECIFY ANOTHER PATH LIKE RAMPEN.
+
+NOTE: INFORMATION FOR YOUR USERS
+
+Hydra only works with the V32 modems. So your users might have to force there modems to make a V32 connection. (USR)To do this they must use the &N8 in there modem settings to force the V32.<BR><BR>
+
+This ICON should be placed in the BBS:Protocols/ directory.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  AE_BATCH             | All batch protocol icons must contain the tooltype AE_BATCH instead of Batch.|
+|  OPTIONS=\<opt\>        | Allowed you to specify the Options for the XFERLibraries. e.g.: <BR>OPTIONS=TN,AY,OR,KY,SN,RN,DN,F0,B32|
+
 ### SCREENTYPES.INFO
 This ICON should be placed in the BBS: Directory Here you can put in information for different ScreenTypes like different languages.
 
@@ -340,3 +391,20 @@ This ICON should be placed in the BBS: Directory Here you can put in information
 |--------------------------------|---------------------------------------------------------------------|
 | TYPE.\<numb\>=\<EXT\>  | This specifies the Extension for the ScreenTypes like "TXT","GER" & "ENG". you can make your own.|
 |  TITLE.\<numb\>=\<name\>|This specifies the name of the ScreenTypes you want to have like "AMIGA ANSI","GERMAN" & "ENGLISH". You can specify your own Title.|
+
+### STORAGE\<Directory\>
+This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
+
+The following list are ICONS which should be placed in this directory:
+
+* [ICONS\<Directory\>](#iconsdirectory)
+
+### ICONS\<Directory\>
+This ICON only represents a Directory. This Directory is required to be within the BBS:STORAGE directory.
+
+The following list are ICONS which should be placed in this directory:
+
+* [ICONIFIED.INFO](#iconsdirectory)
+
+### ICONIFIED.INFO
+This ICON should be placed in the BBS:STORAGE/ICONS directory and represents the ICONFIED ICON for the ACP SERVER if you close the window.
