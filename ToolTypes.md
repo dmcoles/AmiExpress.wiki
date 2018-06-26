@@ -27,9 +27,12 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * [CONNECT.DEF.INFO](#connectdefinfo)
 * * [WINDOW.DEF.INFO](#windowdefinfo)
 * * [TIMES.DEF.INFO](#timesdefinfo)
-* * [NRAMS<Directory>](#nramsdirectory)
-* * [SERIAL<Directory>](#serialdirectory)
-* * [MODEM<Directory>](#modemdirectory)
+* * [NRAMS\<Directory\>](#nramsdirectory)
+* * * [\<nramname\>.DEF.INFO](#nramnamedefinfo)
+* * [SERIAL\<Directory\>](#serialdirectory)
+* * * [\<serialname\>.DEF.INFO](#serialnamedefinfo)
+* * [MODEM\<Directory\>](#modemdirectory)
+* * * [\<modemname\>.DEF.INFO](#modemnamedefinfo)
 * [NODE(x).INFO](#nodexinfo-1)
 * [PROTOCOLS\<Directory\>](#protocols-directory)
 * * [XPRTypes.INFO](#xprtypesinfo)
@@ -385,6 +388,64 @@ This ICON should be placed in the NODE<x> directory and specifies the special Ti
 |--------------------------------|---------------------------------------------------------------------|
 |  START.\<baud\>=\<time\>  | Specifies the Start Time of the BaudRate |
 |  END.\<baud\>=\<time\>    | Specifies the End Time of the BaudRate<BR> - for maximal calling time place in:<BR> START.<baud>=0000<BR>END.<baud>=2359<BR>or choose the OVERRIDE_TIMES|
+
+### NRAMS<Directory>
+This ICON only represents a Directory. This Directory is required to be within the BBS:NODE<x>/ directory.
+
+ABOUT: This directory will contain NRAMS definitions for the Modem.
+
+* [<nramname>.DEF.INFO](#nramnamedefinfo)
+
+### <nramname>.DEF.INFO
+
+This ICON should be placed in the NODE<x>/NRAMS directory and specifies the NRAM Prefs you want to have for your ACP.CTRL button "Set NRAMS"
+
+You can <name> it with every name you want ACP will look for the #?.DEF.INFO file in the NRAMS dir. NO SPECIAL NAME NEEDED. The NRAMS will be activated if you press the "Set NRAMS" button in ACP SERVER.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| NRAM.\<numb\>=\<sets\>   | Specifies the NRAM Settings of your Modem. You can have unlimited NRAM settings, just change the \<numb\>.|
+
+### SERIAL<\Directory\>
+This ICON only represents a Directory. This Directory is required to be within the BBS:NODE<x>/ directory.
+
+ABOUT: This directory will contain SERIAL definitions for AmiExpress.
+
+The following list are ICONS which should be placed in this directory:
+
+* [<serialname>.DEF.INFO](#serialnamedefinfo)
+
+### <serialname>.DEF.INFO
+This ICON should be placed in the NODE<x>/SERIAL directory and specifies the SERIAL Prefs of your Computer equipment. You can <name> it with every name you want ACP will look for the #?.DEF.INFO file in the SERIAL directory. NO SPECIAL NAME NEEDED.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|SERIAL.UNIT=\<unit\>   | Specifies the UNIT on your MULTISERIALCARD.|
+|  SERIAL.BAUD=\<baud\>  | Specifies the INIT BaudRate for your EXPRESS.|
+|  SERIAL.DRIVER=\<name\> | Specifies the SERIALDRIVER for your EXPRESS i.e.: SERIAL.DEVICE.|
+|  SERIAL.A2232_PATCH   | Turns the A2232 Multi user serial card Patch on.|
+|  SERIAL.NO_PURGELINE  | This command will cause express not to clear the serial port after a modem reset command is sent through the port. Doubt many would use this.|
+|  SERIAL.REPURGE       | This command will process the any data in the serial port after a modem reset, normally the port is just cleared, but on A2232 cards, it appears that the card will not accept a CLEAR port command so you need SERIAL.REPURGE to process the left over data. |
+|  SERIAL.LOGOFF_RESET  | This command will cause the modem to be reset before each call and after each call, this routine used to be default in the 1.x series of express. So if you are having problems at logoff you may wish to try this.|
+|  SERIAL.TRUE_RESET    | This command will force express to Reset the modem with the following modem strings:<BR> MODEM.RESET<BR> ATZ<BR>MODEM.INIT<BR>MODEM.RESET|
+
+### MODEM<\Directory\>
+This ICON only represents a Directory. This Directory is required to be within the BBS:NODE<x>/ directory.
+
+ABOUT: This directory will contain MODEM definitions for AmiExpress.
+
+* [<modemname>.DEF.INFO](#modemnamedefinfo)
+
+### <modemname>.DEF.INFO
+This ICON should be placed in the NODE<x>/MODEM directory and specifies the MODEM Prefs of your Express. You can <name> it with every name you want ACP will look for the #?.DEF.INFO file in the MODEM directory. NO SPECIAL NAME NEEDED.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| MODEM.INIT=          | tells /X how to initialize your modem.|
+|  MODEM.RESET=         | tells /X how to reset the modem for receiving another call.|
+|  MODEM.RING=          | tells /X how to notice an incoming call from the modem.|
+|  MODEM.ANSWER=        | tells /X how to respond an incoming call from a modem.|
+|  MODEM.OFFHOOK=       | tells /X how to take your modem off hook.|
 
 ### Protocols Directory
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
