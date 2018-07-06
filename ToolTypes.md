@@ -22,7 +22,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [DRIVES.INFO](#drivesinfo)
 * [FCHECK\<Directory\>](#fcheckdir)
 * * [\<extension\>.INFO](#extensioninfo)
-* [MAILCONFIG.INFO](#mailconfiginfo)
+* [MAILCONFIG.INFO](mailconfiginfo-new-in-v5)
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
 * [NODE(x)\<Directory\>](#nodedir)
 * * [CONNECT.DEF.INFO](#connectdefinfo)
