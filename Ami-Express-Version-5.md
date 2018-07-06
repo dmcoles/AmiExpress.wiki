@@ -1,0 +1,27 @@
+After getting an old backup of my BBS back up and running in an Amiga emulator in early 2018, I decided it would be nice to have a new version of /X with all of the main features we loved back in the day and some new features added.
+
+The /X 3 source is widely distributed but has a lot of functionality missing from /X 4, so I decided to take the /X3 code and also disassemble some of the /X 4 code in an attempt to create an up to date copy with the plan of open sourcing it for improvement now and in the future.
+
+Rather than messing around with C compilers on the Amiga i decided to port it to Amiga E - which is freely available and while it lacks some features that C has, it has a nice debugger and it compiles very quickly.
+
+I have been working on this for several months now and have much of the functionality from /X 4 fully working and a few extra features have been added.
+
+Some of the features from /X4 that are currently missing are:
+
+*   F - scan files
+*   N - new files
+*   Z - zippy search
+*   VO - conf voting
+*   ZOOM - zoom mail
+*   RIP
+*   translations
+*   ami-x net confs
+*   CREDIT_BY_KBYTES
+*   internal zmodem (only xprzmodem support for now)
+*   aehydra
+
+There are also a number of undocumented host commands that were added into /X4 that have not yet been included in this release, although I have added some that were used by some of the more popular doors.
+
+Some of these will be added in a later point release, some of them may not be relevant anymore.
+
+
