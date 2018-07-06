@@ -242,14 +242,15 @@ This Icon will specify some information about how to install the Conference. <CO
 |  FREEDOWNLOADS      | Tell /X that the current conference allows free downloads.|
 |  FORWARDMAIL=\<str\> | Redirects Comments to the SYSOP to another user.|
 |  FORCE_NEWSCAN      | This will force your users to have a New Mail scan whether they have selected it or not.|
-|  INTERNETNAME       | This will tell Express what INTERNETNAME to use for the current conference mail. If this tooltype is not set, then express will default to login name. This is optional.|
+|  INTERNETNAME       | This will tell Express that internet names are in use for this conference. Express will prompt for the users internet name when they log on if they have not yet entered one and they have access to this conference|
 |  MENU_PROMPT=       | This tooltype lets you specify the MenuPrompt to use in this Conference.|
 |  NDIRS=\<numb\>      | Required for all conferences which allow file transfers. Specifies the number of file catalogs for the conference.|
 |  NO_NEWSCAN         | This will Force No New Mail scan whether a users has turned it off or not.|
-|  REALNAME           | This will turn on the realname option in the current conference. This is optional.|
+|  REALNAME           | This will turn on the realname option in the current conference. This is optional. Express will prompt the user for their real name when they log on if they have not yet entered it and they have access to this conference|
 |  SHOW_NEW_FILES     | If used in the CONF icon, will act like the above force command for messages. IE: Force your users to get a new file scan whether they have chosen it or not.|
 |  ULPATH.\<numb\>=\<str\>| Specifies an overflow directory for uploads to goto, this is useful in instances where the default upload directory does not room for anymore files. \<numb\> is the nth occurrence of the ULPATH tooltype. If the upload path is a directory then the directory name in the tooltype must have a trailing '/'.|
-
+| LOCAL_UPLOAD_PATH=  | (new in V5) forces the default ASL requester path for local uploads for this conf only |
+| NO_NEW_FILES        | (new in V5) Forces no new file scan in a similar way to NO_NEWSCAN does for emails |
 ### CONFCONFIG.INFO
 This ICON is required to be in the BBS directory This defines your conferences.
 
@@ -259,7 +260,8 @@ This ICON is required to be in the BBS directory This defines your conferences.
 |  NAME.\<numb>=<name\> | tells /X the name of your conferences.|
 |  LOCATION.\<numb\>=   | tells /X the location of conference (DIR). |
 |  RELATIVE_CONFERENCES | tells /X to only show user accessible confs VS. showing all conferences on the system.|
-
+| LOCAL_UPLOAD_PATH=    | (new in V5) forces the default ASL requester path for local uploads for all confs |
+| REGKEY=               | (new in V5) allows you to specify you own regkey displayed on logon |
 ### DRIVES.INFO
 This ICON should be placed in the BBS: Directory Here you place in your Upload directories.
 
@@ -310,17 +312,21 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  DOOR_LOG           | tells /X to record the start and end time for Module use.|
 |  EXPFONT=           | tells Express what font you would like to have. IE: EXPFONT=cleanibm.font|
 |  FILESNOTALLOWED=\<pathname\> | \<pathname\> is a full path and file name to a ASCII file which lists filenames you do not wish uploaded to your system.|
+|  FIRSTCOMMAND=      | runs the text specified using Execute() when the node is first started |
 |  FREE_RESUMING      | This tells Express to allow the FREE RESUMING of uploaded files for ALL Users in the BBS.|
 |  HDTRANSBUFFER= \<buffers\> | HDTRANSBUFFER allows you to change the buffer size from serial to HardDisk. This option is a better alternative than using a RAMPEN because it works on a file by file basis, whereas the RAMPEN method has to wait until all uploads are complete. You may specify as many buffers as you like. The number of buffers default to 8 if this tooltype is not used. Here is a formula for determining how much memory will be allocated for transfers when the node is started:<BR>((buffers+2)*1024)*2<BR>^--- This is required due tothe double buffering. ie:<BR>HDTRANSBUFFER=20 would require 45,056 bytes of memory<BR>1. ((20+2)*1024)*2<BR>2. (22*1024)*2<BR>3. (22528)*2<BR>4. 45056|
 |  IDLENODE           | tells ACP not to start the node and wait for click.|
 |  KEEP_UPLOAD_CREDIT= \<numb\> | specifies the user which upload credit will be kept if he downloaded something. Can have 1 of 2 values '0' or '1'. There meaning is as follows:<BR>'0' = Do not penalize a user 'time' for uploads.<BR>'1' = Do not penalize a user 'time' for uploads and give them an additional %50 time increase to the remaining time on-line.|
+|  MAILSCAN_PROMPT    | prompts the user as to whether they wish to scan for new messages and files |
 |  MAX_MSG_QUE        | this allows you to specify the maximum number of messages (olm/chat) that can be queued to that node. Anything that is sent after the maximum will be ignored. If this tooltype is not specified then express defaults to 5.|
 |  NAME_PROMPT=       | This tooltype lets you specify the prompt to use for the LOGON procedure.|
 |  NEWUSER_PASSWORD=  | tells ACP that a user is required to enter the specified password prior to join as a new user.|
 |  NODESTART=         | tells ACP where Express is located to start node.|
+|  NORADBOOGIE        | disables the SERF_XDISABLED and SERF_RAD_BOOGIE options when opening the serial device |
 |  NO_TIMEOUT         | tells /X to disable the keyboard TIMEOUT option.|
 |  NO_MCI_MSG         | tells /X to disable the ability to use MCI commands in the message base.|
 |  NO_WILDCARD_EXPANSION|This tells Express to not allow the using of WILDCARD expansions (*) in the specified NODE.|
+| OWN_PARTFILES       | tells /X to adds the node number into the partupload and download files so that they are owned by the node |
 |  PRIORITY= \<numb\>   | tells ACP the priority for this Node in respects to the system.|
 |  PHONECHECK         | If this tooltype is activated, express will ask for the 4 last digits of the specified user phonenumber at every LOGON.|
 |  PLAYPEN= \<dir\>     | tells ACP that this node is going to use a SYSOP directory for initial uploads to go into. !! USING RAM: FOR THIS IS HIGHLY DISCOURAGED !! You must create this directory for running.|
@@ -331,12 +337,14 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  REMOTE_PASSWORD=   | tells ACP that a user is required to enter the specified password prior to gaining access to SHELL.|
 |  SCREENS=\<location\> | This will tell express to use one common area for locating .TXT files, if you use this option for conferences, then you will need to have a bulletins drawer in that directory as well so the bulletins can be found.|
 |  SCREENPENS         | this tooltype is primarily there for testing the color configurations of the upload file requestor and overall screen color appearances, It is hard to explain how this works, but we have 12 color pens we can configure that make up the look of the screen, the SYSOP can define what those 12 colors will be, so here is an example:<BR>SCREENPENS=101010110110<BR><BR>0 = BLACK<BR>1 = WHITE<<BR>2 = GREEN<BR>3 = YELLOW<BR>4 = BLUE<BR>5 = MAGENTA<BR>6 = CYAN<BR>7 = RED<BR><BR>Now for a 1 bitplane screen (2 colors) you will use only 1 and 0, so you experiment with this, and see what you can come up with.|
+|  SHOWPWFAIL         | /X records the incorrect password entered in the callers log on password failures, otherwise it just records the fact that an incorrect passworde was entered |
 |  SENTBY_FILES       | tells /X that you wish to have user`s handle placed at the end of his/her files descriptions.|
 |  STEALTH_MODE       | This will have express ask for the system password before the connect message and BBS name.|
 |  START_LOG          | tells /X to record the start & end times of the NODE.|
 |  SYSTEM_PASSWORD=   | tells ACP that this node is going to require users to enter a password before allowing access to the system.|
 |  SYS_PWRD_PROMPT=   | This tooltype lets you specify the prompt to use for the system password prompt. default is \>:|
 |  SYSOP_CHAT_COLOR=  | tells /X which ANSI color to use when display the SYSOPS Chat. (Range 31-37)|
+|  TELNETD            | tells /X that telnet is in use for this node, all this actually does is override the modem settings in use for this node to save you having to configure them |
 |  TRAPDOOR           | tells ACP that this node is going to run Express indirectly via another program. If this option is used then you should specify the program to be run externally in the NODESTART= tooltype.|
 |  TRAP_SERIAL        | This will Trap the A2232 Error Messages|
 |  UD_LOG             | tells /X to record all uploads & downloads to a file called UDLOG in the node directory.|
@@ -346,7 +354,9 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  USERMISC_NAME=\<path\>|This lets you specify an alternate location for your USER.MISC.|
 |  USERNUMBER_LOGIN   | tells acp to allow a user to login with his account number instead of his name/handle.|
 |  VIEW_PASSWORD      | This tooltype will allow you to see what users are typing in for there passwords and new user passwords.|
-
+| LOCAL_UPLOAD_PATH=  | (new in V5) forces the default ASL requester path for local uploads for this node only |
+| OVERRIDE_TIMEOUT=   | (new in V5) change the idle timeout for this node to the number of seconds specified |  
+| CONSOLE_DEBUG       | (new in V5) enables debug output to be written to console |
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
 
@@ -380,6 +390,8 @@ This ICON should be placed in the NODE<x> directory and specifies the Window Pre
 |  WINDOW.STATBAR       | This turns on the STATBAR in the Node Window|
 |  WINDOW.ICONIFIED     | Specifies if you want to have the Node Window ICONIFIED if you start the ACP.CTRL.|
 |  WINDOW.TO_FRONT      | Specifies if you want the Node Window to pop up automatically when starting ACP.|
+|  WINDOW.PUBSCREEN=    | (new in v5) opens this one on the spamed public screen, creates the public screen if it does not exist, specify an empty string to open the node window on the default public screen.|
+|  WINDOW.DISPLAYID=    | (new in v5) allows you to open the node screen on any monitor in any mode.|
 
 ### TIMES.DEF.INFO
 This ICON should be placed in the NODE<x> directory and specifies the special Times in which specifies BaudRate can call or not.
