@@ -22,6 +22,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [DRIVES.INFO](#drivesinfo)
 * [FCHECK\<Directory\>](#fcheckdir)
 * * [\<extension\>.INFO](#extensioninfo)
+* [MAILCONFIG.INFO](#mailconfiginfo)
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
 * [NODE(x)\<Directory\>](#nodedir)
 * * [CONNECT.DEF.INFO](#connectdefinfo)
@@ -289,6 +290,25 @@ These ICONS are used for the FCHECK in Express and should be placed in the direc
 |  SCRIPT=\<script path\> | This will tell express to run that script after it finishes testing the file. Once that is finished then express will go ahead and move the file to where ever.<BR>NOTE: express will pass the file name as the first command line argument to the SCRIPT.|
 |  STACK=\<numb\>         | Here you can specify the Stack which you want to have for the checker.|
 
+### MAILCONFIG.INFO (new in V5)
+This ICON tooltype controls the configuration of the smtp server used for outgoing internet email messages and the options to control which user actions trigger email notifications. You will need to set up AmiSSL on your machine in order to send emails (even if you aren't using SSL).
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| SMTP_HOST=                | Specifies the hostname of the smtp server to use for sending emails |
+| SMTP_PORT=                | Controls the port used to connect to the smtp server to send notification emails |
+| SMTP_USERNAME=            | The username used to authenticate to the smtp server when sending emails. /X uses PLAIN authentication so your smtp server needs to support this |
+| SMTP_PASSWORD=            | The password used to authenticate to the smtp server. |
+| SMTP_SSL                  | Tells /X that it should use SSL to connect to the smtp server, this is recommended otherwise your emails and smtp logon details will be sent unencrypted over the internet|
+| SYSOP_EMAIL=              | This is the address where any email notifications will be sent |
+| BBS_EMAIL=                | This is the email address that any bbs notifications are sent from. This will need to be a valid email address if you wish to receive any replies to the email |
+| MAIL_ON_SYSOP_PAGE        | Tells /X to email the notification address when a user pages the sysop|
+| MAIL_ON_SYSOP_COMMENT     | Tells /X to email the notification address whenever a user leaves a message for the sysop |
+| MAIL_ON_LOGON             | Tells /X to email the notification address whenever a user logs on remotely|
+| MAIL_ON_LOGOFF            | Tells /X to email the notification address whenever a remote user logs off|
+| MAIL_ON_NEW_USER          |Tells /X to email the notification address whenever a new user registers|
+
+
 ### NAMESNOTALLOWED.INFO
 This ICON tooltype specifies UserNames you don`t want to use in your BBS System. In this tooltype Names like: ALL,EALL,SYSOP should be there, to prevent user to log in the BBS with these Names This ICON should be placed in the BBS: directory.
 
@@ -357,6 +377,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | LOCAL_UPLOAD_PATH=  | (new in V5) forces the default ASL requester path for local uploads for this node only |
 | OVERRIDE_TIMEOUT=   | (new in V5) change the idle timeout for this node to the number of seconds specified |  
 | CONSOLE_DEBUG       | (new in V5) enables debug output to be written to console |
+| NO_EMAILS           | (new in V5) disables sysop notification emails from being sent from this node |
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
 
