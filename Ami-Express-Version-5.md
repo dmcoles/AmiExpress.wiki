@@ -35,4 +35,4 @@ Here is a list of a few of the things improved:
 * specify default upload location for local uploads for each conference
 
 
-Finally I just wanted to say a big thanks to Ordyne for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support.
+Finally I just wanted to say a big thanks to **Ordyne** for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact either of us.
