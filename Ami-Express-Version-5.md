@@ -24,4 +24,15 @@ There are also a number of undocumented host commands that were added into /X4 t
 
 Some of these will be added in a later point release, some of them may not be relevant anymore.
 
+There are a number of new features and/or fixes already in place in /X 5 and I am looking to the community for additional suggestions for new features.
 
+Here is a list of a few of the things improved:
+
+* Account editing screen correctly handles 115200 baud and above
+* Support for large partitions >2gb
+* Configurable node timeouts
+* configurable email notifications
+* specify default upload location for local uploads for each conference
+
+
+Finally I just wanted to say a big thanks to Ordyne for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support.
