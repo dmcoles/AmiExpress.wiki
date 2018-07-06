@@ -2,6 +2,7 @@
   * [[Introduction|introduction]]
   * [[Copyright Information|Copyright Information]]
   * [[Requirements|Requirements]]
+  * [[Ami-Express Version 5|Ami Express Version 5]]
   * [[Installation of AmiExpress|Installation]]
   * [[How to install Configs|Configuration]]
   * [[How to configurate Startup|Startup Configuration]]
