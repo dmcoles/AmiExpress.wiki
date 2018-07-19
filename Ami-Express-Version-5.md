@@ -8,9 +8,6 @@ I have been working on this for several months now and have much of the function
 
 Some of the features from /X4 that are currently missing are:
 
-*   F - scan files
-*   N - new files
-*   Z - zippy search
 *   VO - conf voting
 *   ZOOM - zoom mail
 *   RIP
@@ -33,6 +30,8 @@ Here is a list of a few of the things improved:
 * Configurable node timeouts
 * configurable email notifications
 * specify default upload location for local uploads for each conference
+* New US command (upload sysop) allows files to be uploaded to any directory anyhere on the system
+* Query callers ip/hostname from telnetd.device and record to callers log, provide via door interface
 
 
 Finally I just wanted to say a big thanks to **Ordyne** for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact either of us.
