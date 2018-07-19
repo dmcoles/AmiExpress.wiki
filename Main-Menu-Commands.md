@@ -157,6 +157,10 @@ This Command is exactly the same as the normal User Download command , but has t
 
 All files on the HardDisk can be downloaded with this command unless the files are RESTRICTED for downloading with the File Comment "RESTRICTED", this will prevent downloading of files you want never to be downloaded by your co-sysop, or anyone else with DS enabled.
 
+####  [ US ] - Sysop Upload:
+
+Asks for a location where the uploads are to be sent and then waits for the user to upload files. Once the files are uploaded they will then be moved from the playpen into the specified directory.
+
 ####  [ VS ] - Sysop Text View:
 
 This Command is exactly the same as the normal User Text View command, and has the added ability, that the sysop can View any file from any path on the HardDisk. All files can be viewed with this command, unless the RESTRICTED file comment "RESTRICTED" is used. This will prevent users from viewing private files of yours.
