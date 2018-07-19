@@ -922,7 +922,24 @@ DT_GOODFILE       Allows you to set the results of a tested file after
                   called FILECHECK.
 (FUNCTION #: 529 )
 ***
-#### Traditional Interface Module (TIM)
+#### DT_HOSTNAME       <Func: 700>
+DT_HOSTNAME       Allows you to retrieve the current callers hostname if available (New for /X5)
+
+                  msg->Command = 700
+                  msg->Data    = N/A
+
+                  msg->String will be host name passed from telnetd.device when the user logged on
+(FUNCTION #: 700 )
+***
+#### DT_HOSTIP         <Func: 701>
+DT_HOSTIP         Allows you to retrieve the current callers ip address if available (New for /X5)
+
+                  msg->Command = 701
+                  msg->Data    = N/A
+
+                  msg->String will be the ip address passed from telnetd.device when the user logged on
+(FUNCTION #: 701 )
+***
 
 The Traditional interface provides the capability to run "DOORS" designed for other Bulletin  Board Systems. This is not to say that it will interpret all "DOORS" but some may work. The traditional interface requires a file called PARADOOR, which is supplied with AmiExpress and must be located in a path that AmiExpress can find. If a CARRIER LOSS is detected or a keyboard TIMEOUT is detected, the BBS will notify the Module, but it is up to the Module to do an orderly halt.  Most door programmers know how to close their doors properly. AmiExpress automatically launches the PARADOOR so please do not run it yourself.
 
