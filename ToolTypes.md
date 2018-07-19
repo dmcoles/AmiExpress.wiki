@@ -302,12 +302,18 @@ This ICON tooltype controls the configuration of the smtp server used for outgoi
 | SMTP_SSL                  | Tells /X that it should use SSL to connect to the smtp server, this is recommended otherwise your emails and smtp logon details will be sent unencrypted over the internet|
 | SYSOP_EMAIL=              | This is the address where any email notifications will be sent |
 | BBS_EMAIL=                | This is the email address that any bbs notifications are sent from. This will need to be a valid email address if you wish to receive any replies to the email |
-| MAIL_ON_SYSOP_PAGE        | Tells /X to email the notification address when a user pages the sysop|
-| MAIL_ON_SYSOP_COMMENT     | Tells /X to email the notification address whenever a user leaves a message for the sysop |
-| MAIL_ON_LOGON             | Tells /X to email the notification address whenever a user logs on remotely|
-| MAIL_ON_LOGOFF            | Tells /X to email the notification address whenever a remote user logs off|
-| MAIL_ON_NEW_USER          |Tells /X to email the notification address whenever a new user registers|
-
+| MAIL_ON_SYSOP_PAGE        | Tells /X to email a notification when a user pages the sysop|
+| MAIL_ON_SYSOP_COMMENT     | Tells /X to email a notification whenever a user leaves a message for the sysop |
+| MAIL_ON_LOGON             | Tells /X to email a notification whenever a user logs on remotely|
+| MAIL_ON_LOGOFF            | Tells /X to email a notification whenever a remote user logs off|
+| MAIL_ON_NEW_USER          | Tells /X to email a notification whenever a new user registers|
+| MAIL_ON_UPLOAD            | Tells /X to email a notification when a user has uploaded some new files
+| EXECUTE_ON_NEW_USER=      | Not actually related to email but specifies a command line to execute when a new user logs on, you can use mci strings in the command line to pass in the user name for example |
+| EXECUTE_ON_SYSOP_PAGE=    | Specifies a command line to execute when the sysop is paged (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_LOGON=         | Specifies a command line to execute when every time a remote user logs on (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_LOGOFF=        | Specifies a command line to execute when every time a remote user logs off (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_SYSOP_COMMENT= | Specifies a command line to execute when a user leaves a message to the sysop(see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_UPLOAD=        | Specifies a command line to execute when a has upload new files (see EXECUTE_ON_NEW_USER above)|
 
 ### NAMESNOTALLOWED.INFO
 This ICON tooltype specifies UserNames you don`t want to use in your BBS System. In this tooltype Names like: ALL,EALL,SYSOP should be there, to prevent user to log in the BBS with these Names This ICON should be placed in the BBS: directory.
