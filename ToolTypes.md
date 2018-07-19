@@ -378,6 +378,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | OVERRIDE_TIMEOUT=   | (new in V5) change the idle timeout for this node to the number of seconds specified |  
 | CONSOLE_DEBUG       | (new in V5) enables debug output to be written to console |
 | NO_EMAILS           | (new in V5) disables sysop notification emails from being sent from this node |
+| LOG_HOST            | (new in V5) tells /X to record the ip and hostname of all telnet connections in the callers log on this node |
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
 
