@@ -190,7 +190,7 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | EXECUTE_ON_SYSOP_COMMENT= | Specifies a command line to execute when a user leaves a message to the sysop(see EXECUTE_ON_NEW_USER above)|
 | EXECUTE_ON_UPLOAD=        | Specifies a command line to execute when a has upload new files (see EXECUTE_ON_NEW_USER 
 above)|
-| HISTORY=<dir>             | Tells express to enable saving the command history between logons. The directory must end with a / if needed eg. BBS:history/ |
+| HISTORY=\<dir\>             | Tells express to enable saving the command history between logons. The directory must end with a / if needed eg. BBS:history/ |
 
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
