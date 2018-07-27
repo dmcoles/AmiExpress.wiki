@@ -7,6 +7,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * [ACS.\<level\>.INFO](#acslevelinfo)
 * * [AREA.\<AXSName\>.INFO](#areaaxsnameinfo)
 * * [PRESET.\<x\>.INFO](#presetxinfo)
+* [BBSCONFIG.INFO](#bbsconfiginfo-new-in-v5)
 * [COMMANDS\<Directory\>](#commandsdirectory)
 * * [BBSCmd.INFO](#bbscmdinfo)
 * * * [Module.INFO](#moduleinfo)
@@ -22,7 +23,6 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [DRIVES.INFO](#drivesinfo)
 * [FCHECK\<Directory\>](#fcheckdir)
 * * [\<extension\>.INFO](#extensioninfo)
-* [MAILCONFIG.INFO](#mailconfiginfo-new-in-v5)
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
 * [NODE(x)\<Directory\>](#nodedir)
 * * [CONNECT.DEF.INFO](#connectdefinfo)
@@ -170,6 +170,31 @@ This ICON only represents a Directory. This Directory is required to be within t
 
 ABOUT: This directory will contain Module definitions for Modules that are in different directories and will now be listed,
 
+### BBSCONFIG.INFO (new in V5)
+This ICON tooltype controls bbs level options. Many of the settings relate to the configuration of the smtp server used for outgoing internet email messages and the options to control which user actions trigger email notifications. You will need to set up AmiSSL on your machine in order to send emails (even if you aren't using SSL).
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| SMTP_HOST=                | Specifies the hostname of the smtp server to use for sending emails |
+| SMTP_PORT=                | Controls the port used to connect to the smtp server to send notification emails |
+| SMTP_USERNAME=            | The username used to authenticate to the smtp server when sending emails. /X uses PLAIN authentication so your smtp server needs to support this |
+| SMTP_PASSWORD=            | The password used to authenticate to the smtp server. |
+| SMTP_SSL                  | Tells /X that it should use SSL to connect to the smtp server, this is recommended otherwise your emails and smtp logon details will be sent unencrypted over the internet|
+| SYSOP_EMAIL=              | This is the address where any email notifications will be sent |
+| BBS_EMAIL=                | This is the email address that any bbs notifications are sent from. This will need to be a valid email address if you wish to receive any replies to the email |
+| MAIL_ON_SYSOP_PAGE        | Tells /X to email a notification when a user pages the sysop|
+| MAIL_ON_SYSOP_COMMENT     | Tells /X to email a notification whenever a user leaves a message for the sysop |
+| MAIL_ON_LOGON             | Tells /X to email a notification whenever a user logs on remotely|
+| MAIL_ON_LOGOFF            | Tells /X to email a notification whenever a remote user logs off|
+| MAIL_ON_NEW_USER          | Tells /X to email a notification whenever a new user registers|
+| MAIL_ON_UPLOAD            | Tells /X to email a notification when a user has uploaded some new files
+| EXECUTE_ON_NEW_USER=      | Not actually related to email but specifies a command line to execute when a new user logs on, you can use mci strings in the command line to pass in the user name for example |
+| EXECUTE_ON_SYSOP_PAGE=    | Specifies a command line to execute when the sysop is paged (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_LOGON=         | Specifies a command line to execute when every time a remote user logs on (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_LOGOFF=        | Specifies a command line to execute when every time a remote user logs off (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_SYSOP_COMMENT= | Specifies a command line to execute when a user leaves a message to the sysop(see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_UPLOAD=        | Specifies a command line to execute when a has upload new files (see EXECUTE_ON_NEW_USER above)|
+
 ### BBSCmd.INFO
 This ICON only represents a Directory. This Directory is required to be within the COMMANDS directory.
 
@@ -289,31 +314,6 @@ These ICONS are used for the FCHECK in Express and should be placed in the direc
 |  PRIORITY=\<numb\>      | Here you can specify the Taskpriority on which the FileChecker will be run.|
 |  SCRIPT=\<script path\> | This will tell express to run that script after it finishes testing the file. Once that is finished then express will go ahead and move the file to where ever.<BR>NOTE: express will pass the file name as the first command line argument to the SCRIPT.|
 |  STACK=\<numb\>         | Here you can specify the Stack which you want to have for the checker.|
-
-### MAILCONFIG.INFO (new in V5)
-This ICON tooltype controls the configuration of the smtp server used for outgoing internet email messages and the options to control which user actions trigger email notifications. You will need to set up AmiSSL on your machine in order to send emails (even if you aren't using SSL).
-
-| Tooltype                       | Description                                                         |
-|--------------------------------|---------------------------------------------------------------------|
-| SMTP_HOST=                | Specifies the hostname of the smtp server to use for sending emails |
-| SMTP_PORT=                | Controls the port used to connect to the smtp server to send notification emails |
-| SMTP_USERNAME=            | The username used to authenticate to the smtp server when sending emails. /X uses PLAIN authentication so your smtp server needs to support this |
-| SMTP_PASSWORD=            | The password used to authenticate to the smtp server. |
-| SMTP_SSL                  | Tells /X that it should use SSL to connect to the smtp server, this is recommended otherwise your emails and smtp logon details will be sent unencrypted over the internet|
-| SYSOP_EMAIL=              | This is the address where any email notifications will be sent |
-| BBS_EMAIL=                | This is the email address that any bbs notifications are sent from. This will need to be a valid email address if you wish to receive any replies to the email |
-| MAIL_ON_SYSOP_PAGE        | Tells /X to email a notification when a user pages the sysop|
-| MAIL_ON_SYSOP_COMMENT     | Tells /X to email a notification whenever a user leaves a message for the sysop |
-| MAIL_ON_LOGON             | Tells /X to email a notification whenever a user logs on remotely|
-| MAIL_ON_LOGOFF            | Tells /X to email a notification whenever a remote user logs off|
-| MAIL_ON_NEW_USER          | Tells /X to email a notification whenever a new user registers|
-| MAIL_ON_UPLOAD            | Tells /X to email a notification when a user has uploaded some new files
-| EXECUTE_ON_NEW_USER=      | Not actually related to email but specifies a command line to execute when a new user logs on, you can use mci strings in the command line to pass in the user name for example |
-| EXECUTE_ON_SYSOP_PAGE=    | Specifies a command line to execute when the sysop is paged (see EXECUTE_ON_NEW_USER above)|
-| EXECUTE_ON_LOGON=         | Specifies a command line to execute when every time a remote user logs on (see EXECUTE_ON_NEW_USER above)|
-| EXECUTE_ON_LOGOFF=        | Specifies a command line to execute when every time a remote user logs off (see EXECUTE_ON_NEW_USER above)|
-| EXECUTE_ON_SYSOP_COMMENT= | Specifies a command line to execute when a user leaves a message to the sysop(see EXECUTE_ON_NEW_USER above)|
-| EXECUTE_ON_UPLOAD=        | Specifies a command line to execute when a has upload new files (see EXECUTE_ON_NEW_USER above)|
 
 ### NAMESNOTALLOWED.INFO
 This ICON tooltype specifies UserNames you don`t want to use in your BBS System. In this tooltype Names like: ALL,EALL,SYSOP should be there, to prevent user to log in the BBS with these Names This ICON should be placed in the BBS: directory.
