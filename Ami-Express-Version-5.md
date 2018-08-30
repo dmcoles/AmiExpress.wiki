@@ -22,6 +22,15 @@ Here is a list of a few of the things improved:
 
 * Account editing screen correctly handles 115200 baud and above
 * Support for large partitions >2gb
+* Cursor left/right/insert/delete capability added to the line editor
+* Command history can be saved between sessions
+* Remote shell (needs fifo handler and library)
+* Display callers IP address in status bar
+* Option to record callers IP address in callerslog
+* Option to display node callers log from await screen (Shift F6)
+* Option to change file size into MB instead of bytes in file list when it is too big
+* Option to allow timeout to be treated as a normal logoff instead of a carrier loss
+* New FM (File Maintenance command)
 * [Configurable node timeouts](../ToolTypes#nodexinfo-1)
 * [configurable email notifications](../ToolTypes#mailconfiginfo-new-in-v5)
 * [specify default upload location for local uploads for each conference](../ToolTypes#confinfo)
