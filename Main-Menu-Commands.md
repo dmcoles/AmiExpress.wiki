@@ -147,9 +147,9 @@ This command works just like the AmigaDos List command and displays the director
 The command can also display any comments (FILENOTES), attached to the files themselves.  When selected, AmiExpress will ask for the full path name and whether to include comments or not.
 
 ####    [ 0 ] - Remote Shell:
-This Command has been removed currently in this version of express. There are some great doors with the same capabilities to replace this command.
+This Command starts a new shell and pipes the input and output directly from /X
 
-If you choose one of the great doors that are out, I Personally recommend the MALTESE FALCON's version. If you use FALCON's Shell door, remember that the spy command does not work with this version of Express, it was only able to handle 9 nodes. Express can now handle 32 nodes, so disable this command in the cfg, otherwise Install it as a normal door in your BBSCmd directory and choose the 0 button for that.
+It requres fifo-handler and fifo.library to be installed and correctly handles programs that require an interactive respose. Unlike many shell doors it doesn't just execute each line and redirect the output it actually pipes the /X input and output to an actual shell process.
 
 ####  [ DS ] - Sysop Download:
 
