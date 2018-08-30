@@ -8,13 +8,8 @@ I have been working on this for several months now and have much of the function
 
 Some of the features from /X4 that are currently missing are:
 
-*   VO - conf voting
-*   ZOOM - zoom mail
-*   RIP
-*   translations
 *   ami-x net confs
-*   CREDIT_BY_KBYTES
-*   internal zmodem (only xprzmodem support for now)
+*   internal zmodem (only xprzmodem support for now which is also used by default when internal zmodem is selected)
 *   aehydra
 
 There are also a number of undocumented host commands that were added into /X4 that have not yet been included in this release, although I have added some that were used by some of the more popular doors.
