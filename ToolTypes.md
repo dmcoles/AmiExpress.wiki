@@ -590,6 +590,6 @@ The following list are ICONS which should be placed in this directory:
 ### ICONIFIED.INFO
 This ICON should be placed in the BBS:STORAGE/ICONS directory and represents the ICONFIED ICON for the ACP SERVER if you close the window.
 
-### [lockaccounts]
+### lockaccounts
 
 This is actually a text file that can be placed in the root bbs: directory and if present will only allow users listed in that file to edit accounts. Any users that have access to the account editor that are not in this list will have read only access to the accounts. If this file is not present then all users who have access to the account editor will have full read/write access. (Undocumented /X4 feature)
