@@ -5,7 +5,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [ACP.INFO](#acpinfo)
 * [ACCESS.INFO](#accessinfo)
 * * [ACS.\<level\>.INFO](#acslevelinfo)
-* * [\<username\>.INFO](#acslevelinfo))
+* * [\<username\>.INFO](#acslevelinfo)
 * * [AREA.\<AXSName\>.INFO](#areaaxsnameinfo)
 * * [PRESET.\<x\>.INFO](#presetxinfo)
 * [BBSCONFIG.INFO](#bbsconfiginfo-new-in-v5)
