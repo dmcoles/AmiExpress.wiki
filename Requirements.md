@@ -1,4 +1,4 @@
-To install AmiExpress V4.0 you must have the following things:
+To install AmiExpress you must have the following things:
 
 | Program       | Location      | Description               | 
 | ------------- | ------------- | ------------------------- |
