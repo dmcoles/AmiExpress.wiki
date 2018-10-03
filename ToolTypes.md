@@ -45,7 +45,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [STORAGE\<Directory\>](#storagedirectory)
 * * [ICONS\<Directory\>](#iconsdirectory)
 * * * [ICONIFIED.INFO](#iconifiedinfo)
-** [lockaccounts](#lockaccounts)
+* [lockaccounts](#lockaccounts)
 
 ### ACP.INFO
 This ICON only represents the definition to ACP, and required data for the BBS to operate and locate the other definition files.
@@ -206,7 +206,7 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | HISTORY=\<dir\>             | Tells express to enable saving the command history between logons. The directory must end with a / if needed eg. BBS:history/ |
 | CONVERT_TO_MB | Enables uploaded files to be stored in the file listing in megabytes rather than bytes when they are over a certain size. This means they will be stored in the file listing in the format 1234.0M and so allows file uploades of 9999.9M before overflowing the 6 digit limit|
 | TIMEOUT_LC                 | By default in /X5 timeouts are not considered to be carrier loss. This tooltype will revert to the old /X4 default that timeouts will be recorded as lost carrier.|
-
+| LANGUAGE_BASE=\<dir\>      | Enables the auto translation feature and sets the folder the translation files are loaded from |
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
 
@@ -341,7 +341,7 @@ This ICON tooltype defines the languages that can be used by the auto translatio
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
 |  HOSTLANGUAGE=\<string\>   | Specifies the host language of the system. This is the language which will be used by the sysop and is expected to be the main language for the system|
-|  LANGUAGE.\<numb\>=        | Specify each language that will be used on the system and provide a corresponding pair of translation files for each language eg. If we have the following setup:<BR><BR>HostLanguage=English<BR>Language.1=English<BR>Language.2=French<BR>Language.3=German<BR><BR>Then you will need to provide the following translation files: <BR><BR>EnglishFrench.TRN <BR>FrenchEnglish.TRN <BR>EnglishGerman.TRN <BR>GermanEnglish.TRN <BR><BR>These translation files are text files with one word per line. The host language word should come first then the corresponding translated word on the next line. This is repeated for each word to be translated. |
+|  LANGUAGE.\<numb\>=        | Specify each language that will be used on the system and provide a corresponding pair of translation files for each language eg. If we have the following setup:<BR><BR>HostLanguage=English<BR>Language.1=English<BR>Language.2=French<BR>Language.3=German<BR><BR>Then you will need to provide the following translation files: <BR><BR>EnglishFrench.TRN <BR>FrenchEnglish.TRN <BR>EnglishGerman.TRN <BR>GermanEnglish.TRN <BR><BR>These translation files are text files with one word per line. The host language word should come first then the corresponding translated word on the next line. This is repeated for each word to be translated. You must also specify the LANGUAGE_BASE in the bbsconfig.info in order to enable this function|
 
 ### NAMESNOTALLOWED.INFO
 This ICON tooltype specifies UserNames you don`t want to use in your BBS System. In this tooltype Names like: ALL,EALL,SYSOP should be there, to prevent user to log in the BBS with these Names This ICON should be placed in the BBS: directory.
