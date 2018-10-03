@@ -5,6 +5,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [ACP.INFO](#acpinfo)
 * [ACCESS.INFO](#accessinfo)
 * * [ACS.\<level\>.INFO](#acslevelinfo)
+* * [\<username\>.INFO](#acslevelinfo))
 * * [AREA.\<AXSName\>.INFO](#areaaxsnameinfo)
 * * [PRESET.\<x\>.INFO](#presetxinfo)
 * [BBSCONFIG.INFO](#bbsconfiginfo-new-in-v5)
@@ -23,6 +24,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [DRIVES.INFO](#drivesinfo)
 * [FCHECK\<Directory\>](#fcheckdir)
 * * [\<extension\>.INFO](#extensioninfo)
+* [LANGUAGES.INFO](#languagesinfo)
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
 * [NODE(x)\<Directory\>](#nodedir)
 * * [CONNECT.DEF.INFO](#connectdefinfo)
@@ -43,6 +45,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [STORAGE\<Directory\>](#storagedirectory)
 * * [ICONS\<Directory\>](#iconsdirectory)
 * * * [ICONIFIED.INFO](#iconifiedinfo)
+** [lockaccounts](#lockaccounts)
 
 ### ACP.INFO
 This ICON only represents the definition to ACP, and required data for the BBS to operate and locate the other definition files.
@@ -76,20 +79,19 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 |  SYSOP_NAME= \<name\> | Specifies your name.|
 
 ### ACCESS.INFO
-This ICON tooltypes specify the access defaults assigned to a users account when he/she logs on.
-
-ACS.DEF.INFO ICON - These defaults can be used by using the ACS.OVERRIDE_DEFAULTS Option.
+The default access.info determines which rights are given to all users. If the permissions configured in the access level specific tooltype below include ACS.OVERRIDE_DEFAULTS option then the user specific and level specific rights will be the only rights granted to the user. IF ACS.OVERRIDE_DEFAULTS is not included then the user specific and level specific rights will be added to the default access rights to determine the users acecss rights.
 
 The following list are ICONS which should be placed in this directory to have ACCESS Levels,AREA Names & PRESETS for the User Accounts:
 
 ### ACS.\<level\>.INFO 
-This ICON Must be placed in the ACCESS directory and it can be the USERNAME or the Accesslevel. i.e.: ACS.010, ACS.200, ACS.255, BYTEMASTER, USER
+This ICON Must be placed in the ACCESS directory and it can be the USERNAME or the Accesslevel. i.e.: ACS.010, ACS.200, ACS.255, BYTEMASTER.INFO, USER.INFO. IT defines the access permissions for the specified access level or the specific user named. If the user name contains any special characters %#?/() they should be represented as an underscore in the file name.
 
 | Tooltype                       | Description                                                         |
 |------------------------------- |-------------------------------------------------------------------- |
 |  ACS.ACCOUNT_EDITING  | Gives Access to Account Editing. |
 |  ACS.ATTACH_FILE      | Allows user to make a file attached to messages. |
 |  ACS.BREAK_CHAT       | Allows user to break the sysopchat with CTRL-C. |
+|  ACS.CENSORED         | Messages created by this user will be censored (Undocumented in /X4)
 |  ACS.CONFFLAGS        | Allows user to use the CF command. |
 |  ACS.CONFERENCE_ACCOUNTING |This will turn on the Conference Account for a User. So now you can define a Ratio for each Conference to each User. |
 |  ACS.CREDIT_ACCESS    | Allows a user (co-sysop/sysop) to view CREDIT ACCOUNTS as long as they have ACCOUNT EDITING access. |
@@ -246,10 +248,12 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
 |  PASSWORD= \<string\>   | force the user to enter password before executing this module. |
 |  PASS_PARAMETERS=\<res\> | This tooltype only takes effect if you use the INTERNAL tooltype as well, so the following result options are available:<BR>PASS_PARAMETERS=1 - This will tell express to not execute the internal command.<BR>PASS_PARAMETERS=2 - This will tell express to swap the customcommand with the internal command but retain the commandline pars.<BR>PASS_PARAMETERS=3 - This will do the same as the previous entry except will additionally tell express to redo the menu command from the top of the routines, which means that express will re-check the customcommands to see if anything meets the criteria.<BR>PASS_PARAMETERS=4 - This option will tell AmiExpress to bypass checking the BBSCmd modules. This option was primarily introduced to allow a sysop to invoke an INTERNAL command from a ConfXCMD and forcing it to bypass checking the BBSCmd directory for the INTERNAL command.|
  | PRIORITY= \<numb\>    | Let's you set the priority of the door. If you use PRIORITY=SAME, it will use the same Priority that express uses.|
+ | RESIDENT            | This indicates that the file we will be executing is a resident command and should not be prefixed with its path and /X should not check for its existence before it is executed. (Previously undocumented in /X 4)
  | QUICKMODE           | This simply tells AmiExpress not to run the Module in question if the user has logged onto the BBS using the QUICK LOGON option.|
  | STACK= \<numb\>        | tells /X the stacksize to use when launching this module. Default is 4096. |
  | TYPE= \<XIM \| AIM \| TIM \| IIM \| SIM \| MCI \> | tells /X which type of module it is to support:<BR>XIM = /X Standard Module<BR>AIM = Arexx Module (requires REXXDOOR in BBS:Utils directory)<BR>TIM = Traditional BBS Module (requires PARADOOR in the BBS:Utils directory)<BR>IIM = NO INTERFACE | This type of Module will SPAWN the specified MODULE and not wait on it to finish.<BR>SIM = Script BBS Module - This type will execute any normal BatchScript.<BR>MCI = MCI Commanding.|
 |  TRAPON               | This makes LOGON Output go to a Log for Error Checking.|
+|  EXPERT_MODE          | This prevents /X from displaying the menu following the execution of this door. ie. it temporarily forces expert mode (Undocumented in /X 4)
 
 ### COMPUTERLIST.INFO
 This ICON tooltypes specifies the ComputerTypes which the Users can select.
@@ -270,15 +274,16 @@ This Icon will specify some information about how to install the Conference. <CO
 |  FREEDOWNLOADS      | Tell /X that the current conference allows free downloads.|
 |  FORWARDMAIL=\<str\> | Redirects Comments to the SYSOP to another user.|
 |  FORCE_NEWSCAN      | This will force your users to have a New Mail scan whether they have selected it or not.|
-|  INTERNETNAME       | This will tell Express that internet names are in use for this conference. Express will prompt for the users internet name when they log on if they have not yet entered one and they have access to this conference|
+|  INTERNETNAME       | This will tell Express that internet names are in use for this conference. Express will prompt for the users internet name when they log on if they have not yet entered one and they have access to this conference. Messages in this conference will be sent via the internet name rather than the usual username.|
 |  MENU_PROMPT=       | This tooltype lets you specify the MenuPrompt to use in this Conference.|
-|  NDIRS=\<numb\>      | Required for all conferences which allow file transfers. Specifies the number of file catalogs for the conference.|
+|  NDIRS=\<numb\>      | Required for all conferences which allow file transfers. Specifies the number of file catalogs for the conference.. 
 |  NO_NEWSCAN         | This will Force No New Mail scan whether a users has turned it off or not.|
-|  REALNAME           | This will turn on the realname option in the current conference. This is optional. Express will prompt the user for their real name when they log on if they have not yet entered it and they have access to this conference|
+|  REALNAME           | This will turn on the realname option in the current conference. This is optional. Express will prompt the user for their real name when they log on if they have not yet entered it and they have access to this conference, if messages are sent in this conference they will be sent via their real name rather than their user name. If both REALNAME and INTERNETNAME are enabled then real names will be used.
 |  SHOW_NEW_FILES     | If used in the CONF icon, will act like the above force command for messages. IE: Force your users to get a new file scan whether they have chosen it or not.|
 |  ULPATH.\<numb\>=\<str\>| Specifies an overflow directory for uploads to goto, this is useful in instances where the default upload directory does not room for anymore files. \<numb\> is the nth occurrence of the ULPATH tooltype. If the upload path is a directory then the directory name in the tooltype must have a trailing '/'.|
 | LOCAL_UPLOAD_PATH=  | (new in V5) forces the default ASL requester path for local uploads for this conf only |
 | NO_NEW_FILES        | (new in V5) Forces no new file scan in a similar way to NO_NEWSCAN does for emails |
+| ULPROMPT=           | This defines a message to be displayed after the prompt to enter the description when uploading files. (Previously undocumented in /X4)
 ### CONFCONFIG.INFO
 This ICON is required to be in the BBS directory This defines your conferences.
 
@@ -298,7 +303,7 @@ This ICON should be placed in the BBS: Directory Here you place in your Upload d
 |  DRIVE.\<numb\>=\<name\>| tells /X which drives to use in determining free space for uploads. IE: <BR>DRIVE.1=DH0: <BR>DRIVE.2=DH1:|
 
 ### FCHECK.INFO
-This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
+This ICON only represents a Directory. This Directory is required to be within the BBS: directory. It is also possible to have a node specific fcheck directory (bbs:node<x>/fcheck) which if present will override the default fcheck folder for callers into that node. (Undocumented /X4 feature).
 
 ABOUT: This directory will contain Checker definitions for AmiExpress.
 
@@ -316,6 +321,14 @@ These ICONS are used for the FCHECK in Express and should be placed in the direc
 |  PRIORITY=\<numb\>      | Here you can specify the Taskpriority on which the FileChecker will be run.|
 |  SCRIPT=\<script path\> | This will tell express to run that script after it finishes testing the file. Once that is finished then express will go ahead and move the file to where ever.<BR>NOTE: express will pass the file name as the first command line argument to the SCRIPT.|
 |  STACK=\<numb\>         | Here you can specify the Stack which you want to have for the checker.|
+
+### LANGUAGES.INFO
+This ICON tooltype defines the languages that can be used by the auto translation feature. This feature was present in older versions of /X but was removed in v4. It was added back in v4.20 with some major changes but the corresponding changes were not present in ACP to allow it to work. It has been fully re-instated in /X5. If the languages are configured, it will be possible to translate messages to and from the bbs host language and the sysop chat will also have an auto translation feature if the user selects that they are using a supported language.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|  HOSTLANGUAGE=\<string\>   | Specifies the host language of the system. This is the language which will be used by the sysop and is expected to be the main language for the system|
+|  LANGUAGE.\<numb\>=        | Specify each language that will be used on the system and provide a corresponding pair of translation files for each language eg. If we have the following setup:<BR><BR>HostLanguage=English<BR>Language.1=English<BR>Language.2=French<BR>Language.3=German<BR><BR>Then you will need to provide the following translation files: <BR><BR>EnglishFrench.TRN <BR>FrenchEnglish.TRN <BR>EnglishGerman.TRN <BR>GermanEnglish.TRN <BR><BR>These translation files are text files with one word per line. The host language word should come first then the corresponding translated word on the next line. This is repeated for each word to be translated. |
 
 ### NAMESNOTALLOWED.INFO
 This ICON tooltype specifies UserNames you don`t want to use in your BBS System. In this tooltype Names like: ALL,EALL,SYSOP should be there, to prevent user to log in the BBS with these Names This ICON should be placed in the BBS: directory.
@@ -395,6 +408,7 @@ The following list are ICONS which should be placed in this directory:
 * [CONNECT.DEF.INFO](#connectdefinfo)
 * [WINDOW.DEF.INFO](#windowdefinfo)
 * [TIMES.DEF.INFO](#timesdefinfo)
+* [preset.1.INFO](#nodepreset1)
 * [NRAMS<Directory>](#nramsdirectory)
 * [SERIAL<Directory>](#serialdirectory)
 * [MODEM<Directory>](#modemdirectory)
@@ -430,6 +444,9 @@ This ICON should be placed in the NODE<x> directory and specifies the special Ti
 |--------------------------------|---------------------------------------------------------------------|
 |  START.\<baud\>=\<time\>  | Specifies the Start Time of the BaudRate |
 |  END.\<baud\>=\<time\>    | Specifies the End Time of the BaudRate<BR> - for maximal calling time place in:<BR> START.<baud>=0000<BR>END.<baud>=2359<BR>or choose the OVERRIDE_TIMES|
+
+### PRESET1.INFO
+This ICON is placed in the NODE<x> directory and is a node specific override to control the access given to new users who connect to this node. The contents should be the same format as the presets in the access folder. (Previously undocumented in /X4)
 
 ### NRAMS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS:NODE<x>/ directory.
@@ -559,3 +576,7 @@ The following list are ICONS which should be placed in this directory:
 
 ### ICONIFIED.INFO
 This ICON should be placed in the BBS:STORAGE/ICONS directory and represents the ICONFIED ICON for the ACP SERVER if you close the window.
+
+### [lockaccounts]
+
+This is actually a text file that can be placed in the root bbs: directory and if present will only allow users listed in that file to edit accounts. Any users that have access to the account editor that are not in this list will have read only access to the accounts. If this file is not present then all users who have access to the account editor will have full read/write access. (Undocumented /X4 feature)
