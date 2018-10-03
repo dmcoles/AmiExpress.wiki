@@ -89,7 +89,7 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 | Tooltype                       | Description                                                         |
 |------------------------------- |-------------------------------------------------------------------- |
 |  ACS.ACCOUNT_EDITING  | Gives Access to Account Editing. |
-|  ACS.ATTACH_FILE      | Allows user to make a file attached to messages. |
+|  ACS.ATTACH_FILES     | Allows user to make a file attached to messages. |
 |  ACS.BREAK_CHAT       | Allows user to break the sysopchat with CTRL-C. |
 |  ACS.CENSORED         | Messages created by this user will be censored (Undocumented in /X4)
 |  ACS.CONFFLAGS        | Allows user to use the CF command. |
@@ -102,11 +102,13 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.DELETE_MESSAGE   | Allows user to delete Messages. |
 |  ACS.EDIT_DIRS        | Allows user to Edit catalogs of Files.|
 |  ACS.EDIT_FILES       | Allows user to Edit Files in your BBS. Also controls access to the file maintenance (FM) command|
+|  ACS.EDIT_INTERNET_NAME | Allows the user to edit their internet name |
 |  ACS.EDIT_USER_INFO   | Allows a user to edit his/her account.|
 |  ACS.EDIT_USER_NAME   | Allows user to change his/her handle.|
 |  ACS.EDIT_USER_LOCATION | Allows user to change his/her location.|
 |  ACS.EDIT_PHONE_NUMBER | Allows user to change his/her phone number.|
 |  ACS.EDIT_PASSWORD    | Allows user to change his/her password.|
+|  ACS.EDIT_REALNAME    | Allows user to change their real name.|
 |  ACS.ENTER_MESSAGE    | Allows user to enter messages.|
 |  ACS.EALL_MESSAGES    | Allows user to enter EMAIL to All user so that they are forced to read them. |
 |  ACS.FULL_EDIT        | Allows User to use the FULL-SCREEN-EDITOR if one is located in the SYSCMD \<dir\>. |
@@ -115,9 +117,12 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.FREE_RESUMING    | Allows user the free resuming of partuploads.|
 |  ACS.HIDE_FILES       | Prevents the user from seeing which files are being transferred via the WHO command and NEWCHAT (who).|
 |  ACS.JOIN_CONFERENCE  | Allows user to Join a Conference.|
+|  ACS.KEEP_UPLOAD_CREDIT
 |  ACS.LIST_NODES       | Allows user to view the On-line Nodes.|
+|  ACS_LOCAL_DOWNLOADS  | Allows the user to download files when logged on locally |
 |  ACS.MAX_PAGES=\<numb\> | This will set the maximum number of pages allowed per session. If a user goes above this limit, then page sysop will be translated to Comment to Sysop. |
-|  ACS.MCI_MESSAGE      | Allows user to write MCI Messages in the BBS. |
+|  ACS.MESSAGE_EDIT     | Enables the edit message function allowing a user to edit the message header (subject/to/from) for any messages they are able to read |
+|  ACS.MCI_MESSAG       | Allows user to write MCI Messages in the BBS. |
 |  ACS.MODIFY_VOTE      | Allows the Sysop access to change or modify the information in the voting booth. |
 |  ACS.NEW_FILES_SINCE  | Allows user to list recent catalog entries. |
 |  ACS.OVERRIDE_DEFAULTS| OverRide access defined in the ACCESS Icon tooltypes above. |
@@ -137,6 +142,7 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.SYSOP_VIEW       | Allows user to view Files like a SYSOP.|
 |  ACS.SYSOP_DOWNLOAD   | Allows user to make a SYSOPDOWNLOAD of any path.|
 |  ACS.SYSOP_COMMANDS   | Allows user to make normal SYSOP Commands.|
+|  ACS.TRANSLATION      | Enables the auto translate feature.|
 |  ACS.ULSTATS          | Allows user to view number of new uploads since the last SYSOP LOGON.|
 |  ACS.UPLOAD           | Allows user to Upload files.|
 |  ACS.VOTE             | Allows user to vote in the voting booth.|
@@ -145,7 +151,7 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.XPR_RECEIVE      | Allows user to receive file with XPR Libraries.|
 |  ACS.XPR_SEND         | Allows user to send files with XPR Libraries.|
 |  ACS.ZIPPY_TEXT_SEARCH| Allows user to search the catalog for key items with the ONLINE search features of /X.|
-|  ACS.ZOOM_MAIL        | Allows user to Zoom Mailing from some message.|
+|  ACS.ZOOM_MAIL        | Allows user to Zoom Mail the messagebase.|
 
 ### AREA.\<AXSName\>.INFO
 This ICON should be placed in the ACCESS dir. It defines the Access a user has to Conferences. The same name should be placed in the ACCOUNT EDITING at "AREA NAME"
