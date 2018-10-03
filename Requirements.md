@@ -2,7 +2,7 @@ To install AmiExpress you must have the following things:
 
 | Program       | Location      | Description               | 
 | ------------- | ------------- | ------------------------- |
-| Express       | BBS/Utils     | Bulletin Board System     |
+| Express       | Configurable  | Bulletin Board System     |
 | ACP           | WBSTARTUP     | Bulletin Board controller |
 
 ### Machine Requirements
