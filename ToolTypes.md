@@ -101,7 +101,7 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.DISPLAY_USER_STATS | Allows user to view his/her status on the system. |
 |  ACS.DELETE_MESSAGE   | Allows user to delete Messages. |
 |  ACS.EDIT_DIRS        | Allows user to Edit catalogs of Files.|
-|  ACS.EDIT_FILES       | Allows user to Edit Files in your BBS.|
+|  ACS.EDIT_FILES       | Allows user to Edit Files in your BBS. Also controls access to the file maintenance (FM) command|
 |  ACS.EDIT_USER_INFO   | Allows a user to edit his/her account.|
 |  ACS.EDIT_USER_NAME   | Allows user to change his/her handle.|
 |  ACS.EDIT_USER_LOCATION | Allows user to change his/her location.|
@@ -185,14 +185,21 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | MAIL_ON_LOGOFF            | Tells /X to email a notification whenever a remote user logs off|
 | MAIL_ON_NEW_USER          | Tells /X to email a notification whenever a new user registers|
 | MAIL_ON_UPLOAD            | Tells /X to email a notification when a user has uploaded some new files
-| EXECUTE_ON_NEW_USER=      | Not actually related to email but specifies a command line to execute when a new user logs on, you can use mci strings in the command line to pass in the user name for example |
+| EXECUTE_ON_NEW_USER=      | specifies a command line to execute when a new user logs on, you can use mci strings in the command line to pass in the user name for example |
+| EXECUTE_ASYNC_ON_NEW_USER=| As above but does not wait for command to complete and executes in background|
 | EXECUTE_ON_SYSOP_PAGE=    | Specifies a command line to execute when the sysop is paged (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ASYNC_ON_SYSOP_PAGE=| As above but does not wait for command to complete and executes in background|
 | EXECUTE_ON_LOGON=         | Specifies a command line to execute when every time a remote user logs on (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ASYNC_ON_LOGON= | Async version of EXECUTE_ON_LOGON|
 | EXECUTE_ON_LOGOFF=        | Specifies a command line to execute when every time a remote user logs off (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ASYNC_ON_LOGOFF= | Async version of EXECUTE_ON_LOGOFF|
 | EXECUTE_ON_SYSOP_COMMENT= | Specifies a command line to execute when a user leaves a message to the sysop(see EXECUTE_ON_NEW_USER above)|
-| EXECUTE_ON_UPLOAD=        | Specifies a command line to execute when a has upload new files (see EXECUTE_ON_NEW_USER 
-above)|
+| EXECUTE_ASYNC_ON_SYSOP_COMMENT= | Async version of EXECUTE_ON_SYSOP_COMMENT|
+| EXECUTE_ON_UPLOAD=        | Specifies a command line to execute when a has upload new files (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ASYNC_ON_UPLOAD=| Async version of EXECUTE_ON_UPLOAD|
 | HISTORY=\<dir\>             | Tells express to enable saving the command history between logons. The directory must end with a / if needed eg. BBS:history/ |
+| CONVERT_TO_MB | Enables uploaded files to be stored in the file listing in megabytes rather than bytes when they are over a certain size. This means they will be stored in the file listing in the format 1234.0M and so allows file uploades of 9999.9M before overflowing the 6 digit limit|
+| TIMEOUT_LC                 | By default in /X5 timeouts are not considered to be carrier loss. This tooltype will revert to the old /X4 default that timeouts will be recorded as lost carrier.|
 
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
