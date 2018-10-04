@@ -21,7 +21,7 @@ Any text file may contain imbedded control sequences which will send out variabl
 
   ~LC      User Last Call to the system
 
-  ~M       User Message Posted
+  ~M       User Messages Posted
 
   ~A       User Access Level
 
@@ -49,7 +49,9 @@ Any text file may contain imbedded control sequences which will send out variabl
 
   ~LG      User Logged On-Node
 
-  ~DX      Change the MCI command terminator.
+  ~ON      User Logged On-Node (same as LG)
+
+  ~Dx      Change the MCI command terminator.
            i.e.: ~D.| will change the '|' to '.'
 
 
@@ -57,15 +59,18 @@ Any text file may contain imbedded control sequences which will send out variabl
 
   ~OT      Online Since Time
 
-  ~CX      Change foreground ansi color to anything from 0-f.
+  ~Cx      Change foreground ansi color to anything from 0-7.
 
-  ~BX      Change background ansi color to anything from 0-f.
+  ~Bx      Change background ansi color to anything from 0-7.
 
-  ~H       Back Space
+  ~Zx      Change background ansi color to anything from 0-7. (Same as Bx above)
 
-  ~Q       Change to default ANSI mode.
 
-  ~F       Clear Screen.
+  ~h       Back Space
+
+  ~q       Change to default ANSI mode.
+
+  ~f       Clear Screen.
 
   ~Nx      Newlines where x is the number of them you would like
 
@@ -87,6 +92,7 @@ NOTE: The above commands allow you to specify a width identifier before the acti
   ~DT     Show current Date
 
 #### MCI - Extra Specification:
+  ~wn     Delays by n 50's of a second
 
   ~CR         will wait for any key to be pressed.
 
@@ -169,6 +175,8 @@ This would be the first of ten files to create to be displayed by the random fun
 NOTE: It is important to realize that most MENU COMMANDS should only be run from the MENU PROMPT. For Instance , forcing the READING of mail at the FRONTEND of express would not be wise because the BBS does not know who is logging onto the system. So use your own judgement on these matters.
 
   ~CL         this command will display a list of conferences, commonly used in the JoinConf.TXT file
+
+  ~CD         second style of conference list (see ~CL above)
 
 *******************************************************************
 NOTE: ALL MCI COMMANDS MUST END WITH EITHER A SPACE OR A '|' SYMBOL
