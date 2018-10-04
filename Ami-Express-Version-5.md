@@ -29,7 +29,7 @@ Here is a list of a few of the things improved:
 * Option to display node callers log from await screen (Shift F6)
 * Option to change file size into MB instead of bytes in file list when it is too big
 * Option to allow timeout to be treated as a normal logoff instead of a carrier loss
-* [New FM (File Maintenance command) allows files to be moved between conferences](../Main-Menu-Commands#-fm----file-maintenance)
+* [New FM (File Maintenance command) allows files to be moved between conferences](Main-Menu-Commands#-fm----file-maintenance)
 * [Configurable node timeouts](../ToolTypes#nodexinfo-1)
 * [configurable email notifications](../ToolTypes#bbsconfiginfo-new-in-v5)
 * [specify default upload location for local uploads for each conference](../ToolTypes#confinfo)
