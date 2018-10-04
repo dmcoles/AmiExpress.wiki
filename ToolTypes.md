@@ -45,9 +45,10 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * [STORAGE\<Directory\>](#storagedirectory)
 * * [ICONS\<Directory\>](#iconsdirectory)
 * * * [ICONIFIED.INFO](#iconifiedinfo)
-* [Zoom\<Directory\>](#zoom-directory)
-* * [QwkCfg.Info](#qwkcfginfo)
-* * [QwkPack.Info](#qwkpackinfo)
+* [ZOOM\<Directory\>](#zoomdirectory)
+* * [QWKCFG.Info](#qwkcfginfo)
+* * [QWKPACK.Info](#qwkpackinfo)
+* * [ASCPACK.Info](#qwkpackinfo)
 * [lockaccounts](#lockaccounts)
 
 ### ACP.INFO
@@ -593,14 +594,22 @@ The following list are ICONS which should be placed in this directory:
 ### ICONIFIED.INFO
 This ICON should be placed in the BBS:STORAGE/ICONS directory and represents the ICONFIED ICON for the ACP SERVER if you close the window.
 
-### Zoom\<Directory\>
+### ZOOM\<Directory\>
 This directory exists in the root of the bbs: area and contains configuration tooltypes relating to the zoom messages function.
 
-### QwkCfg.INFO
+### QWKCFG.INFO
 
-### QwkPack.INFO
+This contains configuration settings used in the zoom qwk messaging.
 
-### AscPack.INFO
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| BBS.NUMBER=\<number\> |  Specifies the bbs number written to the qwk messages file|
+| BBS.ADDRESS=\<address\> |  Specifies the bbs address line written to the qwk messages file|
+| BBS.ID=\<bbsid\> |  Specifies the bbs idline written to the qwk messages file|
+
+### QWKPACK.INFO
+
+### ASCPACK.INFO
 
 ### lockaccounts
 
