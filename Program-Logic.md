@@ -64,14 +64,14 @@ While someone is ONLINE you have the following function keys available to you:
 *  F2  - Increase On-line time limit +10 mins
 *  F3  - Decrease On-line time limit -10 mins
 *  F4  - Asks for a path/filename for a capture file (only on the SYSOPS side) or if one is already open then it closes the capture and lets you know it did so. when you press F4 again the capture will be stopped.
-*S+F4  - This will pop up an ASL Requester to let you choose an ASCII File to be send to the user.
-*  F5  - Local Shell
+*  Shift+F4  - This will pop up an ASL Requester to let you choose an ASCII File to be send to the user.
+*  F5  - Local Shell (not currently implemented)
 *  F6  - Account Editing
-* S+F6  - This will let you change the Account of a User only for that call he is ONLINE. When he locks off the BBS will reset his Account to the old one. Press Shift+F6 a second time and the changes will be restated to the old ones.
+*  Shift+F6  - This will let you change the Account of a User only for that call he is ONLINE. When he locks off the BBS will reset his Account to the old one. Press Shift+F6 a second time and the changes will be restated to the old ones.
 *  F7  - Chat Flag toggle (whether you are to be paged or not)
 *  F8  - Serial in on/off (User can`t write until you press F8 again)
 *  F9  - Serial out on/off (User can`t see what you are typing)
-*  F10 - Keyboard out on/off (Disconnect ONLINE User *KICK*)
+*  F10 - Disconnect ONLINE User *KICK*
 
 Now follows the normal reactions of AmiExpress when something happens if the BBS is in the standby mode and the nodes are standing at "Awaiting Connect".
 
