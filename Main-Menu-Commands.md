@@ -170,6 +170,10 @@ This Command is exactly the same as the normal User Text View command, and has t
 
 These commands are explained in detail. All the commands here can be chosen in the ACCESS ICONS for EXPRESS.
 
+####   [ ? ] - Display menu:
+
+Useful if the user is in expert mode. Will cause the current conference menu to be displayed.
+
 ####   [ < ] [ > ] - Joining Conference Up & Down:
 
 These two commands allows the user to join conferences by only using the '<' '>' keys. This will let the user go up one conference and down one conference.
@@ -308,7 +312,7 @@ This command executes an immediate Zmodem upload.
 
 ####   [ ^ ] - Extended Help Command:
 
-This command allows a user to read the help files that yu have put in the BBS:help directory. The help commands may include MCI commands, like displaying UserNames to personalize the help commands or some other data over MCI.
+This command allows a user to read the help files that you have put in the BBS:help directory. The help commands may include MCI commands, like displaying UserNames to personalize the help commands or some other data over MCI.
 
 ####   [ N ] - New Files Since Date:
 
@@ -317,6 +321,10 @@ This command allows the user to list files from a specified date onwards  or fro
 2. It will then ask for the date they want to list from. The last date they were on will be the default, this is selected by just hitting return alone.  Entering the date to list from must be done as MM-DD-YY.
 3. Next, the BBS asks for the directory to search thru.  An 'A' can be used to list all directories, also 'U' can be specified for the upload directory.  And H for the hold directory. The hold directory can only be used by a user with access greater than 200.
 4. The Pause prompt works the same as described in the file listing section.
+
+####   [ OLM ] - Send online message:
+
+Allows the user to send an online message to a user on another node (assuming they have not set them selves as not available for OLM messages). The user will be prompted to enter the message and it will be displayed to the user as soon as they are idle (eg. it is queued while they are viewing files or downloading for example).
 
 ####   [ O ] - Operator Page:
 
@@ -571,7 +579,7 @@ This command allows the user to scan thru all the BBS:CONFNAME/DIR{x} files for 
 
 ####   [ ZOOM ] - Zoo Mail:
 
-Zoo mail has been reinstalled into Ami-Express and now relies on current compression schemes provided by modem manufacturers instead of Zoo, as zoo has a tendency to crash the Amiga in certain instances. ZOOM will compile all the user's unread mail, (in LHA format if requested) from ALL accessible conferences into a freely downloadable file that will be automatically added to the flaglist for downloading.
+You can now extract your messages in ascii or QWK formats. ZOOM will compile all the user's unread mail, (in LHA or ZIP format if requested) from ALL accessible conferences and then a download of the file will be initiated. The download will be classified as a free download.
 
 ####   [ CF ] - Set Conference Configuration:
 
