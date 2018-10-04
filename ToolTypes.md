@@ -261,6 +261,7 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
 |  ACCESS= \<numb\>       | tells /X the access level required to run this module. This option is ignored for internal Module options. |
 |  INTERNAL= \<command\>  | Specifies if you want to have this Module the same as a internal AmiExpress command. if you  choose this option you don`t need the following tool types.|
 |  LOCATION= \<string\>   | Specifies the location of the Module.|
+|  NAME= \<string\>       | The name of the door that will be displayed in ACP and in the WHO node list|
 |  MULTINODE=\<YES\|NO\>  | tells /X if the module may be simultaneously accessed from other nodes.|
 |  PASSWORD= \<string\>   | force the user to enter password before executing this module. |
 |  PASS_PARAMETERS=\<res\> | This tooltype only takes effect if you use the INTERNAL tooltype as well, so the following result options are available:<BR>PASS_PARAMETERS=1 - This will tell express to not execute the internal command.<BR>PASS_PARAMETERS=2 - This will tell express to swap the customcommand with the internal command but retain the commandline pars.<BR>PASS_PARAMETERS=3 - This will do the same as the previous entry except will additionally tell express to redo the menu command from the top of the routines, which means that express will re-check the customcommands to see if anything meets the criteria.<BR>PASS_PARAMETERS=4 - This option will tell AmiExpress to bypass checking the BBSCmd modules. This option was primarily introduced to allow a sysop to invoke an INTERNAL command from a ConfXCMD and forcing it to bypass checking the BBSCmd directory for the INTERNAL command.|
@@ -376,6 +377,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  IDLENODE           | tells ACP not to start the node and wait for click.|
 |  KEEP_UPLOAD_CREDIT= \<numb\> | specifies the user which upload credit will be kept if he downloaded something. Can have 1 of 2 values '0' or '1'. There meaning is as follows:<BR>'0' = Do not penalize a user 'time' for uploads.<BR>'1' = Do not penalize a user 'time' for uploads and give them an additional %50 time increase to the remaining time on-line.|
 |  MAILSCAN_PROMPT    | prompts the user as to whether they wish to scan for new messages and files |
+|  MAX_MSG_LEN        | controls the maximum message length (in lines) that can be entered on this node. The default is 800 lines |
 |  MAX_MSG_QUE        | this allows you to specify the maximum number of messages (olm/chat) that can be queued to that node. Anything that is sent after the maximum will be ignored. If this tooltype is not specified then express defaults to 5.|
 |  NAME_PROMPT=       | This tooltype lets you specify the prompt to use for the LOGON procedure.|
 |  NEWUSER_PASSWORD=  | tells ACP that a user is required to enter the specified password prior to join as a new user.|
@@ -547,6 +549,9 @@ This ICON tooltypes specify the options for for each XFERLibrary you use in your
 |  AE_BATCH             | All batch protocol icons must contain the tooltype AE_BATCH instead of Batch.|
 
 ### HYDRA.INFO
+
+Note: HYDRA has not yet been implemented in /X5
+
 This ICON tooltype specifies the options for the new hydra protocol. To have this option work in express you must:
 
 1. Have the aehydra file in the Doors: directory. (The aehydra library is built into this file, so no library is needed in the Libs: dir.
