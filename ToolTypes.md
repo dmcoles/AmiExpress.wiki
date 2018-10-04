@@ -95,7 +95,7 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.ACCOUNT_EDITING  | Gives Access to Account Editing. |
 |  ACS.ATTACH_FILES     | Allows user to make a file attached to messages. |
 |  ACS.BREAK_CHAT       | Allows user to break the sysopchat with CTRL-C. |
-|  ACS.CENSORED         | Messages created by this user will be censored (Undocumented in /X4)
+|  ACS.CENSORED         | Messages created by this user will be censored - this means that public messages sent will be treated as private but will show as being public to the people reading them. Replies to censored messages will inherit the censored flag. (Undocumented in /X4)
 |  ACS.CONFFLAGS        | Allows user to use the CF command. |
 |  ACS.CONFERENCE_ACCOUNTING |This will turn on the Conference Account for a User. So now you can define a Ratio for each Conference to each User. |
 |  ACS.CREDIT_ACCESS    | Allows a user (co-sysop/sysop) to view CREDIT ACCOUNTS as long as they have ACCOUNT EDITING access. |
