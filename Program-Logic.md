@@ -59,7 +59,23 @@ Next, Ami-Express will try to access the LIBS:REXXSYSLIB.LIBRARY for it's Arexx 
 
 Ami-Express will run thru it's initialization process where it will take the modem off-hook, and configure it for BBS operation.  This is done so that an incoming call does not alter the configuration process.
 
+Many of the above actions are also available using function keys F1-F10 from the main Express screen for each node and there are also some additional functions available:
+
+*  F1  - Sysop Logon (As above)
+*  F2  - Local Logon (As above)
+*  F3  - Instant Logon (As above)
+*  F4  - Reserve Node (As above)
+*  F5  - Conference Maintenance (Manage the CONF.DB files)
+*  Shift+F5  - Remote Shell
+*  F6  - Account Editing
+*  Shift+F6  - View callers log
+*  F7  - Chat Flag toggle (whether you are to be paged or not)
+*  F8  - INIT Modem (As above)
+*  F9  - Exit Node (As above)
+*  F10 - Exit Node Offhook (As above)
+
 While someone is ONLINE you have the following function keys available to you:
+
 *  F1  - Chat in/out
 *  F2  - Increase On-line time limit +10 mins
 *  F3  - Decrease On-line time limit -10 mins
