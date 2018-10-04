@@ -157,6 +157,10 @@ This Command is exactly the same as the normal User Download command , but has t
 
 All files on the HardDisk can be downloaded with this command unless the files are RESTRICTED for downloading with the File Comment "RESTRICTED", this will prevent downloading of files you want never to be downloaded by your co-sysop, or anyone else with DS enabled.
 
+####  [ FM ] - File Maintenance:
+
+Allows you to enter a filename and remove it from the file listing or to move it to another conference.
+
 ####  [ US ] - Sysop Upload:
 
 Asks for a location where the uploads are to be sent and then waits for the user to upload files. Once the files are uploaded they will then be moved from the playpen into the specified directory.
