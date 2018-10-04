@@ -174,6 +174,10 @@ These commands are explained in detail. All the commands here can be chosen in t
 
 Useful if the user is in expert mode. Will cause the current conference menu to be displayed.
 
+####   [ ^ ] - Extended Help Command:
+
+This command allows a user to read the help files that you have put in the BBS:help directory. The help commands may include MCI commands, like displaying UserNames to personalize the help commands or some other data over MCI.
+
 ####   [ < ] [ > ] - Joining Conference Up & Down:
 
 These two commands allows the user to join conferences by only using the '<' '>' keys. This will let the user go up one conference and down one conference.
@@ -306,14 +310,6 @@ If the Option "RELATIVE_CONFERENCES" is turned on in the CONF.DEF ICON the BBS w
 
 This command switches between ANSI color output or Plain Monochrome output on the users end.  When ANSI is on, the BBS tries to display files that have the extension by default. The normal plain (.TXT) files are reverted to if extension  files are not found.
 
-####   [ RZ ] - Zmodem Upload Command:
-
-This command executes an immediate Zmodem upload.
-
-####   [ ^ ] - Extended Help Command:
-
-This command allows a user to read the help files that you have put in the BBS:help directory. The help commands may include MCI commands, like displaying UserNames to personalize the help commands or some other data over MCI.
-
 ####   [ N ] - New Files Since Date:
 
 This command allows the user to list files from a specified date onwards  or from the last time they called the system. In other words, with this command, users can see what the system has to offer in terms of files since their last call.
@@ -369,6 +365,11 @@ Where the user would have to type either a '*' to quote the whole message specif
 ####   [ RL ] - RELOGON:
 
 This command will make a RELOGON at the Node you start it. This will drop the user back to the Normal LOGON and will start a Module called "RELOGON" or "RELOGON<node>" in SYSCMD Directory. If this Module is available it will be started and if it is finished the user will be dropped back to the LogonString.
+
+
+####   [ RZ ] - Zmodem Upload Command:
+
+This command executes an immediate Zmodem upload.
 
 ####   [ S ] - Status of On-Line User:
 
