@@ -264,9 +264,7 @@ This command allows the user to leave private or public mail to other users on t
 * \<C\>ont    - Continue entering the message, this option will print the last line with text and put the cursor at the end of the line.
 * \<D\>elete  - Allows a user to delete a specific line.
 * \<E\>dit    - Allows the user to change text within a line.
-* \<F\>ile    - Allows a user with tooltype SYSOP_DOWNLOAD to attach a file to download to the message. This option will ask for the filename to attach to the message and if you wanted the file deleted with the message as its deleted.
-* \<M\>ci List- If you have a MCI Header in your Message, you are able to use this function. This function will
-                       display you the whole text with all MCI comment in it.
+* \<F\>ile    - Allows a user with tooltype ACS.ATTACH_FILES to attach a file to download to the message. This option will ask for the filename to attach to the message and if you wanted the file deleted with the message as its deleted.
 * \<L\>ist    - List the message to the screen.
 * \<S\>ave    - Saves the message.
 * \<X\>fer    - Allows a User to upload a file into the MSGBASE and make this file automatically ATTACHED at a Message. To allow the user to do this he must have the tooltype "ACS.PRI_MSGFILES" in his ACCESS ICON. If the Message the User writes is an ALL or EALL message the user must have "ACS.PUB_MSGFILES" turned on to do this.
@@ -360,11 +358,29 @@ Where the user would have to type either a '*' to quote the whole message specif
 
 * \<?\>, this will display the full description of the packed Mail Reading line and will help you.
 
+* \<??\>, this will display an even more complete description of the available options
+
 * \<CR=Next\>, let you continue search for new messages.
 
 * "EH" - This allows the sysop to edit a message Header. You can change who the MSG is to, from, the subject and whether it is to be a private message or not.
 
 * "U"  - This will let the sysop go automatically to account editing for the account the message is from. With this way you can fast validate a NEWUSER by reading the message and go to account editing.
+
+* "K"  - Exits and leaves the current message as unead
+
+* "Q"  - Quits. The current message will be marked as read.
+
+* "-"  - Start scanning backwards through the messages
+
+* "+"  - Start scanning forwards through the messages
+
+* "NS"  - Start scanning through the messages in non-stop mode (eg don't wait for user input after each message)
+
+* "TS"  - Select a language and translate this message
+
+* "T!"  - Translate this message into each language in turn and display the results
+
+* "T*"  - Translate this message from each language in turn and display the results
 
 ####   [ RL ] - RELOGON:
 
