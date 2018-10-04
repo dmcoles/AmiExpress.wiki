@@ -609,7 +609,18 @@ This contains configuration settings used in the zoom qwk messaging.
 
 ### QWKPACK.INFO
 
+Controls the zip and lha packing options for the qwk zoom functionality.
+
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| ZIP=\<zip command\> |  Specifies the zip command string that will be used to pack the qwk message files if the zip option is selected. The default if this is not present will be 'c:ZIP -0' |
+| LHA=\<lha command\> |  Specifies the lha command string that will be used to pack the qwk message files if the lha packing option is selected. The default if this is not present will be 'c:LHA -z a' |
+
 ### ASCPACK.INFO
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+| ZIP=\<zip command\> |  Specifies the zip command string that will be used to pack the ascii message files if the zip option is selected. The default if this is not present will be 'c:ZIP -0' |
+| LHA=\<lha command\> |  Specifies the lha command string that will be used to pack the ascii message files if the lha packing option is selected. The default if this is not present will be 'c:LHA -z a' |
 
 ### lockaccounts
 
