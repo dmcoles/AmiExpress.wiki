@@ -23,17 +23,17 @@ This will take you into account number one, which is yours. You should see the f
  ACTIVE [1]   BAUD: 14400                                                             
  A> Name: User Name                 B> Real Name: Joseph Hodge                   
  C> Loc.: location                  D> Pass ..........: ENCRYPTED
- E> Phone Number ..: 800-555-1212   G> Area Name......: Standard
- F> Ratio .........: 0              I> Sec_Level .....: 255
- H> Ratio Type ....: 0     <-Byte)  K> AutoReJoin ....: 1
- J> Uploads .......: 0              M> Messages_Posted: 0
- L> Downloads .....: 0              O> New_User ......: No  #Calls: 0
- N> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
+ E> Phone Number ..: 800-555-1212   F> Area Name......: Standard
+ G> Ratio .........: 0              H> Sec_Level .....: 255
+ I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1
+ K> Uploads .......: 0              L> Messages_Posted: 0
+ M> Downloads .....: 0              N> New_User ......: No  #Calls: 0
+ O> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
  P> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
  Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
- R> Time_Total: [0       ] mins     Y> Cps Up: 0         Z> Cps DN: 0
- S> Time_Limit: [0       ] mins     T> Time_Used: [0       ] mins  W> UUCP: 0
- U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
+ R> Time_Total: [0       ] mins     S> Cps Up: 0         T> Cps DN: 0
+ U> Time_Limit: [0       ] mins     V> Time_Used: [0       ] mins  W> UUCP: 0
+ Y> Chat_Limit: [0       ] mins     Z> Chat_Used: [0       ] mins
 
  X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
  TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
@@ -60,17 +60,17 @@ Here is a sample of a completed sysop account:
 ACTIVE [1]   BAUD: 14400
 A> Name: User Name                 B> Real Name: Joseph Hodge
 C> Loc.: location                  D> Pass ..........: ENCRYPTED
-E> Phone Number ..: 800-555-1212   G> Area Name......: Standard
-F> Ratio .........: 0              I> Sec_Level .....: 255
-H> Ratio Type ....: 0     <-Byte)  K> AutoReJoin ....: 1
-J> Uploads .......: 0              M> Messages_Posted: 0
-L> Downloads .....: 0              O> New_User ......: No  #Calls: 0
-N> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
+E> Phone Number ..: 800-555-1212   F> Area Name......: Standard
+G> Ratio .........: 0              H> Sec_Level .....: 255
+I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1
+K> Uploads .......: 0              L> Messages_Posted: 0
+M> Downloads .....: 0              N> New_User ......: No  #Calls: 0
+O> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
 P> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
 Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
-R> Time_Total: [0       ] mins     Y> Cps Up: 0         Z> Cps DN: 0
-S> Time_Limit: [0       ] mins     T> Time_Used: [0       ] mins  W> UUCP: 0
-U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
+R> Time_Total: [0       ] mins     S> Cps Up: 0         T> Cps DN: 0
+U> Time_Limit: [0       ] mins     V> Time_Used: [0       ] mins  W> UUCP: 0
+Y> Chat_Limit: [0       ] mins     Z> Chat_Used: [0       ] mins
 
 X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
 TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
