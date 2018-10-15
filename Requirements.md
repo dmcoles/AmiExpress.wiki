@@ -13,4 +13,12 @@ To install AmiExpress you must have the following things:
 * at least 2 MB free Space to be able to get uploads
 * the installed .INFO Files in the directories.
 
+In addition to the above machine requirements there are some features which have additional requirements
+
+| Feature       | Requirement  | 
+| ------------- | -------------|
+| Email notifications | AmiSSL.library is required to interface to an SMTP server in order to send email notifications |
+| Remote Shell  | fifo-handler and fifo.library is required to pipe the input and ouput to the shell handler |
+
+
 It is recommend to install AmiExpress on a HardDrive to increase The Speed of AmiExpress and to have enough space for Uploading software on the BBS. If you only want to test the AmiExpress Version than you can install the BBS also on a DiskDrive.
