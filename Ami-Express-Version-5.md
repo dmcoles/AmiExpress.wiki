@@ -8,7 +8,7 @@ I have been working on this for several months now and have much of the function
 
 Some of the features from /X4 that are currently missing are:
 
-*   ami-x net confs
+*   ami-x net confs (only partially implemented at this time)
 *   internal zmodem (only xprzmodem support for now which is also used by default when internal zmodem is selected)
 *   aehydra
 
