@@ -1,5 +1,5 @@
 Copyright (c) 1993-94  LightSpeed Technologies Inc. All Rights Reserved
-V5.0 Copyright (c)2018 Darren Coles
+<BR/>V5.0 Copyright (c)2018 Darren Coles
 
 Complete Run-Thru Docs for AmiExpress Professional v5.0
 
