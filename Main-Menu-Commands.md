@@ -279,6 +279,11 @@ This command allows a user to get Full directory listings of the catalogs mainta
 4. The specified directory will be displayed and will pause if the NS hasn't already been specified, at the users lines per screen point.
 5. On the pause prompt, you can select 'F' for flagging files.
 
+####   [ FR ] - Reverse File Listings:
+
+This is the same as F but it shows the file listing starting at the end working backwards. If you choose All directories it will show the highest directory first and work backwards to the first.
+
+
 ####   [ FS ] - Full Status View:
 
 This option is used to allow the user to have a full view over his access status in each conference. It will display Bytes Down/Uploaded in each conference the user has access to and will display the RATIO too.
