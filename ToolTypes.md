@@ -419,6 +419,10 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | CONSOLE_DEBUG       | (new in V5) enables debug output to be written to console |
 | NO_EMAILS           | (new in V5) disables sysop notification emails from being sent from this node |
 | LOG_HOST            | (new in V5) tells /X to record the ip and hostname of all telnet connections in the callers log on this node |
+| OWNDEVUNIT          | (new in V5) this will tell /X to use the owndevunit.library to lock access to this nodes serial device. If another program requests access to the serial device using owndevunit.library and there are no calls in progress on this node, /X will suspend the node and release the serial device. It will resume the node when the device becomes available again. |
+|  CONSOLE_INPUT_DEVICE | (new in V5) this will select an alternative device to use for console input. This defaults to the standard 'console.device' driver.  |
+|  CONSOLE_OUTPUT_DEVICE | (new in V5) this will select an alternative device to use for console output (for example kalacon.device which only supports output and not input, but also supports 16 colour ansi). This defaults to the standard 'console.device' driver.  |
+
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
 
