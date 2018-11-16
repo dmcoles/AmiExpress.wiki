@@ -35,5 +35,7 @@ Here is a list of a few of the things improved:
 * [specify default upload location for local uploads for each conference](ToolTypes#confinfo)
 * [New US command (upload sysop) allows files to be uploaded to any directory anyhere on the system](Main-Menu-Commands#-us----sysop-upload)
 * [Query callers ip/hostname from telnetd.device and record to callers log, provide via door interface](Host-Addresses#dt_hostname-------func-700)
+* OwnDevUnit.library support for locking serial devices
+* Kalacon.device (or any other) replacement console device support
 
 Finally I just wanted to say a big thanks to **Ordyne** for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact either of us.
