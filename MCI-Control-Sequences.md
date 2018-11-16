@@ -91,6 +91,10 @@ NOTE: The above commands allow you to specify a width identifier before the acti
 
   ~DT     Show current Date
 
+  ~VE     Show current express version
+
+  ~VD     Show current express version date
+
 #### MCI - Extra Specification:
   ~wn     Delays by n 50's of a second
 
@@ -177,6 +181,8 @@ NOTE: It is important to realize that most MENU COMMANDS should only be run from
   ~CL         this command will display a list of conferences, commonly used in the JoinConf.TXT file
 
   ~CD         second style of conference list (see ~CL above)
+
+  ~AK         shows a list of the await screen keyboard shortcuts, useful for custom await screens
 
 *******************************************************************
 NOTE: ALL MCI COMMANDS MUST END WITH EITHER A SPACE OR A '|' SYMBOL
