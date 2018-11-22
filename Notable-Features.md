@@ -1,6 +1,6 @@
 1. Command history has been added in to allow up to 20 history lines to be remembered.  Once the limit of 20 has been released the history will cycle thru. CTRL-B will reset the history pointer to zero entries.
 
-2. The HELP key performs a screen to background command.
+2. The HELP key opens and closes the status display at the top of the screen
 
 3. The BBS checks to make sure the AUXx: or CNN: device can be opened and tells the user if there is a problem.
 
