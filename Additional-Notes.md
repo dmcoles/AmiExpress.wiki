@@ -19,14 +19,4 @@
   It is a fantastic program, and we all have Joseph Hodge to thank for
   it's developement.
 
-        Please report any errors in this file, or any other file to:
-
-               -------------------------------------------
-               LightSpeed Technologies Inc. (305) 964-4263
-               -------------------------------------------
-
-                          Or Mail to:
-
-                          LightSpeed Technologies Inc.
-                          P.O. Box 4435
-                          Hollywood, Fl. 33083-4435
+  
