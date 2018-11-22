@@ -5,114 +5,71 @@ Any text file may contain imbedded control sequences which will send out variabl
 
 #### MCI - User Specification:
 
-  ~N       User Name
-
-  ~IN      User Internet Name
-
-  ~RN      User Realname
-
-  ~UL      User Location
-
-  ~P       User Password
-
-  ~#       User Phone
-
-  ~TC      Total User Calls
-
-  ~LC      User Last Call to the system
-
-  ~M       User Messages Posted
-
-  ~A       User Access Level
-
-  ~S       User Slot Number
-
-  ~CA      User Conf. Access    **** NOTE CHANGED FROM X ****
-
-  ~BR      User BaudRate
-
-  ~HW      User Computer Equipment
-
-  ~TL      User Initial Time Limit at logon in Minutes
-
-  ~TR      User Number of Mins Remaining today
-
-  ~UB      User Bytes Uploaded
-
-  ~DB      User Bytes Downloaded
-
-  ~FU      User Files Uploaded
-
-  ~FD      User Files Downloaded
-
-  ~BD      User Byte Download Limit
-
-  ~LG      User Logged On-Node
-
-  ~ON      User Logged On-Node (same as LG)
-
-  ~Dx      Change the MCI command terminator.
-           i.e.: ~D.| will change the '|' to '.'
-
-
-  ~OD      Online Since Date
-
-  ~OT      Online Since Time
-
-  ~Cx      Change foreground ansi color to anything from 0-7.
-
-  ~Bx      Change background ansi color to anything from 0-7.
-
-  ~Zx      Change background ansi color to anything from 0-7. (Same as Bx above)
-
-  ~FF      Show a list of the users flagged files
-
-  ~FL      Show a list of the users flagged files one file per line
-
-  ~FC      Number of flagged files the user has
-
-  ~h       Back Space
-
-  ~q       Change to default ANSI mode.
-
-  ~f       Clear Screen.
-
-  ~Nx      Newlines where x is the number of them you would like
-
-  ~~       This indicates you wish the ~ symbol to appear, you can have as many of them as you like after the first ~ to display them (NOTE: no ',' on this command)
-
-  ~xN      Goto X position on screen. ie: ~x10
-
-  ~yN      Goto Y position on screen. ie: ~y10
+| MCI Code                      | Description                                                         |
+|-------------------------------|---------------------------------------------------------------------|
+|  ~N  |     User Name |
+|  ~IN |     User Internet Name|
+|  ~RN |     User Realname|
+|  ~UL |     User Location|
+|  ~P  |     User Password|
+|  ~# |      User Phone|
+|  ~TC |     Total User Calls|
+|  ~LC |     User Last Call to the system|
+|  ~M |      User Messages Posted|
+|  ~A |      User Access Level|
+|  ~S |      User Slot Number|
+|  ~CA|      User Conf. Access    **** NOTE CHANGED FROM X ****|
+|  ~BR|      User BaudRate|
+|  ~HW |     User Computer Equipment|
+|  ~TL |     User Initial Time Limit at logon in Minutes|
+|  ~TR |     User Number of Mins Remaining today|
+|  ~UB |     User Bytes Uploaded|
+|  ~DB |     User Bytes Downloaded|
+|  ~FU |     User Files Uploaded|
+|  ~FD |     User Files Downloaded|
+|  ~BD |     User Byte Download Limit|
+|  ~LG |     User Logged On-Node|
+|  ~ON |     User Logged On-Node (same as LG)|
+|  ~Dx |     Change the MCI command terminator. i.e.: ~D.| will change the '\|' to '.'|
+|  ~OD |     Online Since Date|
+| ~OT  |    Online Since Time|
+| ~Cx  |    Change foreground ansi color to anything from 0-7.|
+| ~Bx  |    Change background ansi color to anything from 0-7.|
+| ~Zx  |    Change background ansi color to anything from 0-7. (Same as Bx above)|
+| ~FF  |    Show a list of the users flagged files|
+| ~FL  |    Show a list of the users flagged files one file per line|
+| ~FC  |    Number of flagged files the user has|
+|  ~h  |     Back Space|
+|  ~q  |     Change to default ANSI mode.|
+| ~f   |    Clear Screen.|
+|  ~Nx |     Newlines where x is the number of them you would like|
+|  ~~  |     This indicates you wish the ~ symbol to appear, you can have as many of them as you like after the first ~ to display them (NOTE: no ',' on this command)|
+|  ~xN  |    Goto X position on screen. ie: ~x10|
+|  ~yN  |    Goto Y position on screen. ie: ~y10|
 
 NOTE: The above commands allow you to specify a width identifier before the action test.. ie:
         ~10N would only display the first 10 letters of the username.
 
 #### MCI - System Specification:
 
-  ~SC     System Total calls
-
-  ~CT     Show current Time
-
-  ~DT     Show current Date
-
-  ~VE     Show current express version
-
-  ~VD     Show current express version date
+| MCI Code                      | Description                                                         |
+|-------------------------------|---------------------------------------------------------------------|
+|  ~SC  |   System Total calls|
+|  ~CT  |   Show current Time|
+|  ~DT  |   Show current Date|
+|  ~VE  |   Show current express version|
+|  ~VD  |   Show current express version date|
 
 #### MCI - Extra Specification:
-  ~wn     Delays by n 50's of a second
-
-  ~CR         will wait for any key to be pressed.
-
-  ~CR_Prompt  will wait for and prompt the user to press any key.
-              ie: ~CR_PressAnyKey
-
-  ~SP         will do a standard pause, this is useful to put in between each ~SS command.
-
-  ~<xx>SR_<screens>  This allows you to have random textfiles by using this MCI Command. <xx> represents the maximal number of random file you want to change. and <screens> is the full path to the textfiles you want to be random displayed. (without .TXT)
-
-  ~SS_Name    Show <name> file. This file may also be an MCI file.
+| MCI Code                      | Description                                                         |
+|-------------------------------|---------------------------------------------------------------------|
+|  ~wn    | Delays by n 50's of a second|
+|  ~CR     |    will wait for any key to be pressed.|
+|  ~CR_Prompt | will wait for and prompt the user to press any key. ie: ~CR_PressAnyKey |
+|  ~SP  |       will do a standard pause, this is useful to put in between each ~SS command.|
+|  ~<xx>SR_<screens>  |This allows you to have random textfiles by using this MCI Command. <xx> represents the maximal number of random file you want to change. and <screens> is the full path to the textfiles you want to be random displayed. (without .TXT)|
+|  ~SX  | Show Sequentual Files |
+|  ~SS_Name  |  Show <name> file. This file may also be an MCI file. |
 
 WARNING: This command could cause a serious loop problem if you tell it to show the same file you are viewing.
 WARNING: You may need to increase STACK if you nest to many of these files.
