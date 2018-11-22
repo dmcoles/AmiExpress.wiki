@@ -317,6 +317,10 @@ If the Option "RELATIVE_CONFERENCES" is turned on in the CONF.DEF ICON the BBS w
 
 This command switches between ANSI color output or Plain Monochrome output on the users end.  When ANSI is on, the BBS tries to display files that have the extension by default. The normal plain (.TXT) files are reverted to if extension  files are not found.
 
+####   [ MS ] - Run mailscan
+
+This command does a mailscan in each conference that you have access to. This scans every conference for new mail regardless of the mail scan settings that you have configured.
+
 ####   [ N ] - New Files Since Date:
 
 This command allows the user to list files from a specified date onwards  or from the last time they called the system. In other words, with this command, users can see what the system has to offer in terms of files since their last call.
@@ -565,6 +569,10 @@ This command allows the user to view the contents of a TEXT file located in the 
 4. The BBS then displays the file as long as the characters in the file are < 128 in value.  If a character is greater than 127 then the BBS says "This file is not a text file." And drops back to the main prompt.
 
 NOTE: If a file has a comment of RESTRICTED then the user will not be able to view the file. If an attempt was made then the users name will be annotated in the BBS:NODE{x}/CallersLog
+
+####   [ VER ] - View ami-express version information
+
+Displays the version number, date and registration of Express being used on this node.
 
 ####   [ W ] - Write User Parameters:
 
