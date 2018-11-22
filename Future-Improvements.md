@@ -6,4 +6,4 @@ Any comments and suggestions from the community are always welcome.
 
 2. Allow customisation of all strings with the program.
 
-3. Improved message base with message forwarding and multiple recipients
+3. Improved message base with multiple recipients
