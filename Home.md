@@ -17,6 +17,7 @@ Complete Run-Thru Docs for AmiExpress Professional v5.0
 * [[All ToolTypes Information|ToolTypes]]
 * [[The Standard Documentation|Standard Documentation]]
 * [[Programlogic of AmiExpress|Program Logic]]
+* [[SysCmd Documenation|SysCmd Documentation]]
 * [[MainMenu Commands of /X|Main Menu Commands]]
 * [[AmiExpress HOST Addresses|Host Addresses]]
 * [[MCI imbedded ControlSequence|Mci Control Sequences]]
