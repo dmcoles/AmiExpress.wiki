@@ -65,6 +65,11 @@ Any text file may contain imbedded control sequences which will send out variabl
 
   ~Zx      Change background ansi color to anything from 0-7. (Same as Bx above)
 
+  ~FF      Show a list of the users flagged files
+
+  ~FL      Show a list of the users flagged files one file per line
+
+  ~FC      Number of flagged files the user has
 
   ~h       Back Space
 
