@@ -156,6 +156,7 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.XPR_SEND         | Allows user to send files with XPR Libraries.|
 |  ACS.ZIPPY_TEXT_SEARCH| Allows user to search the catalog for key items with the ONLINE search features of /X.|
 |  ACS.ZOOM_MAIL        | Allows user to Zoom Mail the messagebase.|
+|  ACS.HOLD_ACCESS      | Allows user to access the conference hold dirs (New in v5). |
 
 ### AREA.\<AXSName\>.INFO
 This ICON should be placed in the ACCESS dir. It defines the Access a user has to Conferences. The same name should be placed in the ACCOUNT EDITING at "AREA NAME"
@@ -211,6 +212,8 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | CONVERT_TO_MB | Enables uploaded files to be stored in the file listing in megabytes rather than bytes when they are over a certain size. This means they will be stored in the file listing in the format 1234.0M and so allows file uploades of 9999.9M before overflowing the 6 digit limit|
 | TIMEOUT_LC                 | By default in /X5 timeouts are not considered to be carrier loss. This tooltype will revert to the old /X4 default that timeouts will be recorded as lost carrier.|
 | LANGUAGE_BASE=\<dir\>      | Enables the auto translation feature and sets the folder the translation files are loaded from |
+| HOLD_ACCESS_LEVEL=         | Specifies the access level necessary to access the conference hold dirs. default value is 201. This access can also be granted by giving the ACS.HOLD_ACCESS permission |
+
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
 
