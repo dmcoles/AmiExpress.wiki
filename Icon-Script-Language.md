@@ -48,7 +48,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "NUTTON_NAME.1": "test2",
               "NUTTON_COMMAND.1": "test2"
             },
-            "computerlist": {
+            "bbs:computerlist": {
               "COMPUTER.NUM": 18,
               "COMPUTER.1": "Amiga 1000",
               "COMPUTER.2": "Amiga 500",
@@ -69,7 +69,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "COMPUTER.17": "PC Pentium",
               "COMPUTER.18": "Other"
             },
-            "ConfConfig": {
+            "bbs:ConfConfig": {
               "NCONFS": 4,
               "NAME.1": "New Users",
               "LOCATION.1": "BBS:CONF01/",
@@ -80,7 +80,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "NAME.4": "Ami-Express Doors",
               "LOCATION.4": "BBS:CONF04/"
             },
-            "Conf01": {
+            "bbs:Conf01": {
               "NDIRS": 1,
               "ULPATH.1": "BBS:CONF01/UPLOADS/",
               "DLPATH.1": "BBS:CONF01/UPLOADS/",
@@ -92,7 +92,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "Uploads": {},
               "Vote": {}
             },
-            "Conf02": {
+            "bbs:Conf02": {
               "NDIRS": 1,
               "ULPATH.1": "BBS:CONF02/UPLOADS/",
               "DLPATH.1": "BBS:CONF02/UPLOADS/",
@@ -106,7 +106,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "Uploads": {},
               "Vote": {}
             },
-            "Conf03": {
+            "bbs:Conf03": {
               "NDIRS": 1,
               "ULPATH.1": "BBS:CONF03/UPLOADS/",
               "DLPATH.1": "BBS:CONF03/UPLOADS/",
@@ -120,7 +120,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "Uploads": {},
               "Vote": {}
             },
-            "Conf04": {
+            "bbs:Conf04": {
               "NDIRS": 1,
               "ULPATH.1": "BBS:CONF04/UPLOADS/",
               "DLPATH.1": "BBS:CONF04/UPLOADS/",
@@ -134,10 +134,10 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "Uploads": {},
               "Vote": {}
             },
-            "Drives": {
+            "bbs:Drives": {
               "DRIVE.1": "BBS:"
             },
-            "Languages": {
+            "bbs:Languages": {
               "HOSTLANGUAGE": "English",
               "TITLE.1": "English",
               "TITLE.2": "French",
@@ -146,11 +146,11 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               "LANGUAGE.2": "French",
               "LANGUAGE.3": "German"
             },
-            "NamesNotAllowed": {
+            "bbs:NamesNotAllowed": {
               "NAME.1": "SYSOP",
               "NAME.2": "EALL"
             },
-            "Node0": {
+            "bbs:Node0": {
               "NODESTART": "express",
               "PRIORITY": 0,
               "CAPITOL_FILES": null,
@@ -240,7 +240,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               }
             },
 
-            "Node1": {
+            "bbs:Node1": {
               "NODESTART": "express",
               "PRIORITY": 1,
               "CAPITOL_FILES": null,
@@ -326,12 +326,12 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               }
             },
 
-            "ScreenTypes": {
+            "bbs:ScreenTypes": {
               "TITLE.1": "Amiga Ansi",
               "Type.1": "txt.gr"
             },
 
-            "Access": {
+            "bbs:Access": {
               "ACS.1": [
                 "ACS.ENTER_MESSAGE",
                 "ACS.EALL_MESSAGES"
@@ -603,13 +603,13 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
               }
 
             },
-            "Commands": {
+            "bbs:Commands": {
               "BBSCmd": {},
               "SysCmd": {}
             },
-            "Doors": {},
+            "bbs:Doors": {},
 
-            "FCheck": {
+            "bbs:FCheck": {
               "LHA": {
                 "CHECKER": "DOORS:LHAStripper/LhaStripper",
                 "ERROR.1": "Aborting",
@@ -647,7 +647,7 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
                 "PRIORITY": 1
               }
             },
-            "Protocols": {
+            "bbs:Protocols": {
               "XprTypes": {
                 "LIBRARY.1": "INTERNAL",
                 "LIBRARY.2": "HYDRA",
@@ -667,5 +667,5 @@ A more complete example which will create a 2 node, 4 conference bbs structure f
                 "AE_BATCH": null
               }
             },
-            "SysopStats": {}
+            "bbs:SysopStats": {}
           }
