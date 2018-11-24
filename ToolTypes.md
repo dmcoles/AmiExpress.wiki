@@ -81,6 +81,7 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 |  RESTRICT.\<numb\>=  | tells ACP to place a filenote on the specified file. This prevents users from viewing or downloading the restricted files. |
 | SHORT_DONOTMOVE   | if this tooltype is placed, then if the '/X' gadget is selected your ACP window will not move.|
 |  SYSOP_NAME= \<name\> | Specifies your name.|
+|  AESHELL | New for /X 5 - Tell ACP you want to show the AESHELL button instead of the CONFIG button (AESHELL was the default in /X3 and CONFIG was the default in /X4 |
 
 ### ACCESS.INFO
 The default access.info determines which rights are given to all users. If the permissions configured in the access level specific tooltype below include ACS.OVERRIDE_DEFAULTS option then the user specific and level specific rights will be the only rights granted to the user. IF ACS.OVERRIDE_DEFAULTS is not included then the user specific and level specific rights will be added to the default access rights to determine the users acecss rights.
