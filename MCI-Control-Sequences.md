@@ -59,6 +59,9 @@ NOTE: The above commands allow you to specify a width identifier before the acti
 |  ~DT  |   Show current Date|
 |  ~VE  |   Show current express version|
 |  ~VD  |   Show current express version date|
+|  ~CL  |   this command will display a list of conferences, commonly used in the JoinConf.TXT file|
+|  ~CD  |   second style of conference list (see ~CL above)|
+|  ~AK  |   shows a list of the await screen keyboard shortcuts, useful for custom await screens|
 
 #### MCI - Extra Specification:
 | MCI Code                      | Description                                                         |
@@ -139,12 +142,6 @@ This would be the first of ten files to create to be displayed by the random fun
   ~CC_WHO
 
 NOTE: It is important to realize that most MENU COMMANDS should only be run from the MENU PROMPT. For Instance , forcing the READING of mail at the FRONTEND of express would not be wise because the BBS does not know who is logging onto the system. So use your own judgement on these matters.
-
-  ~CL         this command will display a list of conferences, commonly used in the JoinConf.TXT file
-
-  ~CD         second style of conference list (see ~CL above)
-
-  ~AK         shows a list of the await screen keyboard shortcuts, useful for custom await screens
 
 *******************************************************************
 NOTE: ALL MCI COMMANDS MUST END WITH EITHER A SPACE OR A '|' SYMBOL
