@@ -38,4 +38,4 @@ Here is a list of a few of the things improved:
 * [OwnDevUnit.library support for locking/releasing serial devices](ToolTypes#nodexinfo-1)
 * [Kalacon.device (or any other) replacement console device support](ToolTypes#nodexinfo-1)
 
-Finally I just wanted to say a big thanks to **Ordyne** for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact either of us.
+Finally I just wanted to say a big thanks to **Tobias Karlsson** for lots of testing and suggestions and to **Ordyne** for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact me.
