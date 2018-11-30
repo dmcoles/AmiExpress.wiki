@@ -82,6 +82,7 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 | SHORT_DONOTMOVE   | if this tooltype is placed, then if the '/X' gadget is selected your ACP window will not move.|
 |  SYSOP_NAME= \<name\> | Specifies your name.|
 |  AESHELL | New for /X 5 - Tell ACP you want to show the AESHELL button instead of the CONFIG button (AESHELL was the default in /X3 and CONFIG was the default in /X4 |
+| NO_CX | New for /X5 - Tells ACP you don't want ACP to be run as a commodity. The default without this tooltype is that ACP will be added as a commodity when it starts up.|
 
 ### ACCESS.INFO
 The default access.info determines which rights are given to all users. If the permissions configured in the access level specific tooltype below include ACS.OVERRIDE_DEFAULTS option then the user specific and level specific rights will be the only rights granted to the user. IF ACS.OVERRIDE_DEFAULTS is not included then the user specific and level specific rights will be added to the default access rights to determine the users acecss rights.
@@ -426,6 +427,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | OWNDEVUNIT          | (new in V5) this will tell /X to use the owndevunit.library to lock access to this nodes serial device. If another program requests access to the serial device using owndevunit.library and there are no calls in progress on this node, /X will suspend the node and release the serial device. It will resume the node when the device becomes available again. |
 |  CONSOLE_INPUT_DEVICE | (new in V5) this will select an alternative device to use for console input. This defaults to the standard 'console.device' driver.  |
 |  CONSOLE_OUTPUT_DEVICE | (new in V5) this will select an alternative device to use for console output (for example kalacon.device which only supports output and not input, but also supports 16 colour ansi). This defaults to the standard 'console.device' driver.  |
+| NO_CX | (New for /X5) - By default all nodes will be created as a commodity. This tooltype disables this functionality. |
 
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
