@@ -39,4 +39,6 @@ Here is a list of a few of the things improved:
 * [Kalacon.device (or any other) replacement console device support](ToolTypes#nodexinfo-1)
 * ACP and Express will be started as commodities (unless disabled in the configuration for ACP or the node)
 
-Finally I just wanted to say a big thanks to **Tobias Karlsson** for lots of testing and suggestions and to **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact me.
+I would like to to say a big thanks to **Tobias Karlsson** for lots of testing and suggestions and to **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact me.
+
+Finally, In December of 2018 I contacted Joe Hodge and he has given me permission to continue developing this piece of software and to (continue to) use the Ami-Express name, so I would just like to say a big thanks to him for allowing this project to continue to be developed from the ashes of the old Ami-Express v4.xx
