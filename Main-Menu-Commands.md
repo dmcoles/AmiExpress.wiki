@@ -99,7 +99,7 @@ Now follows the normal commands in the Account Editing:
 
   [ ~ ]   - Will save the current changes of the USERDATA.
 
-  [ 1-8 ] - Will set the USERDATA to a Present of ACP.STARTUP
+  [ 1-8 ] - Will set the USERDATA to a defined Preset
 
   [ 9 ]   - This command will re-activate a deleted user.
 
