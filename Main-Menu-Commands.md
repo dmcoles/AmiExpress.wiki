@@ -294,7 +294,7 @@ This option is used to end the current session with the host system by the remot
 
 1. First checks to see if there was a ZoomMail that hasn't been downloaded, if there was it would ask if the user wanted to leave anyway.
 2. The system then checks to see if there were any partial uploads that the user hasn't finished sending yet.  If so then it would let the user know and ask if he wanted to leave anyway.  If the user didn't want to leave, then the BBS would ask if the user wanted to view the files. If the user did want to view them, then the BBS would go into the resume routine showing the user the filename and filesize, then ask if he wanted to resume on that particular file.  If not then the BBS would ask if the user wanted to delete the file.  If the user didn't want to delete the file then the BBS would go to the next file that was to be resumed.
-3. If the user hadn't specified the 'Q' at the ANSI color prompt, or the SUPPRESS_QLOGON is given the BBS would display the file: BBS:NODE{x}/LOGOFF.TXT.
+3. If the user hadn't specified the 'Q' at the ANSI color prompt, or the DISABLE_QUICK_LOGONS is given the BBS would display the file: BBS:NODE{x}/LOGOFF.TXT.
 4. Now the BBS will try to open a Module called "LOGOFF" or "LOGOFF<node>". If the BBS will find such a module, it will be started.
 
 ####   [ H ] - Help:
