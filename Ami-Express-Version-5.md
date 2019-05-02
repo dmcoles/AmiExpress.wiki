@@ -41,4 +41,20 @@ Here is a list of a few of the things improved:
 
 I would like to to say a big thanks to **Tobias Karlsson** for lots of testing and suggestions and to **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact me.
 
+### Version 5.1.0
+
+This is currently going though some final testing and should be released soon. Here is a quick rundown of some new stuff I've added
+
+* Disable the daily byte download of a user by setting it to 0
+* Tracking flagged files according to the conference you were in when you flagged it. You can now
+flag a file, switch conference and flag more files and it will still know how to find the file (even without duplication of the download paths)
+* Tooltypes to define what conference flags are set for new users (new file scan, new message scan, zoom messages)
+* Ability to make Bulk updates to accounts
+* Support for upload and download cps values >64k although many doors will still max out at 64k
+* Track number of times user has called today
+* Allow sysop to make notes for each user
+* Option to reply to OLM
+* Show which settings can actually be changed in CF and which cannot.
+* Override complete name prompt
+* Override password prompt
 Finally, In December of 2018 I contacted Joe Hodge and he has given me permission to continue developing this piece of software and to (continue to) use the Ami-Express name, so I would just like to say a big thanks to him for allowing this project to continue to be developed from the ashes of the old Ami-Express v4.xx
