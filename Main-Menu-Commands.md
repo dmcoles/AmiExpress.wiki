@@ -20,9 +20,9 @@ A> Name: ByteMaster                      B> Location ......: Location
 C> Pass ..........: ENCRYPTED
 D> Phone Number ..: 318-793-4101   F> Area Name......: Standard
 E> Ratio .........: 0              H> Sec_Level .....: 255
-G> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1
-I> Uploads .......: 0              L> Messages_Posted: 0
-K> Downloads .....: 0              N> New_User ......: No  #Calls: 1
+G> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1  #Calls: 1
+I> Uploads .......: 0              L> Messages_Posted: 0  %Today: 1
+K> Downloads .....: 0              N> New_User ......: No
 M> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
 O> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
 Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
@@ -30,7 +30,7 @@ P> Time_Total: [0       ] mins     Y> Cps Up: 0         Z> Cps DN: 0
 R> Time_Limit: [0       ] mins     S> Time_Used: [0       ] mins  T> UUCP: 0
 U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
 
-X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
+X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE  *=USER NOTES
 TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
 ```
 
@@ -91,6 +91,8 @@ The ratio type determines the way the Ratio will be calculated.
 
   #> Lets you change the Number of Calls a user has done to your System.
 
+  %> Lets you change the Number of Calls a user has made today. This is always reset when a user logs on for the first time on any day.
+
 Now follows the normal commands in the Account Editing:
 
   [ X ]   - Exit the Account editing without saving the current changes
@@ -104,6 +106,7 @@ Now follows the normal commands in the Account Editing:
   [ 9 ]   - This command will re-activate a deleted user.
 
   [ DEL ] - This command will delete the user you are looking at. you can re-activate a user by typing "9" at the AccountEditing
+  [ * ]   - If user notes is configured allows you to enter any notes you want to record about the user.
 
   [ + ]   - Will go on the next user in the USERDATA.
 
