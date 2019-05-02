@@ -397,7 +397,7 @@ This command is used by the remote user to call the system operator for on-line 
 2. If the User is calling up the system operator for the first time on the current session, the users name field will be changed to a red color when 3 bitplanes are active, and will have star preceding his name if the BBS was booted in 1 bitplane. Also, if the ICONFIED window is active, the name filed there will also be highlighted a different color. In this way, a sysop can see if the user on-line has requested to chat.
 3. If the F7 Chat toggle flag is not set to allow paging then the BBS says:
           "Sorry, The SYSOP, is not around right now You can use 'C' to leave a comment."
-4. If the chat toggle flag is set to allow paging, then the BBS adds to BBS:NODE{x}/CALLERSLOG that the user paged, Then displays "Paging SYSOP (CTRL-C to Abort). ." followed by bells and more dots.
+4. If the chat toggle flag is set to allow paging, then the BBS adds to BBS:NODE{x}/CALLERSLOG that the user paged. The PAGER system door is executed (new in v5.1.0) or the internal page takes over if there is no pager door. The internal pager displays "Paging SYSOP (CTRL-C to Abort). ." followed by bells and more dots.
 5. If you, the SYSOP, wanted to chat with the user you would Hit F1 to enter chat, then AmiExpress looks for the file BBS:NODE{x}/STARTCHAT.TXT, and if found displays it to the user. This can be a simple greeting to the user. If this file is not found, then the standard sysop chat active message is sent to the screen. The same F1 will exit chat when you are finished and the BBS will display the File BBS:NODE{x}/ENDCHAT.TXT. During chat, if ANSI mode is selected, your text will be a different color than the user ones.
 
 ####   [ Q ] - Quiet Node:
