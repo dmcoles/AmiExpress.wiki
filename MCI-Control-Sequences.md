@@ -15,6 +15,7 @@ Any text file may contain imbedded control sequences which will send out variabl
 |  ~# |      User Phone|
 |  ~TC |     Total User Calls|
 |  ~LC |     User Last Call to the system|
+|  ~TT |     Times on today (new in 5.1.0)|
 |  ~M |      User Messages Posted|
 |  ~A |      User Access Level|
 |  ~S |      User Slot Number|
