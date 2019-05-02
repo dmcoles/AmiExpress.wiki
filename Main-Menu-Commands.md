@@ -18,7 +18,7 @@ The Account Editing screen will look like this:
 ACTIVE [1]   BAUD: 14400
 A> Name: ByteMaster                     B> Real Name: Location
 C> Loc.: Private                        D> Pass ....: ENCRYPTED
-e> Phone Number ..: 318-793-4101   F> Area Name......: Standard
+E> Phone Number ..: 318-793-4101   F> Area Name......: Standard
 G> Ratio .........: 0              H> Sec_Level .....: 255
 I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1  #Calls: 1
 K> Uploads .......: 0              L> Messages_Posted: 0  %Today: 1
@@ -38,15 +38,15 @@ Press the following keys to change the data of the User:
 
   A> Lets you change the name of the User you are looking at
 
-  B> Lets you change the location where the user is living
+  B> Lets you change the users real name
 
-  C> Lets you change the password of the user you are looking at
+  C> Lets you change the location of the user
 
-  D> Lets you change the phone number of the current user
+  D> Lets you change the password of the current user.
 
   E> Lets you change the Ratio of the user you are looking at
 
-  F> Here you can change the Conf.Access of the User
+  F> Here you can change the Conf.Access of the User - here you can either specify an Area name as configured in the AREA.xx tooltypes or you can configure the confence access directly (new in v5.1.0) using a string of letters one for each conference where X indicates access and _ indicates none. So XXX_XX_ means the user has access to conferences 1,2,3,5 and 6 only. This can sometimes useful for overriding an individuals access without having to create a completely new area group - however if you change the configuration of the conferences you will have to manually edit the users.
 
   G> Lets you change the Ratio Type of the User. From here you have 3 different Ratio Types:
 * Ratio Type 0 = Bytes only
