@@ -165,6 +165,7 @@ B> Select Sec Level:    N/A
 C> Include deactivated : No
 
 ~=Apply Changes @=Presets <TAB>=Exit
+```
 
 This screen is similar to the previous on in terms of setting up which accounts will be modified but it allows you to re-apply any of the presets defined to a subset of users.
 
