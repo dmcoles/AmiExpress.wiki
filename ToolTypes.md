@@ -442,6 +442,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | SERIAL_CACHE_SIZE=\<numb\> | Enables serial writes to be cached until the next serial read or the cache limit is hit (specified in bytes). Can speed up serial transfer but causes the display to update in a jerky manner. (New in v5.1.0)
 | TELSERD | Same as TELNETD but sets up the defaults as they need to be for easy use of the telser.device (New in v5.1.0)|
 | NAME_PROMPT2=\<prompt\> | Similar to name prompt but overrides the whole "Enter your name" string rather than just the "Name" part of the string. (New in v5.1.0)|
+| PASSWORD_PROMPT=\<prompt\> | Override the password prompt displayed to the user (New in v5.1.0)|
 
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
