@@ -429,6 +429,8 @@ Where the user would have to type either a '*' to quote the whole message specif
 
 * "EH" - This allows the sysop to edit a message Header. You can change who the MSG is to, from, the subject and whether it is to be a private message or not.
 
+* "EM" - This allows the sysop to edit the message body.
+
 * "U"  - This will let the sysop go automatically to account editing for the account the message is from. With this way you can fast validate a NEWUSER by reading the message and go to account editing.
 
 * "K"  - Exits and leaves the current message as unead
