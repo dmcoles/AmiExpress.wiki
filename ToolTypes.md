@@ -305,6 +305,9 @@ This Icon will specify some information about how to install the Conference. <CO
 |  MENU_PROMPT=       | This tooltype lets you specify the MenuPrompt to use in this Conference.|
 |  NDIRS=\<numb\>      | Required for all conferences which allow file transfers. Specifies the number of file catalogs for the conference.. 
 |  NO_NEWSCAN         | This will Force No New Mail scan whether a users has turned it off or not.|
+|  DEFAULT_NEWSCAN    | Turns on the mail scanning in this conference by default for new users. (New in v5.1.0) |
+|  DEFAULT_NEW_FILES  | Turns on the new file scanning in this conference by default for new users. (New in v5.1.0) |
+|  DEFAULT_ZOOM       | Turns on mail zoom in this conference by default for new users. (New in v5.1.0) |
 |  REALNAME           | This will turn on the realname option in the current conference. This is optional. Express will prompt the user for their real name when they log on if they have not yet entered it and they have access to this conference, if messages are sent in this conference they will be sent via their real name rather than their user name. If both REALNAME and INTERNETNAME are enabled then real names will be used.
 |  SHOW_NEW_FILES     | If used in the CONF icon, will act like the above force command for messages. IE: Force your users to get a new file scan whether they have chosen it or not.|
 |  ULPATH.\<numb\>=\<str\>| Specifies an overflow directory for uploads to goto, this is useful in instances where the default upload directory does not room for anymore files. \<numb\> is the nth occurrence of the ULPATH tooltype. If the upload path is a directory then the directory name in the tooltype must have a trailing '/'.|
