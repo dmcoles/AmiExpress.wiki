@@ -14,7 +14,8 @@ Now if all nodes are showing 'Awaiting Connect' do the following:
 * Press the NODE 0 button
 
 This will take you into account editing, you should see the following:
->     S>earch by name  N>ew account editing C>redit Accounts
+>     I>nactive accounts:Exclude  S>earch by name  N>ew account editing
+>     C>redit Accounts  B>ulk editing
 >     Edit Which Account?
 
 1. Type 1 then press **RETURN**
@@ -25,9 +26,9 @@ This will take you into account number one, which is yours. You should see the f
  C> Loc.: location                  D> Pass ..........: ENCRYPTED
  E> Phone Number ..: 800-555-1212   F> Area Name......: Standard
  G> Ratio .........: 0              H> Sec_Level .....: 255
- I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1
- K> Uploads .......: 0              L> Messages_Posted: 0
- M> Downloads .....: 0              N> New_User ......: No  #Calls: 0
+ I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1  #Calls: 0
+ K> Uploads .......: 0              L> Messages_Posted: 0  %Today: 0
+ M> Downloads .....: 0              N> New_User ......: No
  O> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
  P> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
  Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
@@ -35,7 +36,7 @@ This will take you into account number one, which is yours. You should see the f
  U> Time_Limit: [0       ] mins     V> Time_Used: [0       ] mins  W> UUCP: 0
  Y> Chat_Limit: [0       ] mins     Z> Chat_Used: [0       ] mins
 
- X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
+ X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE  *=USER NOTES
  TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
 ```
 
@@ -62,9 +63,9 @@ A> Name: User Name                 B> Real Name: Joseph Hodge
 C> Loc.: location                  D> Pass ..........: ENCRYPTED
 E> Phone Number ..: 800-555-1212   F> Area Name......: Standard
 G> Ratio .........: 0              H> Sec_Level .....: 255
-I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1
-K> Uploads .......: 0              L> Messages_Posted: 0
-M> Downloads .....: 0              N> New_User ......: No  #Calls: 0
+I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1  #Calls: 0
+K> Uploads .......: 0              L> Messages_Posted: 0  %Today: 0
+M> Downloads .....: 0              N> New_User ......: No  
 O> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
 P> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
 Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
@@ -72,14 +73,15 @@ R> Time_Total: [0       ] mins     S> Cps Up: 0         T> Cps DN: 0
 U> Time_Limit: [0       ] mins     V> Time_Used: [0       ] mins  W> UUCP: 0
 Y> Chat_Limit: [0       ] mins     Z> Chat_Used: [0       ] mins
 
-X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE
+X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE  *=USER NOTES
 TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
 ```
 9. Press the TAB key to complete the editing.
 
 Now you should see the following:
->           S>earch by name  N>ew account editing C>redit Accounts
->           Edit Which Account?
+>     I>nactive accounts:Exclude  S>earch by name  N>ew account editing
+>     C>redit Accounts  B>ulk editing
+>     Edit Which Account?
 
 10. Press return to exit account editing.
 
