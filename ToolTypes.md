@@ -87,6 +87,7 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 |  SYSOP_NAME= \<name\> | Specifies your name.|
 |  AESHELL | New for /X 5 - Tell ACP you want to show the AESHELL button instead of the CONFIG button (AESHELL was the default in /X3 and CONFIG was the default in /X4 |
 | NO_CX | New for /X5 - Tells ACP you don't want ACP to be run as a commodity. The default without this tooltype is that ACP will be added as a commodity when it starts up.|
+| NO_SAVESTATE | By default (new in v5.1.0) ACP saves the last callers, uploads and downloads. This tooltype disables that feature |
 
 ### ACCESS.INFO
 The default access.info determines which rights are given to all users. If the permissions configured in the access level specific tooltype below include ACS.OVERRIDE_DEFAULTS option then the user specific and level specific rights will be the only rights granted to the user. IF ACS.OVERRIDE_DEFAULTS is not included then the user specific and level specific rights will be added to the default access rights to determine the users acecss rights.
@@ -219,6 +220,7 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | TIMEOUT_LC                 | By default in /X5 timeouts are not considered to be carrier loss. This tooltype will revert to the old /X4 default that timeouts will be recorded as lost carrier.|
 | LANGUAGE_BASE=\<dir\>      | Enables the auto translation feature and sets the folder the translation files are loaded from |
 | HOLD_ACCESS_LEVEL=         | Specifies the access level necessary to access the conference hold dirs. default value is 201. This access can also be granted by giving the ACS.HOLD_ACCESS permission |
+| USERNOTES=\<dir\>          | Specifys the directory where user notes are stored and enables the user notes feature. User notes can then be entered in the account editor (New in v5.1.0)|
 
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
@@ -436,10 +438,10 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  CONSOLE_OUTPUT_DEVICE | (new in V5) this will select an alternative device to use for console output (for example kalacon.device which only supports output and not input, but also supports 16 colour ansi). This defaults to the standard 'console.device' driver.  |
 | NO_CX | (New for /X5) - By default all nodes will be created as a commodity. This tooltype disables this functionality. |
 | CENTRAL_ANSWERS | Stores new users questionaire answers in bbs:answers/ instead of under each node. If the users answers are found in this folder they can be displayed directly from the account editor. (New in v5.1.0) |
-| FORCE_ANSI | Can override the ansi settings for the node and prevent the Ansi Question or 'ANSI' door from being called. eg. FORCE_ANSI=n will disable ANSI. You can use the exact same values as you would type in response to the Ansi question, so for example "FORCE_ANSI = n q" will also work (New in v5.1.0)|
-| SERIAL_CACHE_SIZE | Enables serial writes to be cached until the next serial read or the cache limit is hit (specified in bytes). Can speed up serial transfer but causes the display to update in a jerky manner. (New in v5.1.0)
+| FORCE_ANSI= | Can override the ansi settings for the node and prevent the Ansi Question or 'ANSI' door from being called. eg. FORCE_ANSI=n will disable ANSI. You can use the exact same values as you would type in response to the Ansi question, so for example "FORCE_ANSI = n q" will also work (New in v5.1.0)|
+| SERIAL_CACHE_SIZE=\<numb\> | Enables serial writes to be cached until the next serial read or the cache limit is hit (specified in bytes). Can speed up serial transfer but causes the display to update in a jerky manner. (New in v5.1.0)
 | TELSERD | Same as TELNETD but sets up the defaults as they need to be for easy use of the telser.device (New in v5.1.0)|
-| NAME_PROMPT2 | Similar to name prompt but overrides the whole "Enter your name" string rather than just the "Name" part of the string. (New in v5.1.0)|
+| NAME_PROMPT2=\<prompt\> | Similar to name prompt but overrides the whole "Enter your name" string rather than just the "Name" part of the string. (New in v5.1.0)|
 
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
