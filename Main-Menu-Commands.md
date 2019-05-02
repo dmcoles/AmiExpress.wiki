@@ -128,21 +128,45 @@ Allows you to manipulate fields for multiple accounts in one go.
 F> Area Name......: Leave Unchanged  G> Ratio .........: Leave Unchanged
 H> Sec_Level .....: Leave Unchanged  I> Ratio Type.....: Leave Unchanged
 J> AutoReJoin ....: Leave Unchanged
-K> Uploads .....: Leave Unchanged  L> Messages Posted: Leave Unchanged
-M> Downloads
+K> Uploads .......: Leave Unchanged  L> Messages Posted: Leave Unchanged
+M> Downloads .....: Leave Unchanged
+O> Bytes Uled ....: Leave Unchanged  P> Bytes Dled ....: Leave Unchanged
+Q> Byte Limit ....: Leave Unchanged
+R> Time Total ....: Leave Unchanged  U> Time Limit ....: Leave Unchanged
+Y> Chat_Limit ....: Leave Unchanged
+#> Times Called ..: Leave Unchanged
 
-0              N> New_User ......: No
-M> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
-O> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
-Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
-P> Time_Total: [0       ] mins     Y> Cps Up: 0         Z> Cps DN: 0
-R> Time_Limit: [0       ] mins     S> Time_Used: [0       ] mins  T> UUCP: 0
-U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
+ Filter Settings: [0/100] Users will be updated.
 
-X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE  *=USER NOTES
-TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
+1> Select Area Name:     N/A
+2> Select Sec Level:     N/A
+3> Include deactivated : No
+
+~=Apply Changes @=Presets <TAB>=Exit
 ```
 
+From here you can set the fields you wish to update and apply that update to any particular security level or area name. You can also jump to the bulk presets page
+
+```
+ Preset to apply:
+
+1> Apply Preset 1...: No
+2> Apply Preset 2...: No
+3> Apply Preset 3...: No
+4> Apply Preset 4...: No
+
+
+9> Apply all Conf Ratio Presets...: No
+
+ Filter Settings: [10/100] Users will be updated.
+
+A> Select Area Name:    N/A
+B> Select Sec Level:    N/A
+C> Include deactivated : No
+
+~=Apply Changes @=Presets <TAB>=Exit
+
+This screen is similar to the previous on in terms of setting up which accounts will be modified but it allows you to re-apply any of the presets defined to a subset of users.
 
 ####   [ 2 ] - View CallersLog:
 
