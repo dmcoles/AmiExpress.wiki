@@ -16,19 +16,19 @@ The Account Editing screen will look like this:
 
 ```
 ACTIVE [1]   BAUD: 14400
-A> Name: ByteMaster                      B> Location ......: Location
-C> Pass ..........: ENCRYPTED
-D> Phone Number ..: 318-793-4101   F> Area Name......: Standard
-E> Ratio .........: 0              H> Sec_Level .....: 255
-G> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1  #Calls: 1
-I> Uploads .......: 0              L> Messages_Posted: 0  %Today: 1
-K> Downloads .....: 0              N> New_User ......: No
-M> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
-O> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
+A> Name: ByteMaster                     B> Real Name: Location
+C> Loc.: Private                        D> Pass ....: ENCRYPTED
+e> Phone Number ..: 318-793-4101   F> Area Name......: Standard
+G> Ratio .........: 0              H> Sec_Level .....: 255
+I> Ratio Type ....: 0     <-Byte)  J> AutoReJoin ....: 1  #Calls: 1
+K> Uploads .......: 0              L> Messages_Posted: 0  %Today: 1
+M> Downloads .....: 0              N> New_User ......: No
+O> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
+P> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
 Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
-P> Time_Total: [0       ] mins     Y> Cps Up: 0         Z> Cps DN: 0
-R> Time_Limit: [0       ] mins     S> Time_Used: [0       ] mins  T> UUCP: 0
-U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
+R> Time_Total: [0       ] mins     S> Cps Up: 0         T> Cps DN: 0
+U> Time_Limit: [0       ] mins     V> Time_Used: [0       ] mins  T> UUCP: 0
+Y> Chat_Limit: [0       ] mins     Z> Chat_Used: [0       ] mins
 
 X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE  *=USER NOTES
 TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
@@ -114,7 +114,35 @@ Now follows the normal commands in the Account Editing:
 
   [ ! ]   - This will activate the ACCOUNT CREDIT MAINTENANCE.  This feature allows you to keep track of paying users, The assumption is that if a user pays, then they are paying for a DISABLED ratio. CREDIT MAINTENANCE will let you establish the number of days that the credit account is to be in effect. During this time period the user will be given an 'EFFECTIVE' DISABLED ratio. Their ratio does not actually change, but express will treat there account as a disabled ratio. So during the credit period an 'FS' command or 'S' command will reflect a DISABLED ratio. Once the credit account has expired, express will then use the ratio established for the user.
 
-  [ @ ]   - Will bring you into the Conference Accounting. You MUST! have conference accounting on for this to work. Once in this area, you will be shown each conference, screen by screen, there you can edit the user's STATS for each conference. You go from conference to conference by using the +/- keys. Follow the screens to save and exit.
+  [ @ ]   - Will bring you into the Conference Accounting. You MUST! have conference accounting on for this to work. Once in this area, you will be shown each conference, screen by screen, there you can edit the user's STATS for each 
+conference. You go from conference to conference by using the +/- keys. Follow the screens to save and exit.
+
+#### Bulk  Account Editing:
+
+Allows you to manipulate fields for multiple accounts in one go.
+
+```
+
+ Updates to apply:
+
+F> Area Name......: Leave Unchanged  G> Ratio .........: Leave Unchanged
+H> Sec_Level .....: Leave Unchanged  I> Ratio Type.....: Leave Unchanged
+J> AutoReJoin ....: Leave Unchanged
+K> Uploads .....: Leave Unchanged  L> Messages Posted: Leave Unchanged
+M> Downloads
+
+0              N> New_User ......: No
+M> Bytes Uled ....: 1                 Last Called ...: Tue May 26 22:00:17 1994
+O> Bytes Dled ....: 0                 Computer Type .: Amiga 1000
+Q> Byte Limit ....: 0                 Screen Type ...: Amiga Ansi
+P> Time_Total: [0       ] mins     Y> Cps Up: 0         Z> Cps DN: 0
+R> Time_Limit: [0       ] mins     S> Time_Used: [0       ] mins  T> UUCP: 0
+U> Chat_Limit: [0       ] mins     V> Chat_Used: [0       ] mins
+
+X=EXIT-NOSAVE ~=SAVE  1-8=Presets  9=RE-ACTIVATE  DEL=DELETE  *=USER NOTES
+TAB=CONT @=CONFERENCE ACCOUNTING !=CREDIT ACCOUNT MAINTENANCE
+```
+
 
 ####   [ 2 ] - View CallersLog:
 
