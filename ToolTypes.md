@@ -435,6 +435,11 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  CONSOLE_INPUT_DEVICE | (new in V5) this will select an alternative device to use for console input. This defaults to the standard 'console.device' driver.  |
 |  CONSOLE_OUTPUT_DEVICE | (new in V5) this will select an alternative device to use for console output (for example kalacon.device which only supports output and not input, but also supports 16 colour ansi). This defaults to the standard 'console.device' driver.  |
 | NO_CX | (New for /X5) - By default all nodes will be created as a commodity. This tooltype disables this functionality. |
+| CENTRAL_ANSWERS | Stores new users questionaire answers in bbs:answers/ instead of under each node. If the users answers are found in this folder they can be displayed directly from the account editor. (New in v5.1.0) |
+| FORCE_ANSI | Can override the ansi settings for the node and prevent the Ansi Question or 'ANSI' door from being called. eg. FORCE_ANSI=n will disable ANSI. You can use the exact same values as you would type in response to the Ansi question, so for example "FORCE_ANSI = n q" will also work (New in v5.1.0)|
+| SERIAL_CACHE_SIZE | Enables serial writes to be cached until the next serial read or the cache limit is hit (specified in bytes). Can speed up serial transfer but causes the display to update in a jerky manner. (New in v5.1.0)
+| TELSERD | Same as TELNETD but sets up the defaults as they need to be for easy use of the telser.device (New in v5.1.0)|
+| NAME_PROMPT2 | Similar to name prompt but overrides the whole "Enter your name" string rather than just the "Name" part of the string. (New in v5.1.0)|
 
 ### NODE<Directory>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
