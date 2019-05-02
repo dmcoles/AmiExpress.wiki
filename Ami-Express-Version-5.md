@@ -57,4 +57,10 @@ flag a file, switch conference and flag more files and it will still know how to
 * Show which settings can actually be changed in CF and which cannot.
 * Override complete name prompt
 * Override password prompt
+* Disable Ansi prompt and force a particular setting
+* Option to save new user questions in a central place and view them from the account editor
+* Support for some S!X host commands (900-912)
+* Persist last callers/uploads/downloads in ACP window.
+* Simplified telser.device support
+
 Finally, In December of 2018 I contacted Joe Hodge and he has given me permission to continue developing this piece of software and to (continue to) use the Ami-Express name, so I would just like to say a big thanks to him for allowing this project to continue to be developed from the ashes of the old Ami-Express v4.xx
