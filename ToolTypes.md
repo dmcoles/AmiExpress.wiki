@@ -191,6 +191,7 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
+| REGKEY=                   | allows you to specify you own regkey displayed on logon |
 | SMTP_HOST=                | Specifies the hostname of the smtp server to use for sending emails |
 | SMTP_PORT=                | Controls the port used to connect to the smtp server to send notification emails |
 | SMTP_USERNAME=            | The username used to authenticate to the smtp server when sending emails. /X uses PLAIN authentication so your smtp server needs to support this |
@@ -327,7 +328,6 @@ This ICON is required to be in the BBS directory This defines your conferences.
 |  LOCATION.\<numb\>=   | tells /X the location of conference (DIR). |
 |  RELATIVE_CONFERENCES | tells /X to only show user accessible confs VS. showing all conferences on the system.|
 | LOCAL_UPLOAD_PATH=    | (new in V5) forces the default ASL requester path for local uploads for all confs |
-| REGKEY=               | (new in V5) allows you to specify you own regkey displayed on logon |
 ### DRIVES.INFO
 This ICON should be placed in the BBS: Directory Here you place in your Upload directories.
 
