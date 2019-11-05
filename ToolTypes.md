@@ -572,7 +572,7 @@ This ICON tooltypes specify the XFER Protocols you want to be used for your BBS 
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
 |  TITLE.\<numb\>=\<title\> | Specifies the Title for the XFER Lib to be displayed in the BBS|
-|  LIBRARY.\<numb\>=\<library \| INTERNAL\> | Specifies the Library you want to use for the \<numb\> Title in your BBS. Use "INTERNAL" for the normal AmiExpress Internal Protocol.|
+|  LIBRARY.\<numb\>=\<library \| INTERNAL\> | Specifies the Library you want to use for the \<numb\> Title in your BBS. Use "INTERNAL" for the normal AmiExpress Internal Protocol and "FTP" (new in 5.2.0) for /X FTP Transfers|
 
 ### \<XFERLib\>.INFO
 This ICON tooltypes specify the options for for each XFERLibrary you use in your BBS system. e.g.: XPRZmodem.INFO = xprzmodem.library XPRYmodem.INFO = xprymodem.library This ICON should be placed in the BBS:Protocols/ directory.
@@ -581,6 +581,7 @@ This ICON tooltypes specify the options for for each XFERLibrary you use in your
 |--------------------------------|---------------------------------------------------------------------|
 |  OPTIONS=<opt>        | Allowed you to specify the Options for the XFERLibraries.  e.g.: OPTIONS=TN,AY,OR,KY,SN,RN,DN,F0,B32|
 |  AE_BATCH             | All batch protocol icons must contain the tooltype AE_BATCH instead of Batch.|
+|  FTPHOST=\<hostname\> | Specifies the FTP host address reported back to the FTP client during transfers (New in 5.2.0) |
 
 ### HYDRA.INFO
 
