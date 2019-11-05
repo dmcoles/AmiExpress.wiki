@@ -41,9 +41,20 @@ Here is a list of a few of the things improved:
 
 I would like to to say a big thanks to **Tobias Karlsson** for lots of testing and suggestions and to **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact me.
 
-### Version 5.1.0
+### Version 5.2.0
 
-This is currently going though some final testing and should be released soon. Here is a quick rundown of some new stuff I've added
+Currently in development, here is a list of some new features
+
+* Added FTP file transfer support
+* Added native telnet support (no longer needs telnetd.device)
+* Added partial ami-x-net support
+* Disabled insert volume requests that could lock up the bbs
+* Support for asyncio.library to speed up FTP and ZMODEM transfers
+* Track remote ip and hostname for native telnet
+* Add denial of service attack detection for native telnet
+* Add list messages option when reading messages
+
+### Version 5.1.0
 
 * Disable the daily byte download of a user by setting it to 0
 * Tracking flagged files according to the conference you were in when you flagged it. You can now
