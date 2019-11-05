@@ -86,6 +86,7 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 | SHORT_DONOTMOVE   | if this tooltype is placed, then if the '/X' gadget is selected your ACP window will not move.|
 |  SYSOP_NAME= \<name\> | Specifies your name.|
 |  AESHELL | New for /X 5 - Tell ACP you want to show the AESHELL button instead of the CONFIG button (AESHELL was the default in /X3 and CONFIG was the default in /X4 |
+| NO_SAVSTATE | New in /X 5.2.0 - disables saving/loading of last users/uploads/downloads |
 | NO_CX | New for /X5 - Tells ACP you don't want ACP to be run as a commodity. The default without this tooltype is that ACP will be added as a commodity when it starts up.|
 | NO_SAVESTATE | By default (new in v5.1.0) ACP saves the last callers, uploads and downloads. This tooltype disables that feature |
 | EXECUTE_ON_STARTUP_COMPLETE= | Execute this command line once all the nodes that are set to auto-start have started successfully (New in 5.1.0) |
@@ -275,6 +276,7 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
 |  INTERNAL= \<command\>  | Specifies if you want to have this Module the same as a internal AmiExpress command. if you  choose this option you don`t need the following tool types.|
 |  LOCATION= \<string\>   | Specifies the location of the Module.|
 |  NAME= \<string\>       | The name of the door that will be displayed in ACP and in the WHO node list|
+|  MIMICVER= \<string\>   | Tells /X to report its version as this string while this door is running. Used to run older doors that expect a specific version of /X (New for /X 5.2.0) |
 |  MULTINODE=\<YES\|NO\>  | tells /X if the module may be simultaneously accessed from other nodes.|
 |  PASSWORD= \<string\>   | force the user to enter password before executing this module. |
 |  PASS_PARAMETERS=\<res\> | This tooltype only takes effect if you use the INTERNAL tooltype as well, so the following result options are available:<BR>PASS_PARAMETERS=1 - This will tell express to not execute the internal command.<BR>PASS_PARAMETERS=2 - This will tell express to swap the customcommand with the internal command but retain the commandline pars.<BR>PASS_PARAMETERS=3 - This will do the same as the previous entry except will additionally tell express to redo the menu command from the top of the routines, which means that express will re-check the customcommands to see if anything meets the criteria.<BR>PASS_PARAMETERS=4 - This option will tell AmiExpress to bypass checking the BBSCmd modules. This option was primarily introduced to allow a sysop to invoke an INTERNAL command from a ConfXCMD and forcing it to bypass checking the BBSCmd directory for the INTERNAL command.|
@@ -285,7 +287,10 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
  | TYPE= \<XIM \| AIM \| TIM \| IIM \| SIM \| MCI \> | tells /X which type of module it is to support:<BR>XIM = /X Standard Module<BR>AIM = Arexx Module (requires REXXDOOR in BBS:Utils directory)<BR>TIM = Traditional BBS Module (requires PARADOOR in the BBS:Utils directory)<BR>IIM = NO INTERFACE | This type of Module will SPAWN the specified MODULE and not wait on it to finish.<BR>SIM = Script BBS Module - This type will execute any normal BatchScript.<BR>MCI = MCI Commanding.|
 |  TRAPON               | This makes LOGON Output go to a Log for Error Checking.|
 |  EXPERT_MODE          | This prevents /X from displaying the menu following the execution of this door. ie. it temporarily forces expert mode (Undocumented in /X 4)
-
+| TELNETPORT            | Sets the port used for native telnet support (New in 5.2.0) |
+| DOSCHECKTIME          | Sets the denial of service check time (New in 5.2.0). Used in conjunction with DOSCHECKTRIGGER to determine the number of connection attempts (DOSCHECKTRIGGER) over a given period of time in seconds (DOSCHECKTIME) that will trigger a ban for DOSBANTIME minutes. |
+| DOSCHECKTRIGGER       | Configures denial of service checking. See DOSCHECKTIME (New in 5.2.0) |
+| DOSBANTIME            | Configures denial of service checking. See DOSCHECKTIME (New in 5.2.0) |
 ### COMPUTERLIST.INFO
 This ICON tooltypes specifies the ComputerTypes which the Users can select.
 
@@ -388,6 +393,8 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  FILESNOTALLOWED=\<pathname\> | \<pathname\> is a full path and file name to a ASCII file which lists filenames you do not wish uploaded to your system.|
 |  FIRSTCOMMAND=      | runs the text specified using Execute() when the node is first started |
 |  FREE_RESUMING      | This tells Express to allow the FREE RESUMING of uploaded files for ALL Users in the BBS.|
+|  FTPPORT            | Configures the main FTP port used for FTP transfers (New in 5.2.0) Defaults to 10000+(node*2)
+|  FTPDATAPORT        | Configures the data port used for FTP transfers (New in 5.2.0) Defaults to 10001+(node*2)
 |  HDTRANSBUFFER= \<buffers\> | HDTRANSBUFFER allows you to change the buffer size from serial to HardDisk. This option is a better alternative than using a RAMPEN because it works on a file by file basis, whereas the RAMPEN method has to wait until all uploads are complete. You may specify as many buffers as you like. The number of buffers default to 8 if this tooltype is not used. Here is a formula for determining how much memory will be allocated for transfers when the node is started:<BR>((buffers+2)*1024)*2<BR>^--- This is required due tothe double buffering. ie:<BR>HDTRANSBUFFER=20 would require 45,056 bytes of memory<BR>1. ((20+2)*1024)*2<BR>2. (22*1024)*2<BR>3. (22528)*2<BR>4. 45056|
 |  IDLENODE           | tells ACP not to start the node and wait for click.|
 |  KEEP_UPLOAD_CREDIT= \<numb\> | specifies the user which upload credit will be kept if he downloaded something. Can have 1 of 2 values '0' or '1'. There meaning is as follows:<BR>'0' = Do not penalize a user 'time' for uploads.<BR>'1' = Do not penalize a user 'time' for uploads and give them an additional %50 time increase to the remaining time on-line.|
@@ -420,6 +427,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  SYS_PWRD_PROMPT=   | This tooltype lets you specify the prompt to use for the system password prompt. default is \>:|
 |  SYSOP_CHAT_COLOR=  | tells /X which ANSI color to use when display the SYSOPS Chat. (Range 31-37)|
 |  TELNETD            | tells /X that telnet is in use for this node, all this actually does is override the modem settings in use for this node to save you having to configure them |
+|  TELNET             | Tells /X that this node supports native telnet. (New in 5.2.0)
 |  TRAPDOOR           | tells ACP that this node is going to run Express indirectly via another program. If this option is used then you should specify the program to be run externally in the NODESTART= tooltype.|
 |  TRAP_SERIAL        | This will Trap the A2232 Error Messages|
 |  UD_LOG             | tells /X to record all uploads & downloads to a file called UDLOG in the node directory.|
