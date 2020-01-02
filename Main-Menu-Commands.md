@@ -618,6 +618,10 @@ This command puts the BBS in the file receive mode, where the remote user can se
        BBS:CONF/PARTUPLOAD as partially uploaded files from the
        current user ONLINE.
 
+####   [ UP ] - Display uptime for node
+
+Displays the time and date when the node was last (re)started
+
 ####   [ V ] - View a Text File:
 
 This command allows the user to view the contents of a TEXT file located in the BBS:CONFNAME/UPLOAD directory. For Co-Sysop's with Access to SYSOP_VIEW in Access ICONS, TEXT files can be viewed from any valid system path.
