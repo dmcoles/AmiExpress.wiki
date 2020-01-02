@@ -43,8 +43,6 @@ I would like to to say a big thanks to **Tobias Karlsson** for lots of testing a
 
 ### Version 5.2.0
 
-Currently in development, here is a list of some new features
-
 * Added FTP file transfer support
 * Added native telnet support (no longer needs telnetd.device)
 * Added partial ami-x-net support
