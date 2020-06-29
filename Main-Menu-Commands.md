@@ -244,6 +244,10 @@ These two commands allows the user to join conferences by only using the '<' '>'
 
 Example: User is in CONF. 3 and use the '>' key. so he will automatically join the one higher conference he has access to, and if he will use the '<' key again he will join CONF. 3 again.
 
+####   [ << ] [ >> ] - Joining message base within a conference Up & Down
+
+Similar to '>' and '<' but changes to a different message base area within the conference.
+
 ####   [ A ] - Alter File Flags:
 
 This command allows the user to change the flagged file listwithout having to do a file listings and get a PAUSE...MORE prompt to change the flags. Chaining data is allowed, or the routine will prompt the user for the information.
@@ -368,6 +372,10 @@ This command is used to switch from the current conference to another conference
 If the user has access to the requested conference, AmiExpress switches to that conference and checks for mail for the user, and then display any appropriate bulletin files if they exist.
 
 If the Option "RELATIVE_CONFERENCES" is turned on in the CONF.DEF ICON the BBS will only display the Conferences which the User has access to.
+
+####   [ JM ] - Join a message base area within this conference
+
+Displays the JoinMsgBase{sec}.txt file and allows the user to select a new message base to join.
 
 ####   [ M ] - Mode Select:
 
