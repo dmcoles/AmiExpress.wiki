@@ -687,7 +687,7 @@ You can now extract your messages in ascii or QWK formats. ZOOM will compile all
 
 ####   [ CF ] - Set Conference Configuration:
 
-This command will allow your users to set the way express handles conferences. From here they can set the 'NEW FILE SCAN', 'NEW MESSAGE SCAN', and turn 'OFF' and 'ON' what conferences they want to ZOOM mail from.
+This command will allow your users to set the way express handles conferences. From here they can set the 'NEW FILE SCAN', 'NEW MESSAGE SCAN', and turn 'OFF' and 'ON' what conferences they want to ZOOM mail from. Additionally new in /X5.3.0 you can choose for the mail scan to show messages to ALL 
 
 In the Conference Maintenance option in the Account editor you can also Globally set these options (F5).
 
