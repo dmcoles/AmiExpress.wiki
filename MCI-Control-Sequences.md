@@ -76,6 +76,9 @@ NOTE: The above commands allow you to specify a width identifier before the acti
 |  ~<xx>SR_<screens>  |This allows you to have random textfiles by using this MCI Command. <xx> represents the maximal number of random file you want to change. and <screens> is the full path to the textfiles you want to be random displayed. (without .TXT)|
 |  ~SX  | Show Sequentual Files |
 |  ~SS_Name  |  Show <name> file. This file may also be an MCI file. |
+|  ~NS       |  Enable non-stop mode for this file - this is useful for ANSI animations where you don't want the pause prompt to interfere with the animation (New in v5.3.0)|
+|  ~SMO<speed>   |  Slow mode on (with otional speed parameter 1-5) enables a delay when displaying this file so that ANSI animations don't just get sent as fast as possible (New in v5.3.0)|
+|  ~SMC          | Slow mode cancel - disables the SMO command above (New in v5.3.0)|
 
 WARNING: This command could cause a serious loop problem if you tell it to show the same file you are viewing.
 WARNING: You may need to increase STACK if you nest to many of these files.
