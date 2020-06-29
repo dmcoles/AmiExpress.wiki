@@ -24,7 +24,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * * [Module.INFO](#moduleinfo)
 * [COMPUTERLIST.INFO](#computerlistinfo)
 * [\<CONF\>\<Directory\>](#confdirectory)
-* * [MSGBASES.INFO](#msgbasesinfo)
+* * [MSGBASES.INFO](#msgbasesinfo)  (new in v5.3.0)
 * [\<CONF\>.INFO](#confinfo)
 * [CONFCONFIG.INFO](#confconfiginfo)
 * [DRIVES.INFO](#drivesinfo)
@@ -352,10 +352,10 @@ This is the actual conference directory and contains the following icons
 ### MSGBASES.INFO
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
-| NMSGBASES          | Number of message bases in this conference |
-| NAME.\<numb\>      | Repeated for each message base - specifies the name for the message base |
-| LOCATION.\<numb\>  | Repeated for each message base - specifies the folder location for the message base |
-| EXTSEND.\<numb\>   | Indicates the external sending is enabled for this message base. This means external message files will be created in this message base if a user sends a message. External message files are intended to be scanned by QWK or FTN message processors to be send to external message networks. This also means no user name validation will be performed on messages entered in this message area |
+| NMSGBASES                      | Number of message bases in this conference |
+| NAME.\<numb\>                  | Repeated for each message base - specifies the name for the message base |
+| LOCATION.\<numb\>              | Repeated for each message base - specifies the folder location for the message base |
+| EXTSEND.\<numb\>              | Indicates the external sending is enabled for this message base. This means external message files will be created in this message base if a user sends a message. External message files are intended to be scanned by QWK or FTN message processors to be send to external message networks. This also means no user name validation will be performed on messages entered in this message area |
 
 
 ### CONFCONFIG.INFO
@@ -430,6 +430,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  FREE_RESUMING      | This tells Express to allow the FREE RESUMING of uploaded files for ALL Users in the BBS.|
 |  FTPPORT            | Configures the main FTP port used for FTP transfers (New in 5.2.0) Defaults to 10000+(node*2)
 |  FTPDATAPORT        | Configures the data port used for FTP transfers (New in 5.2.0) Defaults to 10001+(node*2)
+|  HTTPPORT           | Configures the main HTTP port used for HTTP transfers (New in 5.3.0) Defaults to 20000+(node*2)
 |  HDTRANSBUFFER= \<buffers\> | HDTRANSBUFFER allows you to change the buffer size from serial to HardDisk. This option is a better alternative than using a RAMPEN because it works on a file by file basis, whereas the RAMPEN method has to wait until all uploads are complete. You may specify as many buffers as you like. The number of buffers default to 8 if this tooltype is not used. Here is a formula for determining how much memory will be allocated for transfers when the node is started:<BR>((buffers+2)*1024)*2<BR>^--- This is required due tothe double buffering. ie:<BR>HDTRANSBUFFER=20 would require 45,056 bytes of memory<BR>1. ((20+2)*1024)*2<BR>2. (22*1024)*2<BR>3. (22528)*2<BR>4. 45056|
 |  IDLENODE           | tells ACP not to start the node and wait for click.|
 |  KEEP_UPLOAD_CREDIT= \<numb\> | specifies the user which upload credit will be kept if he downloaded something. Can have 1 of 2 values '0' or '1'. There meaning is as follows:<BR>'0' = Do not penalize a user 'time' for uploads.<BR>'1' = Do not penalize a user 'time' for uploads and give them an additional %50 time increase to the remaining time on-line.|
@@ -617,6 +618,9 @@ This ICON tooltypes specify the options for for each XFERLibrary you use in your
 |  OPTIONS=<opt>        | Allowed you to specify the Options for the XFERLibraries.  e.g.: OPTIONS=TN,AY,OR,KY,SN,RN,DN,F0,B32|
 |  AE_BATCH             | All batch protocol icons must contain the tooltype AE_BATCH instead of Batch.|
 |  FTPHOST=\<hostname\> | Specifies the FTP host address reported back to the FTP client during transfers (New in 5.2.0) |
+|  FTPTEMP=\<dirname\> | Specifies the directory used for the shortcuts used by the FTP server during transfers - defaults to RAM: (New in 5.2.0) |
+|  HTTPHOST=\<hostname\> | Specifies the HTTP host address displayed to the user to initiate http transfers (New in 5.3.0) |
+|  HTTPTEMP=\<dirname\> | Specifies the directory used for the shortcuts used by the HTTP server during transfers - defaults to RAM: (New in 5.3.0) |
 
 ### HYDRA.INFO
 
