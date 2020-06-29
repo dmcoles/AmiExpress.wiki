@@ -74,7 +74,7 @@ NOTE: The above commands allow you to specify a width identifier before the acti
 |  ~CR_Prompt | will wait for and prompt the user to press any key. ie: ~CR_PressAnyKey |
 |  ~SP  |       will do a standard pause, this is useful to put in between each ~SS command.|
 |  ~<xx>SR_<screens>  |This allows you to have random textfiles by using this MCI Command. <xx> represents the maximal number of random file you want to change. and <screens> is the full path to the textfiles you want to be random displayed. (without .TXT)|
-|  ~SX  | Show Sequentual Files |
+|  ~SX  | Show Sequential Files |
 |  ~SS_Name  |  Show <name> file. This file may also be an MCI file. |
 |  ~NS       |  Enable non-stop mode for this file - this is useful for ANSI animations where you don't want the pause prompt to interfere with the animation (New in v5.3.0)|
 |  ~SMO<speed>   |  Slow mode on (with otional speed parameter 1-5) enables a delay when displaying this file so that ANSI animations don't just get sent as fast as possible (New in v5.3.0)|
@@ -113,7 +113,7 @@ This will look for a random file between 1-10, the syntax for the file to displa
 
 This would be the first of ten files to create to be displayed by the random function, the '200' is the security level which is optional.
 
-  ~SX  - Show Sequentual Files
+  ~SX  - Show Sequential Files
 
 ```
   SYNTAX: ~SX_<fileid>
@@ -122,7 +122,7 @@ This would be the first of ten files to create to be displayed by the random fun
            |  |
            |  ---------- pathname without security level and file
            |             extension
-           ------------- Command to show sequentual file
+           ------------- Command to show sequential file
 
   IE: ~SX_BBS:Logon
 ```
