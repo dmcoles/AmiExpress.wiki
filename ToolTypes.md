@@ -16,21 +16,23 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * * [Module.INFO](#moduleinfo)
 * * [ConfxCmd.INFO](#confxcmdinfo)
 * * * [Module.INFO](#moduleinfo)
-* * [ConfxSYSCmd.INFO](#confxcmdinfo)  (new in v5.1.0)
+* * [ConfxSYSCmd.INFO](#confxsyscmdinfo)  (new in v5.1.0)
 * * * [Module.INFO](#moduleinfo)
 * * [NodexCmd.INFO](#nodexcmdinfo)     
 * * * [Module.INFO](#moduleinfo)
-* * [NodexSYSCmd.INFO](#nodexcmdinfo)   (new in v5.1.0)
+* * [NodexSYSCmd.INFO](#nodexsyscmdinfo)   (new in v5.1.0)
 * * * [Module.INFO](#moduleinfo)
 * [COMPUTERLIST.INFO](#computerlistinfo)
+* [\<CONF\>\<Directory\>](#confdirectory)
+* * [MSGBASES.INFO](#msgbasesinfo)
 * [\<CONF\>.INFO](#confinfo)
 * [CONFCONFIG.INFO](#confconfiginfo)
 * [DRIVES.INFO](#drivesinfo)
-* [FCHECK\<Directory\>](#fcheckdir)
+* [FCHECK\<Directory\>](#fcheckdirectory)
 * * [\<extension\>.INFO](#extensioninfo)
 * [LANGUAGES.INFO](#languagesinfo)
 * [NAMESNOTALLOWED.INFO](#namesnotallowedinfo)
-* [NODE(x)\<Directory\>](#nodedir)
+* [NODE(x)\<Directory\>](#nodexdirectory)
 * * [CONNECT.DEF.INFO](#connectdefinfo)
 * * [WINDOW.DEF.INFO](#windowdefinfo)
 * * [TIMES.DEF.INFO](#timesdefinfo)
@@ -40,7 +42,7 @@ This Information are stored as TOOLTYPES. Now I will list for you all needed ICO
 * * * [\<serialname\>.DEF.INFO](#serialnamedefinfo)
 * * [MODEM\<Directory\>](#modemdirectory)
 * * * [\<modemname\>.DEF.INFO](#modemnamedefinfo)
-* [NODE(x).INFO](#nodexinfo-1)
+* [NODE(x).INFO](#nodexinfo)
 * [PROTOCOLS\<Directory\>](#protocols-directory)
 * * [XPRTypes.INFO](#xprtypesinfo)
 * * [\<XFERLib\>.INFO](#xferlibinfo)
@@ -250,7 +252,7 @@ ABOUT: This directory will contain Module definitions for Modules that are allow
 The following list are ICONS which can be placed in this directory:
 * [\<module\>.INFO](#moduleinfo)
 
-### CONF\<x\>.INFO
+### CONF\<x\>Cmd.INFO
 This ICON only represents a Directory. This Directory is required to be within the COMMANDS directory.
 
 ABOUT: This directory will contain Module definitions for Modules that are allowed to be executed only in that Conference you choose by changing <x>.
@@ -258,7 +260,7 @@ ABOUT: This directory will contain Module definitions for Modules that are allow
 The following list are ICONS which can be placed in this directory:
 * [\<module\>.INFO](#moduleinfo)
 
-### NODE\<x\>.INFO
+### NODE\<x\>Cmd.INFO
 This ICON only represents a Directory. This Directory is required to be within the COMMANDS directory.
 
 ABOUT: This directory will contain Module definitions for Modules that are allowed to be executed only in that Node you choose by changing <x>.
@@ -266,13 +268,32 @@ ABOUT: This directory will contain Module definitions for Modules that are allow
 The following list are ICONS which can be placed in this directory:
 * [\<module\>.INFO](#moduleinfo)
 
+### CONF\<x\>SysCmd.INFO
+This ICON only represents a Directory. This Directory is required to be within the COMMANDS directory.
+
+ABOUT: This directory will contain Module definitions for Modules that are allowed to be executed only from MCI Message/Textures or internal Module execution but not from Main Menu prompt and only while you are currently in the specified conference
+
+The following list are ICONS which can be placed in this directory:
+* [\<module\>.INFO](#moduleinfo)
+
+### NODE\<x\>SysCmd.INFO
+This ICON only represents a Directory. This Directory is required to be within the COMMANDS directory.
+
+ABOUT: This directory will contain Module definitions for Modules that are allowed to be executed only from MCI Message/Textures or internal Module execution but not from Main Menu prompt and only while you are currently on the specified node
+
+The following list are ICONS which can be placed in this directory:
+* [\<module\>.INFO](#moduleinfo)
+
+
 ### \<module\>.INFO
 This ICON defines a MODULE for /X. The Name of the \<module\> should be the same as the executing in MainMenu prompt, and should be in one of the three Directories.
 
-1. BBSCmd     - Modules in this directory are allowed to be executed from any menu prompt or MCI text file.
-2. SYSCmd     - Modules in this directory are only accessible by MCI text files and internal BBS operations.
-3. CONF(x)    - Modules in this directory are allowed to be executed from conference (x) menu prompt or from any MCI text file in conference (x).
-4. Node(x)    - Modules in this directory are allowed to be executed from node (x) menu prompts or from any MCI text file in Node (x).
+1. BBSCmd        - Modules in this directory are allowed to be executed from any menu prompt or MCI text file.
+2. SYSCmd        - Modules in this directory are only accessible by MCI text files and internal BBS operations.
+3. CONF(x)Cmd    - Modules in this directory are allowed to be executed from conference (x) menu prompt or from any MCI text file in conference (x).
+4. Node(x)Cmd    - Modules in this directory are allowed to be executed from node (x) menu prompts or from any MCI text file in Node (x).
+5. CONF(x)SysCmd - Modules in this directory are accessible by MCI text files and internal BBS operations in conference (x).
+6. Node(x)SysCmd - Modules in this directory are accessible by MCI text files and internal BBS operations in Node (x).
 
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
@@ -323,6 +344,17 @@ This Icon will specify some information about how to install the Conference. <CO
 | LOCAL_UPLOAD_PATH=  | (new in V5) forces the default ASL requester path for local uploads for this conf only |
 | NO_NEW_FILES        | (new in V5) Forces no new file scan in a similar way to NO_NEWSCAN does for emails |
 | ULPROMPT=           | This defines a message to be displayed after the prompt to enter the description when uploading files. (Previously undocumented in /X4)
+
+### \<CONF\>\<Directory\>
+
+This is the actual conference directory and contains the following icons
+
+### MSGBASES.INFO
+| Tooltype                       | Description                                                         |
+|--------------------------------|---------------------------------------------------------------------|
+|   | |
+
+
 ### CONFCONFIG.INFO
 This ICON is required to be in the BBS directory This defines your conferences.
 
@@ -340,7 +372,7 @@ This ICON should be placed in the BBS: Directory Here you place in your Upload d
 |--------------------------------|---------------------------------------------------------------------|
 |  DRIVE.\<numb\>=\<name\>| tells /X which drives to use in determining free space for uploads. IE: <BR>DRIVE.1=DH0: <BR>DRIVE.2=DH1:|
 
-### FCHECK.INFO
+### FCHECK\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory. It is also possible to have a node specific fcheck directory (bbs:node<x>/fcheck) which if present will override the default fcheck folder for callers into that node. (Undocumented /X4 feature).
 
 ABOUT: This directory will contain Checker definitions for AmiExpress.
@@ -453,7 +485,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | NAME_PROMPT2=\<prompt\> | Similar to name prompt but overrides the whole "Enter your name" string rather than just the "Name" part of the string. (New in v5.1.0)|
 | PASSWORD_PROMPT=\<prompt\> | Override the password prompt displayed to the user (New in v5.1.0)|
 
-### NODE<Directory>
+### NODE(x)\<Directory\>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
 
 The following list are ICONS which should be placed in this directory:
@@ -466,7 +498,7 @@ The following list are ICONS which should be placed in this directory:
 * [SERIAL<Directory>](#serialdirectory)
 * [MODEM<Directory>](#modemdirectory)
 
-### CONENECT.DEF.INFO
+### CONNECT.DEF.INFO
 This ICON should be placed in the NODE<x> directory and specifies special Connect Messages to change the BaudRate.
 
 | Tooltype                       | Description                                                         |
