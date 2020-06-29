@@ -62,6 +62,8 @@ NOTE: The above commands allow you to specify a width identifier before the acti
 |  ~VD  |   Show current express version date|
 |  ~CL  |   this command will display a list of conferences, commonly used in the JoinConf.TXT file|
 |  ~CD  |   second style of conference list (see ~CL above)|
+|  ~ML  |   this displays a list of message bases in this conference|
+|  ~MD  |   this is a scond style of message base list (see ~ML above)|
 |  ~AK  |   shows a list of the await screen keyboard shortcuts, useful for custom await screens|
 
 #### MCI - Extra Specification:
