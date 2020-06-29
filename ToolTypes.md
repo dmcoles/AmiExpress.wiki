@@ -67,8 +67,8 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 | BBS_NAME=\<name\>                | Specifies the name of your BBS.
 | BBS_STACK=\<stack\>              | Specifies the STACK number of your System.
 | BBS_LOCATION=\<dir\>             | Specifies the location of all BBS main files. This directory will be the directory where the Node(x) directories should be. Along with all of the .DEF files. If the location is a directory, then the directory name must have trailing '/' when specified in the tooltype. |
-| BUTTON_NAME.<numb>= | defines the name of the specified button, the <numb> can range from 1-15. |
-| BUTTON_COMMAND.<numb> | defines the command to be executed when this button is selected, <numb> can range from 1-15.
+| BUTTON_NAME.\<numb\>= | defines the name of the specified button, the <numb> can range from 1-15. |
+| BUTTON_COMMAND.\<numb\> | defines the command to be executed when this button is selected, <numb> can range from 1-15.
 | BBS_GEOGRAPHIC=\<geo\> | Specifies the Geographic Location of Your BBS this will be mentioned in the LOGON Sequence...|
 | CREDIT_BY_KBYTES   | This allows the sysop to make xpress keep track of credits, (files) by Kbytes instead of Bytes.|
 | ICONFIED  | Will toggle ACP to start ICONFIED or not |
@@ -81,7 +81,7 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 |  NODEx_NAME=\<string\> | This lets you specify a name for your node, the default is the same as the BBS_NAME |
 |  NODEx_SYSOP=\<string\> | This lets you have a different SYSOP per node, this should effect comment to SYSOP and paging the SYSOP. The default is BBS_SYSOP. |
 |  NODES=\<n\>        | Tells ACP how many Nodes you have |
-|  NUTTON_NAME.<numb>=\<name\> | defines the name of the specified nutton, the \<numb\> can range from 1-15. |
+|  NUTTON_NAME.\<numb\>=\<name\> | defines the name of the specified nutton, the \<numb\> can range from 1-15. |
 |  NUTTON_COMMAND.\<numb\>=\<cmd\> |defines the command to be executed when this nutton is selected, \<numb\> can range from 1-15. All NUTTONS will be passed the selected NODE number as a command line argument.
 |  PRIORITY=\<numb\>   | Specifies the taskpriority for ACP to run. |
 |  RESTRICT.\<numb\>=  | tells ACP to place a filenote on the specified file. This prevents users from viewing or downloading the restricted files. |
@@ -190,7 +190,7 @@ Allows you to choose PRESETS for the Account editing over tooltypes. This ICON s
 | PRESET.CONFRJOIN=      | Specifies the Conference when a User is selected with this PRESET. Then he will automatically join this CONF in his next LOGON.
 | PRESET.DAILY_BYTE_LIMIT= | Specifies the Daily Byte Limit for the Preset you want to set. |
 | PRESET.RATIO_TYPE=   | Specifies the RatioType for the Preset you want to set.|
-| PRESET.RATIO=<numb>  | Specifies the Ratio you want to have for the preset.|
+| PRESET.RATIO=\<numb\>  | Specifies the Ratio you want to have for the preset.|
 | PRESET.TIME_LIMIT=   | Specifies the Time Limit for the Preset you want to set.|
 
 ### BBSCONFIG.INFO (new in V5)
@@ -352,7 +352,10 @@ This is the actual conference directory and contains the following icons
 ### MSGBASES.INFO
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
-|   | |
+| NMSGBASES          | Number of message bases in this conference |
+| NAME.\<numb\>      | Repeated for each message base - specifies the name for the message base |
+| LOCATION.\<numb\>  | Repeated for each message base - specifies the folder location for the message base |
+| EXTSEND.\<numb\>   | Indicates the external sending is enabled for this message base. This means external message files will be created in this message base if a user sends a message. External message files are intended to be scanned by QWK or FTN message processors to be send to external message networks. This also means no user name validation will be performed on messages entered in this message area |
 
 
 ### CONFCONFIG.INFO
@@ -361,7 +364,7 @@ This ICON is required to be in the BBS directory This defines your conferences.
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
 |  NCONFS=\<numb\>     | tells /X the number of conferences your BBS has. |
-|  NAME.\<numb>=<name\> | tells /X the name of your conferences.|
+|  NAME.\<numb\>=\<name\> | tells /X the name of your conferences.|
 |  LOCATION.\<numb\>=   | tells /X the location of conference (DIR). |
 |  RELATIVE_CONFERENCES | tells /X to only show user accessible confs VS. showing all conferences on the system.|
 | LOCAL_UPLOAD_PATH=    | (new in V5) forces the default ASL requester path for local uploads for all confs |
