@@ -172,6 +172,7 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.ZIPPY_TEXT_SEARCH| Allows user to search the catalog for key items with the ONLINE search features of /X.|
 |  ACS.ZOOM_MAIL        | Allows user to Zoom Mail the messagebase.|
 |  ACS.HOLD_ACCESS      | Allows user to access the conference hold dirs (New in v5). |
+|  ACS.EDIT_EMAIL       | Allows a user to enter and change their email address (New in v5.3.0) |
 
 ### AREA.\<AXSName\>.INFO
 This ICON should be placed in the ACCESS dir. It defines the Access a user has to Conferences. The same name should be placed in the ACCOUNT EDITING at "AREA NAME"
@@ -188,6 +189,7 @@ Allows you to choose PRESETS for the Account editing over tooltypes. This ICON s
 | PRESET.AREA=\<name\>   | Specifies the AREANAME for the UserAccess that the user has access to. |
 | PRESET.ACCESS=\<numb\> | Specifies the Access for the Preset you want to set. |
 | PRESET.CONFRJOIN=      | Specifies the Conference when a User is selected with this PRESET. Then he will automatically join this CONF in his next LOGON.
+| PRESET.MSGBASERJOIN=      | Specifies the default message base within the default conference above. (New in v5.3.0)|
 | PRESET.DAILY_BYTE_LIMIT= | Specifies the Daily Byte Limit for the Preset you want to set. |
 | PRESET.RATIO_TYPE=   | Specifies the RatioType for the Preset you want to set.|
 | PRESET.RATIO=\<numb\>  | Specifies the Ratio you want to have for the preset.|
@@ -230,6 +232,7 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | LANGUAGE_BASE=\<dir\>      | Enables the auto translation feature and sets the folder the translation files are loaded from |
 | HOLD_ACCESS_LEVEL=         | Specifies the access level necessary to access the conference hold dirs. default value is 201. This access can also be granted by giving the ACS.HOLD_ACCESS permission |
 | USERNOTES=\<dir\>          | Specifys the directory where user notes are stored and enables the user notes feature. User notes can then be entered in the account editor (New in v5.1.0)|
+| MAIL_ON_PWD_FAIL           | If a user has defined an email address on their account and an SMTP host is defined then the user will be able to get a password reset code sent to their email if they cannot remember their password and that code will allow them to reset their password to allow them to log in to the bbs (New in v5.3.0)|
 
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
@@ -331,6 +334,7 @@ This Icon will specify some information about how to install the Conference. <CO
 |  FREEDOWNLOADS      | Tell /X that the current conference allows free downloads.|
 |  FORWARDMAIL=\<str\> | Redirects Comments to the SYSOP to another user.|
 |  FORCE_NEWSCAN      | This will force your users to have a New Mail scan whether they have selected it or not.|
+|  USERNAME           | This conference uses usernames for messaging |
 |  INTERNETNAME       | This will tell Express that internet names are in use for this conference. Express will prompt for the users internet name when they log on if they have not yet entered one and they have access to this conference. Messages in this conference will be sent via the internet name rather than the usual username.|
 |  MENU_PROMPT=       | This tooltype lets you specify the MenuPrompt to use in this Conference.|
 |  NDIRS=\<numb\>      | Required for all conferences which allow file transfers. Specifies the number of file catalogs for the conference.. 
@@ -352,11 +356,13 @@ This is the actual conference directory and contains the following icons
 ### MSGBASES.INFO
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
-| NMSGBASES                      | Number of message bases in this conference |
-| NAME.\<numb\>                  | Repeated for each message base - specifies the name for the message base |
-| LOCATION.\<numb\>              | Repeated for each message base - specifies the folder location for the message base |
-| EXTSEND.\<numb\>              | Indicates the external sending is enabled for this message base. This means external message files will be created in this message base if a user sends a message. External message files are intended to be scanned by QWK or FTN message processors to be send to external message networks. This also means no user name validation will be performed on messages entered in this message area |
-
+| NMSGBASES                      | Number of message bases in this conference (new in v5.3.0)|
+| NAME.\<numb\>                  | Repeated for each message base - specifies the name for the message base (new in v5.3.0)|
+| LOCATION.\<numb\>              | Repeated for each message base - specifies the folder location for the message base (new in v5.3.0)|
+| EXTSEND.\<numb\>              | Indicates the external sending is enabled for this message base. This means external message files will be created in this message base if a user sends a message. External message files are intended to be scanned by QWK or FTN message processors to be send to external message networks. This also means no user name validation will be performed on messages entered in this message area (new in v5.3.0)|
+| USERNAME.\<numb\>              | Indicates this message base uses user names for messaging (new in v5.3.0)|
+| REALNAME.\<numb\>              | Indicates this message base uses real names for messaging (new in v5.3.0)|
+| INTERNETNAME.\<numb\>          | Indicates this message base uses internet names for messaging (new in v5.3.0)|
 
 ### CONFCONFIG.INFO
 This ICON is required to be in the BBS directory This defines your conferences.
@@ -488,6 +494,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | TELSERD | Same as TELNETD but sets up the defaults as they need to be for easy use of the telser.device (New in v5.1.0)|
 | NAME_PROMPT2=\<prompt\> | Similar to name prompt but overrides the whole "Enter your name" string rather than just the "Name" part of the string. (New in v5.1.0)|
 | PASSWORD_PROMPT=\<prompt\> | Override the password prompt displayed to the user (New in v5.1.0)|
+| SHOW_CACHE_STATS | Displays the tooltype cache stats in the status window (new in v5.3.0)|
 
 ### NODE(x)\<Directory\>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
