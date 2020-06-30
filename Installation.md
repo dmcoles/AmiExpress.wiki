@@ -1,14 +1,7 @@
-To install AmiExpress you must have at least all the Requirement which were mentioned above. Now lets get going on with the normal installation of AmiExpress.
+To install AmiExpress you must have at least all the Requirement which were mentioned above. Now lets get going on with the normal installation of AmiExpress. 
 
-Now take your registered LHA file which you downloaded from your favorite Distribution Board of AmiExpress and decrunched it please on a Disk or take your Disk on which AmiExpress is already installed. Now you must know where you want to install AmiExpress on your hard-drive. To explain the installation of AmiExpress much better it is recommend that you install the whole AmiExpress into the BBS: Directory on your HardDrive. If this Directory doesn't exists you have to make it on your HardDisk. Now take your AmiExpress disk and take a look an it and you will see the following things:
+It is recommended to start with either a partition or an assign BBS: which is where your BBS will reside. The two main parts of Ami-Express are ACP and Express. ACP is the management GUI and the central part of the system that will launch instances of Express to handle each node.
 
-      S (dir)
-      libs (dir)
-      Trashcan (dir)
-      BBS (dir)
-    Trashcan.info
+ACP can be launched either from WBStartup, Manually or from S:User-Startup. Express would normally be copied to the root of your BBS: but can actually be configured to run from any location.
 
-Now you must know how many Conferences do you want to install in your BBS. Now I will explain how you install the new Express:
-
-* The whole AmiExpress can only be run if the Workbench has been installed and the ACP has been started from Workbench otherwise express can`t be installed.
-* Ami-Express relies heavily on configuration files that drive the way the software operates. This will be described in the next section.
+Ami-Express relies heavily on configuration files that drive the way the software operates. This will be described in the next section.
