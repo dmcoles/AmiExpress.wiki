@@ -23,7 +23,7 @@ Complete Run-Thru Docs for AmiExpress Professional v5.3
 * [[MCI imbedded ControlSequence|Mci Control Sequences]]
 * [[Notable Features|Notable Features]]
 * [[Additional Notes|Additional Notes]]
-* [[QWK Mail Support|QWK Mail Support]]
+* [[Offline Mail Support|Offline Mail Support]]
 * [[Icon Script Language Support|Icon Script Language]]
 * [[Trouble Shooting|Troubleshooting]]
 * [[Future planned Enhancements|Future Improvements]]
