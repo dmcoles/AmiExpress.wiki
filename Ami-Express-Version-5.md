@@ -31,7 +31,12 @@ Here is a list of a few of the things improved:
 * [Kalacon.device (or any other) replacement console device support](ToolTypes#nodexinfo-1)
 * ACP and Express will be started as commodities (unless disabled in the configuration for ACP or the node)
 
-I would like to to say a big thanks to **Tobias Karlsson** for lots of testing and suggestions and to **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact me.
+Special thanks must go to the following people who have contributed to the development of /X5:
+
+ * **Tobias Karlsson** for lots of testing and suggestions 
+ * **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS 
+
+Thanks to everyone else still active in the /X BBS community for their support. If you wish to help out with testing in the future please contact me.
 
 ### Version 5.3.0
 * Added HTTP transfer support
