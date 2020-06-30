@@ -45,6 +45,7 @@ I would like to to say a big thanks to **Tobias Karlsson** for lots of testing a
 * Improved support for >4gb bytes uploaded/download and >64kb upload/download speeds
 * Estimated download time based on previous download CPS rather than connect string
 * MCI code to display ANSI animations at a slower speed
+* 16 Colour screenmode support (requires console device that supports 16 colours)
 
 ### Version 5.2.0
 
