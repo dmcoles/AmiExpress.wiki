@@ -22,7 +22,7 @@ Complete Run-Thru Docs for AmiExpress Professional v5.3
 * [[AmiExpress HOST Addresses|Host Addresses]]
 * [[MCI imbedded ControlSequence|Mci Control Sequences]]
 * [[Notable Features|Notable Features]]
-* [[Note worthy of Mention|Additional Notes]]
+* [[Additional Notes|Additional Notes]]
 * [[QWK Mail Support|QWK Mail Support]]
 * [[Icon Script Language Support|Icon Script Language]]
 * [[Trouble Shooting|Troubleshooting]]
