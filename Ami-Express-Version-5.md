@@ -33,6 +33,7 @@ Here is a list of a few of the things improved:
 
 Special thanks must go to the following people who have contributed to the development of /X5:
 
+ * **[-TCB-]** (Sysop: METAL iMPACT) for helping to drive /X5 forwards and make it a more stable product
  * **Tobias Karlsson** for lots of testing and suggestions 
  * **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS 
 
