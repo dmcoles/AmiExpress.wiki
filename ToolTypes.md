@@ -495,6 +495,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | NAME_PROMPT2=\<prompt\> | Similar to name prompt but overrides the whole "Enter your name" string rather than just the "Name" part of the string. (New in v5.1.0)|
 | PASSWORD_PROMPT=\<prompt\> | Override the password prompt displayed to the user (New in v5.1.0)|
 | SHOW_CACHE_STATS | Displays the tooltype cache stats in the status window (new in v5.3.0)|
+| BGFILECHECKSTACK | Sets the stack size used for the background process used during background file checking. Defaults to 20000 but you may need to increase this if you get errors during background file checking (new in v5.3.0)|
 
 ### NODE(x)\<Directory\>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
