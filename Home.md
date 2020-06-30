@@ -1,7 +1,7 @@
 Copyright (c) 1993-94  LightSpeed Technologies Inc. All Rights Reserved
 <BR/>V5.0 Copyright (c)2018-2020 Darren Coles
 
-Complete Run-Thru Docs for AmiExpress Professional v5.3
+Complete Run-Thru Docs for AmiExpress Professional v5.3.0
 
 ## Ami-Express BBS Software Documentation
 
