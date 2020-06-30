@@ -4,4 +4,4 @@ Updated in 2018 to include many previously undocumented v4.0 features and also t
 
 Copyright (c) 1993-94 LightSpeed Technologies Inc. All Rights Reserved. Any copy or illegal distribution of this Documentation is not allowed. 
 
-v5.00 Updates (c) 2018-2020 Darren Coles.
+v5.x Updates (c) 2018-2020 Darren Coles.
