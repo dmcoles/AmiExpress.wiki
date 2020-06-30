@@ -46,6 +46,7 @@ I would like to to say a big thanks to **Tobias Karlsson** for lots of testing a
 * Estimated download time based on previous download CPS rather than connect string
 * MCI code to display ANSI animations at a slower speed
 * 16 Colour screenmode support (requires console device that supports 16 colours)
+* Support for even larger paritions (now into the terrabyte range)
 
 ### Version 5.2.0
 
