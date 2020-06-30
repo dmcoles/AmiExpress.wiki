@@ -6,15 +6,7 @@ Rather than messing around with C compilers on the Amiga i decided to port it to
 
 I have been working on this for several months now and have much of the functionality from /X 4 fully working and a few extra features have been added.
 
-Some of the features from /X4 that are currently missing are:
-
-*   ami-x net confs (only partially implemented at this time)
-*   internal zmodem (only xprzmodem support for now which is also used by default when internal zmodem is selected)
-*   aehydra
-
-There are also a number of undocumented host commands that were added into /X4 that have not yet been included in this release, although I have added some that were used by some of the more popular doors.
-
-Some of these will be added in a later point release, some of them may not be relevant anymore.
+The hydra protocol is not supported in /X5 and there are a small number of undocumented host commands that were added into /X4 that are not implemented. Where I find doors that use these features they will be added in.
 
 There are a number of new features and/or fixes already in place in /X 5 and I am looking to the community for additional suggestions for new features.
 
@@ -40,6 +32,19 @@ Here is a list of a few of the things improved:
 * ACP and Express will be started as commodities (unless disabled in the configuration for ACP or the node)
 
 I would like to to say a big thanks to **Tobias Karlsson** for lots of testing and suggestions and to **Ordyne** (Sysop: 7HE EdGE) for helping out with alpha and beta testing and being brave enough to put this live on his BBS and also thanks to everyone else still active in the /X bbs community for their support. If you wish to help out with testing in the future please contact me.
+
+### Version 5.3.0
+* Added HTTP transfer support
+* Internal Zmodem so xprzmodem.library is no longer required
+* Improved ami-x-net support (as complete as it is likely to ever be)
+* Multiple message bases per conference (useful for setting up mailing networks)
+* Fully working conference accounting
+* Connecting to FTN and QWK message networks
+* Add email address attribute for user
+* Allow password reset via email
+* Improved support for >4gb bytes uploaded/download and >64kb upload/download speeds
+* Estimated download time based on previous download CPS rather than connect string
+* MCI code to display ANSI animations at a slower speed
 
 ### Version 5.2.0
 
