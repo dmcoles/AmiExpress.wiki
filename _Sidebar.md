@@ -12,7 +12,7 @@
   * [[Main Menu Commands|Main Menu Commands]]
   * [[AmiExpress HOST Addresses|Host Addresses]]
   * [[MCI imbedded Control Sequence|Mci Control Sequences]]
-  * [[Connecting to QWK and FTN (Fidonet) message networks|External Message Networks]]
+  * [[Connecting to QWK and FTN message networks|External Message Networks]]
   * [[Notable Features|Notable Features]]
   * [[Note worthy of Mention|Additional Notes]]
   * [[Offline Mail Support|Offline Mail Support]]
