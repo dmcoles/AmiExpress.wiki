@@ -21,7 +21,7 @@ Complete Run-Thru Docs for AmiExpress Professional v5.3.0
 * [[MainMenu Commands of /X|Main Menu Commands]]
 * [[AmiExpress HOST Addresses|Host Addresses]]
 * [[MCI imbedded ControlSequence|Mci Control Sequences]]
-* [[Connecting to QWK and FTN (Fidonet) message networks|Message Networks]]
+* [[Connecting to QWK and FTN (Fidonet) message networks|External Message Networks]]
 * [[Notable Features|Notable Features]]
 * [[Additional Notes|Additional Notes]]
 * [[Offline Mail Support|Offline Mail Support]]
