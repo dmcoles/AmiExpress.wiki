@@ -18,7 +18,7 @@ QWK messaging is probably the simpler to set up and there are a large number of 
 
 The qwk.cfg file below shows an example of how you would connect to your gatway server. You should only change the parts of the commands you need to otherwise it is easy to break the function of the application. The main things that will need to be changed would be the bbs name, location, sysop name, ftp username, password and address and make sure the qwk and rep names are correct.
 
-The confs section of the config file maps the QWK message areas with the message bases within your bbs.
+The confs section of the config file maps the QWK message areas with the message bases within your bbs. In this example I am using the freeway bbs to access the retro net message network:
 
       [MAIN]
       MODE=OUT
