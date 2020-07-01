@@ -56,7 +56,7 @@ Thanks to everyone else still active in the /X BBS community for their support. 
 * Estimated download time based on previous download CPS rather than connect string
 * MCI code to display ANSI animations at a slower speed
 * 16 Colour screenmode support (requires console device that supports 16 colours)
-* Support for even larger paritions (now into the terrabyte range)
+* Support for even larger partitions (now into the terrabyte range)
 
 ### Version 5.2.0
 
