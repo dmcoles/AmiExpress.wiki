@@ -218,6 +218,8 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | EXECUTE_ASYNC_ON_NEW_USER=| As above but does not wait for command to complete and executes in background|
 | EXECUTE_ON_SYSOP_PAGE=    | Specifies a command line to execute when the sysop is paged (see EXECUTE_ON_NEW_USER above)|
 | EXECUTE_ASYNC_ON_SYSOP_PAGE=| As above but does not wait for command to complete and executes in background|
+| EXECUTE_ON_CONNECT=       | Specifies a command line to execute when every time the bbs gets a new connection (see EXECUTE_ON_NEW_USER above)|
+| EXECUTE_ON_CONNECT_ASYNC= | Async version of EXECUTE_ON_CONNET |
 | EXECUTE_ON_LOGON=         | Specifies a command line to execute when every time a remote user logs on (see EXECUTE_ON_NEW_USER above)|
 | EXECUTE_ASYNC_ON_LOGON= | Async version of EXECUTE_ON_LOGON|
 | EXECUTE_ON_LOGOFF=        | Specifies a command line to execute when every time a remote user logs off (see EXECUTE_ON_NEW_USER above)|
