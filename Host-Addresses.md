@@ -181,7 +181,7 @@ JH_CO          Allows you to send text string to the console only.
                addition to the text.
 (FUNCTION #: 10 )
 ***
-#### H_BBSNAME        <Func: 011>
+#### JH_BBSNAME        <Func: 011>
 JH_BBSNAME      Allows you to retrieve the BBS Name.
 
                 msg->Command = 11
