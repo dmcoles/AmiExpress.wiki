@@ -65,6 +65,12 @@ NOTE: The above commands allow you to specify a width identifier before the acti
 |  ~ML  |   this displays a list of message bases in this conference useful for JoinMsgBase.txt file|
 |  ~MD  |   this is a second style of message base list (see ~ML above)|
 |  ~AK  |   shows a list of the await screen keyboard shortcuts, useful for custom await screens|
+|  ~CF  |   shows the current conference number (New in 5.4.0)|
+|  ~CN  |   shows the current conference name (New in 5.4.0)|
+|  ~MB  |   shows the current messagebase number (New in 5.4.0)|
+|  ~MN  |   shows the current messagebase name (New in 5.4.0)|
+|  ~VD  |   shows the build date of the current version of express (New in 5.4.0)|
+|  ~VE  |   shows the version number of express (New in 5.4.0)|
 
 #### MCI - Extra Specification:
 | MCI Code                      | Description                                                         |
@@ -79,6 +85,7 @@ NOTE: The above commands allow you to specify a width identifier before the acti
 |  ~NS       |  Enable non-stop mode for this file - this is useful for ANSI animations where you don't want the pause prompt to interfere with the animation (New in v5.3.0)|
 |  ~SMO<speed>   |  Slow mode on (with otional speed parameter 1-5) enables a delay when displaying this file so that ANSI animations don't just get sent as fast as possible (New in v5.3.0)|
 |  ~SMC          | Slow mode cancel - disables the SMO command above (New in v5.3.0)|
+|  ~SM_menuname  | Switch the current menu name (New in 5.4.0) - used to switch to a different menu file|
 
 WARNING: This command could cause a serious loop problem if you tell it to show the same file you are viewing.
 WARNING: You may need to increase STACK if you nest to many of these files.
