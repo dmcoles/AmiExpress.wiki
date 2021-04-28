@@ -173,6 +173,12 @@ This ICON Must be placed in the ACCESS directory and it can be the USERNAME or t
 |  ACS.ZOOM_MAIL        | Allows user to Zoom Mail the messagebase.|
 |  ACS.HOLD_ACCESS      | Allows user to access the conference hold dirs (New in v5). |
 |  ACS.EDIT_EMAIL       | Allows a user to enter and change their email address (New in v5.3.0) |
+|  ACS.READ_PRIV_EALL   | Allows a user to read private EALL messages. /X will never create such a message but some badly coded doors can do so (eg bosstop weekly) (new in 5.4.0) |
+|  ACS.READ_PRIV_ALL    | Allows a user to read private messages to ALL. /X will never create such a message but some badly coded doors can do so (eg bosstop weekly) (new in 5.4.0) |
+| ACS.OVERRIDE_TIMELIMIT | Allows a user to have unlimited daily time limit (new in 5.4.0)|
+| ACS.OVERRIDE_CHATLIMIT | Allows a user to have unlimited daily chat time limit (new in 5.4.0)|
+| ACS.NO_TIMEOUT         | User will not timeout and drop connection due to inactivity (new in 5.4.0)|
+| ACS.USER_ULSTATS       | /X will track the number of new uploads for that user since last logon and display it (new in 5.4.0)|
 
 ### AREA.\<AXSName\>.INFO
 This ICON should be placed in the ACCESS dir. It defines the Access a user has to Conferences. The same name should be placed in the ACCOUNT EDITING at "AREA NAME"
