@@ -20,7 +20,6 @@ In addition to the above machine requirements there are some features which have
 | ------------- | -------------|
 | Email notifications | AmiSSL.library is required to interface to an SMTP server in order to send email notifications |
 | Remote Shell  | fifo-handler and fifo.library is required to pipe the input and ouput to the shell handler |
-| Upload/Download | xprzmodem.library (v2.61 is the recommended version to use for best results) |
 | Optional serial locking | owndevunit.library is required to facilitate the locking process |
 
 It is recommend to install AmiExpress on a HardDrive to increase The Speed of AmiExpress and to have enough space for Uploading software on the BBS. If you only want to test the AmiExpress Version than you can install the BBS also on a DiskDrive.
