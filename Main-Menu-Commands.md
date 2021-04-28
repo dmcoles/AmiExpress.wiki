@@ -503,10 +503,12 @@ This command puts the BBS in the file receive mode, where the remote user can se
        MAIN MENU PROMPT after a message stating "No files available in this
        conference."
 
-2. If a file called BBS:CONF/UPLOADMSG.TXT exists
+2. If a file called BBS:CONF/NOUPLOADS.TXT exists this is displayed to the user and the user is returned to the main menu.
+
+3. If a file called BBS:CONF/UPLOADMSG.TXT exists
        the BBS displays that to the user.
 
-3. The BBS now calculates free disk space, the first number
+4. The BBS now calculates free disk space, the first number
        displayed, is the amount of free space on all the drives
        listed in DRIVES.DEF.INFO in BBS: directory.
 
@@ -522,22 +524,22 @@ This command puts the BBS in the file receive mode, where the remote user can se
        Currently the BBS is content to allow uploads until the
        free space in BBS:CONF/UPLOAD is less than 2,000,000 bytes.
 
-4. At this point the BBS calls the resume routine to check
+5. At this point the BBS calls the resume routine to check
        if there are any files to resume on, this works the same way
        as explained under the 'G'oodbye command.
 
-5. The BBS will then ask the user to enter the filenames of the
+6. The BBS will then ask the user to enter the filenames of the
        files he will be uploading, or he can press return alone to
        have Zmodem tell the BBS the names.  Specifying an 'A' will
        abort out of an upload altogether and drop the user back to the
        main prompt.
 
-6. If the user enters the filenames, the BBS will check to make
+7. If the user enters the filenames, the BBS will check to make
        sure they don't already exist in the conference, if not the
        BBS will ask him to enter the description for each file.
        Entering a blank line will end the description.
 
-7. Next the BBS will display:
+8. Next the BBS will display:
        (Enter) to Start, (G)oodbye after transfer, (A)bort?
        this works the same as specified in the download routines.
 
@@ -546,31 +548,31 @@ This command puts the BBS in the file receive mode, where the remote user can se
        selecting files to upload LOCAL into the BBS without starting
        the ZMODEM Transfer over the Serial In/Output.
 
-8. At this point if the user has not been added to the end of
+9. At this point if the user has not been added to the end of
        BBS:NODE{x}/UDLOG he will be.
 
-9. If the Upload is now to be started the BBS will check in the file
+10. If the Upload is now to be started the BBS will check in the file
        you specified for the FILESNOTALLOWED=<pathname> option in the NODE
        ICON. If this file is not allowed to be uploaded it will skip
        the upload.
 
-10. The BBS then displays the STATS from the transfer for all the
+11. The BBS then displays the STATS from the transfer for all the
        files.
 
-11. The users time is then credited for the uploads.
+12. The users time is then credited for the uploads.
 
-12. Next the BBS goes thru the files sent and checks to see if
+13. Next the BBS goes thru the files sent and checks to see if
        the name is longer than 12 characters, if so the BBS asks
        the user to rename the file.
 
-13. The BBS then checks to see if the user has already given
+14. The BBS then checks to see if the user has already given
        the descriptions for the file, if so it posts it accordingly.
 
-14. If the user has not already given the description for the file the BBS
+15. If the user has not already given the description for the file the BBS
        asks for the description of the file. Again giving 8 lines
        for the description.
 
-15. If the user gets disconnected while entering the description
+16. If the user gets disconnected while entering the description
        the BBS will put "LOSS CARRIER" for the description.
        and place the file in the BBS:CONF/LCFILES directory,
        along with a Comment in the <usernumber>.lc which will contain
@@ -578,7 +580,7 @@ This command puts the BBS in the file receive mode, where the remote user can se
        when he calls back. The Re-Enter description process is
        done at LOGON with the PartUploads routine.
 
-16. Once the description has been entered, the BBS checks if there
+17. Once the description has been entered, the BBS checks if there
        is a door called "FILECHECK" in the SYSCMD directory, if so it will
        be executed and this internal "FCHECK" will be used. This is
        where you can use a multiple type of file checker for all formats.
@@ -595,17 +597,17 @@ This command puts the BBS in the file receive mode, where the remote user can se
           If no external checker exists for the file then it
           will be posted with a comment "N" for non checked.
 
-17. If the archive is checked and it passes the BBS puts
+18. If the archive is checked and it passes the BBS puts
        a 'P' between the filename and filesize in the listing.
 
-18. If the archive is checked and if found bad then the BBS
+19. If the archive is checked and if found bad then the BBS
        puts a 'F' between the filename and filesize in the listing.
 
-19. If the file is not one of the above checkable file types
+20. If the file is not one of the above checkable file types
        then the BBS puts a 'N' between the filename and the
        filesize in the listing.
 
-20. Now the BBS will post the file in the listings area.  If the
+21. Now the BBS will post the file in the listings area.  If the
        user specified a '/' at the beginning of the description
        for the file, or the file failed archive check, or the
        user got disconnected then the BBS posts the file to the
@@ -615,12 +617,12 @@ This command puts the BBS in the file receive mode, where the remote user can se
        end of BBS:CONF/DIR{U} where U is the upload directory (or
        the highest directory available).
 
-21. If when the BBS goes to move the file, like to the hold
+22. If when the BBS goes to move the file, like to the hold
        directory and there is already a file in the hold with the
        same name, the BBS will add a '_' to the end of the filename
        until it can be renamed.
 
-22. Once all the file are exhausted the BBS checks to make sure
+23. Once all the file are exhausted the BBS checks to make sure
        there aren't any free floating files in the BBS:NODEx/PLAYPEN
        directory, if there are the BBS then moves the files to
        BBS:CONF/PARTUPLOAD as partially uploaded files from the
