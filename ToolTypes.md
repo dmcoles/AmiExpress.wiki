@@ -323,6 +323,10 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
  | TYPE= \<XIM \| AIM \| TIM \| IIM \| SIM \| MCI \> | tells /X which type of module it is to support:<BR>XIM = /X Standard Module<BR>AIM = Arexx Module (requires REXXDOOR in BBS:Utils directory)<BR>TIM = Traditional BBS Module (requires PARADOOR in the BBS:Utils directory)<BR>IIM = NO INTERFACE | This type of Module will SPAWN the specified MODULE and not wait on it to finish.<BR>SIM = Script BBS Module - This type will execute any normal BatchScript.<BR>MCI = MCI Commanding.|
 |  TRAPON               | This makes LOGON Output go to a Log for Error Checking.|
 |  EXPERT_MODE          | This prevents /X from displaying the menu following the execution of this door. ie. it temporarily forces expert mode (Undocumented in /X 4)
+| DOORSILENT            | Prevents the door from displaying any message or receiving any input (new in 5.4.0) - useful for doors you run as examine doors to keep the process looking minimal |
+| BANNER=<screen>       | Shows a screen file (file should live in the bbs: folder) prior to running the door (new in 5.4.0)|
+| SCRIPTCHECK           | Only applies to SIM type doors (new in 5.4.0) - /X will set the file you have specified to be +S before attempting to run the script |
+
 ### COMPUTERLIST.INFO
 This ICON tooltypes specifies the ComputerTypes which the Users can select.
 
@@ -504,7 +508,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | PASSWORD_PROMPT=\<prompt\> | Override the password prompt displayed to the user (New in v5.1.0)|
 | SHOW_CACHE_STATS | Displays the tooltype cache stats in the status window (new in v5.3.0)|
 | BGFILECHECKSTACK | Sets the stack size used for the background process used during background file checking. Defaults to 20000 but you may need to increase this if you get errors during background file checking (new in v5.3.0)|
-
+| LOG_INPUTS | Record key presses for 
 ### NODE(x)\<Directory\>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
 
@@ -624,7 +628,7 @@ This ICON tooltypes specify the XFER Protocols you want to be used for your BBS 
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
 |  TITLE.\<numb\>=\<title\> | Specifies the Title for the XFER Lib to be displayed in the BBS|
-|  LIBRARY.\<numb\>=\<library \| INTERNAL\> | Specifies the Library you want to use for the \<numb\> Title in your BBS. Use "INTERNAL" for the normal AmiExpress Internal Protocol and "FTP" (new in 5.2.0) for /X FTP Transfers|
+|  LIBRARY.\<numb\>=\<libraryL\> | Specifies the Library you want to use for the \<numb\> Title in your BBS. Use "INTERNAL" for the normal AmiExpress Internal Zmodem Protocol, "FTP" (new in 5.2.0) for /X FTP Transfers, "INTERNALYM" (new in 5.4.0) for internal Ymodem, "INTERNAL8K" (new in 5.4.0) for Zmodem with 8k blocks. |
 
 ### \<XFERLib\>.INFO
 This ICON tooltypes specify the options for for each XFERLibrary you use in your BBS system. e.g.: XPRZmodem.INFO = xprzmodem.library XPRYmodem.INFO = xprymodem.library This ICON should be placed in the BBS:Protocols/ directory.
