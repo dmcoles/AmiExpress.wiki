@@ -244,6 +244,7 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 |  FTPPORT            | Configures the main FTP port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
 |  FTPDATAPORT        | Configures the data port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
 |  HTTPPORT           | Configures the main HTTP port used for HTTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
+|  QUIET_JOIN | Makes the conference join less verbose - this applies to the initial conference rejoin and when switching confs (New in 5.4.0) 
 
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
@@ -511,7 +512,11 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | PASSWORD_PROMPT=\<prompt\> | Override the password prompt displayed to the user (New in v5.1.0)|
 | SHOW_CACHE_STATS | Displays the tooltype cache stats in the status window (new in v5.3.0)|
 | BGFILECHECKSTACK | Sets the stack size used for the background process used during background file checking. Defaults to 20000 but you may need to increase this if you get errors during background file checking (new in v5.3.0)|
-| LOG_INPUTS | Record key presses for 
+| LOG_INPUTS | Record all key presses that are captured during the running of doors on this norde (New in 5.4.0) |
+| AUTOVAL_PRESET | The number of the preset that should be applied when auto validation is applied (New in 5.4.0) see also AUTOVAL_DELAY and AUTOVAL_PASSWORD below |
+| AUTOVAL_DELAY | The number of hours after which a new user connecting to this node will be automatically validated with the preset specified (New in 5.4.0) |
+| AUTOVAL_PASSWORD | The user will be asked if they have the auto validate password during the new user process and if they enter the correct password the preset specified will be applied (New in 5.4.0) |
+
 ### NODE(x)\<Directory\>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
 
