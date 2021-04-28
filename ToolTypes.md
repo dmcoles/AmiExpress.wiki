@@ -643,7 +643,7 @@ This ICON tooltypes specify the options for for each XFERLibrary you use in your
 |  FTPHOST=\<hostname\> | Specifies the FTP host address reported back to the FTP client during transfers (New in 5.2.0) |
 |  FTPTEMP=\<dirname\> | Specifies the directory used for the shortcuts used by the FTP server during transfers - defaults to RAM: (New in 5.2.0) |
 |  HTTPHOST=\<hostname\> | Specifies the HTTP host address displayed to the user to initiate http transfers (New in 5.3.0) |
-|  HTTPTEMP=\<dirname\> | Specifies the directory used for the shortcuts used by the HTTP server during transfers - defaults to RAM: (New in 5.3.0) |
+|  HTTPTEMP=\<dirname\> | Specifies the directory used for the shortcuts used by the HTTP server during transfers - defaults to RAM: (New in 5.3.0) |  FTPAUTH | Specifies that ftp connections will require the user to log on with their bbs username and password (New in 5.4.0) |
 
 ### HYDRA.INFO
 
