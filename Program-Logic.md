@@ -201,6 +201,7 @@ That's an example of a search for a file to be displayed, once a file is found t
 
        BBS:NODE{x}/BULL
        BBS:NODE{x}/JOINCONF
+       BBS:CONF/JOINMSGBASE
        BBS:CONF/MENU
        BBS:CONF/BULL
 
@@ -225,7 +226,9 @@ NOTE: For multiple bulletins upon LOGON, a BULLBATCH script is used to display t
 
 3. If any of the conferences require real names or internet names and the user has not set them, then the bbs:RealNames screen is display (or a default prompt is displayed) and the user must enter a real name. The same process applies to internet names using the bbs:InternetNames screen.
 
-4. Initial User specific checks are made:
+4. The mailscan screen is displayed (bbs:mailscan)
+
+5. Initial User specific checks are made:
 
      1. The BBS now scans thru all the conferences that the user has access privilege to for any waiting mail. While scanning, AmiExpress will store the MSG numbers in memory until the end of the scan, at the end of the scan AmiExpress will proceed to show the user the originator of each message and then proceed to prompt the user if he/she wishes to read the mail.
 
@@ -239,9 +242,9 @@ NOTE: For multiple bulletins upon LOGON, a BULLBATCH script is used to display t
 
      2. The BBS checks to see if there are any unfinished uploads. If someone looses carrier uploading a file and calls back he will be allowed to resume his/her upload.
 
-5. Then the BBS rejoins the conference the user was in the last time he called.
+6. Then the BBS rejoins the conference the user was in the last time he called.
 
-6. It then checks the ICON BBS:CONF to see how many, if any, directories of files that specific conference has.
+7. It then checks the ICON BBS:CONF to see how many, if any, directories of files that specific conference has.
         It will check if in the ICON the NDIRS is bigger than 0. for example:
 
         NDIRS=2
@@ -250,12 +253,12 @@ This would specify that there are two file directories where files are kept. A c
 
 If this file is unavailable, the conference will have NO files available in it, meaning no uploads or downloads will be possible from it.
 
-7. If the number of directories is greater than zero, the BBS looks to see if a in the CONF ICON the Tooltype "FREEDOWNLOADS" is turned on, if so then all files in this particular conference are free to download.
+8. If the number of directories is greater than zero, the BBS looks to see if a in the CONF ICON the Tooltype "FREEDOWNLOADS" is turned on, if so then all files in this particular conference are free to download.
 
-8. Now, the BBS scans for any BBS:CONF/BULL{SEC}.TXT files in the same method as described earlier on.
+9. Now, the BBS scans for any BBS:CONF/BULL{SEC}.TXT files in the same method as described earlier on.
 
 NOTE: This works exactly like the BBS:NODE{x}/BULL files.
 
-9. After displaying the available bulletins, if the user is not in EXPERT mode, the BBS displays the available BBS:CONF/MENU{SEC}.TXT and reaches the MAIN MENU PROMPT.
+10. After displaying the available bulletins, if the user is not in EXPERT mode, the BBS displays the available BBS:CONF/MENU{SEC}.TXT and reaches the MAIN MENU PROMPT.
 
 Any command entered at the MAIN MENU PROMPT will be looked up in a BBS:Commands/BBSCmd directory. If the command is found as a module name in the directory the module will be executed. If the command cannot be found, then the command will be compared to BBS:Commands/NODE{x}CMD directory and like wise be executed if found. If the command cannot be found, then the command will be compared to BBS:Commands/CONF{x}CMD directory and like wise be executed if found. Otherwise the command will be considered an internal command and maybe any of the commands listed below.
