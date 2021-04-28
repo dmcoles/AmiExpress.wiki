@@ -42,6 +42,15 @@ Special thanks must go to the following people who have contributed to the devel
 Thanks to everyone else still active in the /X BBS community for their support. If you wish to help out with testing in the future please contact me.
 
 ---
+### Version 5.4.0
+* Optional FTP authentication
+* YMODEM and ZMODEM-8K support
+* Auto user validation based on password or time limit
+* New submenus and keyboard shortcut mode
+* multiple FTP and HTTP ports can be defined
+* Support for telnet NAWS so that /X can query your telnet client for window size
+* Bulk activate/deactivate users
+* Option to track number of new uploads in each conf since last logon for every user
 
 ### Version 5.3.0
 * Added HTTP transfer support
