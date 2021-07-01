@@ -1,3 +1,7 @@
+Ami-Express v5 and above is fully freeware and open source. 
+
+Older versions of Ami-Express were commercial The following text is relevant to those versions only.
+
 If you own a an Illegal (Cracked copy) and you use it, then consider buying the original. This will not only provide you with support etc, but will encourage the further development of Ami-Express.
 
 AmiExpress, AmiX-Net, Utilities, docs, and its source code are (c) Copyright 1993-94 by LightSpeed Technologies Inc.
