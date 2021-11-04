@@ -88,9 +88,8 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 | SHORT_DONOTMOVE   | if this tooltype is placed, then if the '/X' gadget is selected your ACP window will not move.|
 |  SYSOP_NAME= \<name\> | Specifies your name.|
 |  AESHELL | New for /X 5 - Tell ACP you want to show the AESHELL button instead of the CONFIG button (AESHELL was the default in /X3 and CONFIG was the default in /X4 |
-| NO_SAVSTATE | New in /X 5.2.0 - disables saving/loading of last users/uploads/downloads |
 | NO_CX | New for /X5 - Tells ACP you don't want ACP to be run as a commodity. The default without this tooltype is that ACP will be added as a commodity when it starts up.|
-| NO_SAVESTATE | By default (new in v5.1.0) ACP saves the last callers, uploads and downloads. This tooltype disables that feature |
+| NO_SAVESTATE | By default (new in v5.1.0) ACP saves the last callers, uploads and downloads. This tooltype disables that feature (new in 5.2.0)|
 | EXECUTE_ON_STARTUP_COMPLETE= | Execute this command line once all the nodes that are set to auto-start have started successfully (New in 5.1.0) |
 | TELNETPORT=           | Sets the port used for native telnet support (New in 5.2.0) |
 | DOSCHECKTIME=         | Sets the denial of service check time (New in 5.2.0). Used in conjunction with DOSCHECKTRIGGER to determine the number of connection attempts (DOSCHECKTRIGGER) over a given period of time in seconds (DOSCHECKTIME) that will trigger a ban for DOSBANTIME minutes. |
