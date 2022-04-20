@@ -4,10 +4,6 @@ The /X 3 source is widely distributed but has a lot of functionality missing fro
 
 Rather than messing around with C compilers on the Amiga i decided to port it to Amiga E - which is freely available and while it lacks some features that C has, it has a nice debugger and it compiles very quickly.
 
-I have been working on this for several months now and have much of the functionality from /X 4 fully working and a few extra features have been added.
-
-The hydra protocol is not supported in /X5 and there are a small number of undocumented host commands that were added into /X4 that are not implemented. Where I find doors that use these features they will be added in.
-
 There are a number of new features and/or fixes already in place in /X 5 and I am looking to the community for additional suggestions for new features.
 
 Here is a list of a few of the things improved:
@@ -42,6 +38,14 @@ Special thanks must go to the following people who have contributed to the devel
 Thanks to everyone else still active in the /X BBS community for their support. If you wish to help out with testing in the future please contact me.
 
 ---
+### Version 5.5.0
+* IEMSI support (auto login)
+* FTP Server support
+* Improved CPS display in ACP
+* XMODEM support
+* HYDRA support
+
+
 ### Version 5.4.0
 * Optional FTP authentication
 * YMODEM and ZMODEM-8K support
