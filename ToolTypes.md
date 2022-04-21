@@ -651,12 +651,9 @@ This ICON tooltypes specify the options for for each XFERLibrary you use in your
 
 ### HYDRA.INFO
 
-Note: HYDRA has not yet been implemented in /X5
+This ICON tooltype specifies the options for the hydra protocol.
 
-This ICON tooltype specifies the options for the new hydra protocol. To have this option work in express you must:
-
-1. Have the aehydra file in the Doors: directory. (The aehydra library is built into this file, so no library is needed in the Libs: dir.
-2. You must have the correct settings in the in the Hydra.Info icon. e.g.
+You must have the correct settings in the in the Hydra.Info icon. e.g.
     OPTIONS=AEHYDRA
     TXWINDOW=0
     RXWINDOW=0
