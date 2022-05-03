@@ -21,7 +21,7 @@ Making AmiExpress resident:
      RESIDENT EXPRESS BBS:EXPRESS
 ```
 
-Now to start the ACP.SERVER you should copy the ACP.CTRL & INFO FILE into the WBSTARTUP directory at your HardDisk directory.
+Now to start the ACP.SERVER you should copy the ACP & ACP.INFO FILE into the WBSTARTUP directory at your HardDisk directory.
 
 You can also start ACP from a shell but the INFO file MUST be in the same directory as ACP to have the correct settings.
 
