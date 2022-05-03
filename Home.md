@@ -14,6 +14,7 @@ Complete Run-Thru Docs for AmiExpress Professional v5.5.0
 * [[Installation of AmiExpress|Installation]]
 * [[How to install Configs|Configuration]]
 * [[How to configurate Startup|Startup Configuration]]
+* [[Setting up the /X FTP Server (New in 5.5.0) |/X FTP Server]]
 * [[All ToolTypes Information|ToolTypes]]
 * [[The Standard Documentation|Standard Documentation]]
 * [[Programlogic of AmiExpress|Program Logic]]
