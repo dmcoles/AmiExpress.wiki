@@ -95,6 +95,7 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 | DOSCHECKTIME=         | Sets the denial of service check time (New in 5.2.0). Used in conjunction with DOSCHECKTRIGGER to determine the number of connection attempts (DOSCHECKTRIGGER) over a given period of time in seconds (DOSCHECKTIME) that will trigger a ban for DOSBANTIME minutes. |
 | DOSCHECKTRIGGER=      | Configures denial of service checking. See DOSCHECKTIME (New in 5.2.0) |
 | DOSBANTIME=           | Configures denial of service checking. See DOSCHECKTIME (New in 5.2.0) |
+| FTPPORT               | Configures the global FTP port used in the new /X FTP Server (New in 5.5.0) - Allows users to connect via FTP instead of telnet |
 
 ### ACCESS.INFO
 The default access.info determines which rights are given to all users. If the permissions configured in the access level specific tooltype below include ACS.OVERRIDE_DEFAULTS option then the user specific and level specific rights will be the only rights granted to the user. IF ACS.OVERRIDE_DEFAULTS is not included then the user specific and level specific rights will be added to the default access rights to determine the users acecss rights.
@@ -241,9 +242,17 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | USERNOTES=\<dir\>          | Specifys the directory where user notes are stored and enables the user notes feature. User notes can then be entered in the account editor (New in v5.1.0)|
 | MAIL_ON_PWD_FAIL           | If a user has defined an email address on their account and an SMTP host is defined then the user will be able to get a password reset code sent to their email if they cannot remember their password and that code will allow them to reset their password to allow them to log in to the bbs (New in v5.3.0)|
 |  FTPPORT            | Configures the main FTP port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
-|  FTPDATAPORT        | Configures the data port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
+|  FTPDATAPORT        | Configures the data port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously). This is also used to configure the data ports for the new /X FTP Server in 5.5.0
 |  HTTPPORT           | Configures the main HTTP port used for HTTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
 |  QUIET_JOIN | Makes the conference join less verbose - this applies to the initial conference rejoin and when switching confs (New in 5.4.0) 
+| FILEDIZ_SYSCMD | Specify which examine door extracts the file ID. Useful if you have a timestamp door that blindly appends timestamp to the file id even if none was extracted resulting in file id with just the timestamp info and no file description |
+| DEFAULT_MENUNAME    | Sets the default main menu name. If not specified this will default to MENU (New in 5.5.0)
+| AUTOVAL_PRESET | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+| AUTOVAL_DELAY | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+| AUTOVAL_PASSWORD | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+| AUTOVAL_DELAY | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+| AUTOVAL_PASSWORD | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+|  FTPHOST=\<hostname\> | Same as FTPHOST at FTP protocol level. Specifies the FTP host address reported back to the FTP client during transfers (New in 5.5.0) |
 
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
@@ -329,6 +338,7 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
 | DOORSILENT            | Prevents the door from displaying any message or receiving any input (new in 5.4.0) - useful for doors you run as examine doors to keep the process looking minimal |
 | BANNER=<screen>       | Shows a screen file (file should live in the bbs: folder) prior to running the door (new in 5.4.0)|
 | SCRIPTCHECK           | Only applies to SIM type doors (new in 5.4.0) - /X will set the file you have specified to be +S before attempting to run the script |
+| LOG_INPUTS            | All inputs performed as part of the door execution will be logged in the callers log (new in 5.5.0) |
 
 ### COMPUTERLIST.INFO
 This ICON tooltypes specifies the ComputerTypes which the Users can select.
@@ -363,6 +373,9 @@ This Icon will specify some information about how to install the Conference. <CO
 | LOCAL_UPLOAD_PATH=  | (new in V5) forces the default ASL requester path for local uploads for this conf only |
 | NO_NEW_FILES        | (new in V5) Forces no new file scan in a similar way to NO_NEWSCAN does for emails |
 | ULPROMPT=           | This defines a message to be displayed after the prompt to enter the description when uploading files. (Previously undocumented in /X4)
+| EXCLUDE_FTP         | Conf should not be visible when connecting to the /X FTP server (New in 5.5.0)
+| FTP_DIR_DAYS        | Number of days worth of files to show for this conf when connected to the /X FTP server (New in 5.5.0)
+| NO_FTP_UPLOADS      | Uploads will not be allowed in this conference when connected via the /X FTP server (New in 5.5.0)
 
 ### \<CONF\>\<Directory\>
 
@@ -450,7 +463,7 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  FIRSTCOMMAND=      | runs the text specified using Execute() when the node is first started |
 |  FREE_RESUMING      | This tells Express to allow the FREE RESUMING of uploaded files for ALL Users in the BBS.|
 |  FTPPORT            | Configures the main FTP port used for FTP transfers (New in 5.2.0) Defaults to 10000+(node*2). In 5.4.0 and above this can be a comma separated list of values
-|  FTPDATAPORT        | Configures the data port used for FTP transfers (New in 5.2.0) Defaults to 10001+(node*2). In 5.4.0 and above this can be a comma separated list of values
+|  FTPDATAPORT        | Configures the data port used for FTP transfers (New in 5.2.0) Defaults to 10001+(node*2). In 5.4.0 and above this can be a comma separated list of values. This is also used to configure the FTP data port for the new /X FTP server in 5.5.0
 |  HTTPPORT           | Configures the main HTTP port used for HTTP transfers (New in 5.3.0) Defaults to 20000+(node*2). In 5.4.0 and above this can be a comma separated list of values
 |  HDTRANSBUFFER= \<buffers\> | HDTRANSBUFFER allows you to change the buffer size from serial to HardDisk. This option is a better alternative than using a RAMPEN because it works on a file by file basis, whereas the RAMPEN method has to wait until all uploads are complete. You may specify as many buffers as you like. The number of buffers default to 8 if this tooltype is not used. Here is a formula for determining how much memory will be allocated for transfers when the node is started:<BR>((buffers+2)*1024)*2<BR>^--- This is required due tothe double buffering. ie:<BR>HDTRANSBUFFER=20 would require 45,056 bytes of memory<BR>1. ((20+2)*1024)*2<BR>2. (22*1024)*2<BR>3. (22528)*2<BR>4. 45056|
 |  IDLENODE           | tells ACP not to start the node and wait for click.|
@@ -514,7 +527,12 @@ This Icon will specify some information about how to install the Node in AmiExpr
 | LOG_INPUTS | Record all key presses that are captured during the running of doors on this norde (New in 5.4.0) |
 | AUTOVAL_PRESET | The number of the preset that should be applied when auto validation is applied (New in 5.4.0) see also AUTOVAL_DELAY and AUTOVAL_PASSWORD below |
 | AUTOVAL_DELAY | The number of hours after which a new user connecting to this node will be automatically validated with the preset specified (New in 5.4.0) |
+| AUTOVAL_PASSWORD | The user will be asked if they have the auto validate password during the new user process and if they enter the correct password the preset specified| AUTOVAL_PRESET | The number of the preset that should be applied when auto validation is applied (New in 5.4.0) see also AUTOVAL_DELAY and AUTOVAL_PASSWORD below |
+| AUTOVAL_DELAY | The number of hours after which a new user connecting to this node will be automatically validated with the preset specified (New in 5.4.0) |
 | AUTOVAL_PASSWORD | The user will be asked if they have the auto validate password during the new user process and if they enter the correct password the preset specified will be applied (New in 5.4.0) |
+ will be applied (New in 5.4.0) |
+| DISABLE_IEMSI | Do not attempt to negotiate IEMSI login (New in 5.5.0) If this is not set you will see the string "**EMSI_IRQ8E08" displayed whenever you log in remotely| 
+| FTP | This node can be connected via the /X FTP Server (New in 5.5.0)
 
 ### NODE(x)\<Directory\>
 This ICON represents a Directory. This Directory is required to be within the BBS: directory.
@@ -635,7 +653,7 @@ This ICON tooltypes specify the XFER Protocols you want to be used for your BBS 
 | Tooltype                       | Description                                                         |
 |--------------------------------|---------------------------------------------------------------------|
 |  TITLE.\<numb\>=\<title\> | Specifies the Title for the XFER Lib to be displayed in the BBS|
-|  LIBRARY.\<numb\>=\<libraryL\> | Specifies the Library you want to use for the \<numb\> Title in your BBS. Use "INTERNAL" for the normal AmiExpress Internal Zmodem Protocol, "FTP" (new in 5.2.0) for /X FTP Transfers, "INTERNALYM" (new in 5.4.0) for internal Ymodem, "INTERNAL8K" (new in 5.4.0) for Zmodem with 8k blocks. |
+|  LIBRARY.\<numb\>=\<libraryL\> | Specifies the Library you want to use for the \<numb\> Title in your BBS. Use "INTERNAL" for the normal AmiExpress Internal Zmodem Protocol, "FTP" (new in 5.2.0) for /X FTP Transfers, "INTERNALYM" (new in 5.4.0) for internal Ymodem, "INTERNAL8K" (new in 5.4.0) for Zmodem with 8k blocks, "INTERNALXM" (new in 5.5.0) for internal Xmodem, "HYDRA" (new in 5.5.0) for Hydra |
 
 ### \<XFERLib\>.INFO
 This ICON tooltypes specify the options for for each XFERLibrary you use in your BBS system. e.g.: XPRZmodem.INFO = xprzmodem.library XPRYmodem.INFO = xprymodem.library This ICON should be placed in the BBS:Protocols/ directory.
