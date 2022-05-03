@@ -6,7 +6,7 @@
   * [[Installation of AmiExpress|Installation]]
   * [[How to install Configs|Configuration]]
   * [[How to configurate Startup|Startup Configuration]]
-  * [[Setting up the /X FTP Server|/X FTP Server]]
+  * [[Setting up the /X FTP Server|Ami-Express-FTP-Server]]
   * [[All ToolTypes Information|ToolTypes]]
   * [[The Standard Documentation|Standard Documentation]]
   * [[Programlogic of AmiExpress|Program Logic]]
