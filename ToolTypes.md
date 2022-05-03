@@ -373,9 +373,11 @@ This Icon will specify some information about how to install the Conference. <CO
 | LOCAL_UPLOAD_PATH=  | (new in V5) forces the default ASL requester path for local uploads for this conf only |
 | NO_NEW_FILES        | (new in V5) Forces no new file scan in a similar way to NO_NEWSCAN does for emails |
 | ULPROMPT=           | This defines a message to be displayed after the prompt to enter the description when uploading files. (Previously undocumented in /X4)
-| EXCLUDE_FTP         | Conf should not be visible when connecting to the /X FTP server (New in 5.5.0)
-| FTP_DIR_DAYS        | Number of days worth of files to show for this conf when connected to the /X FTP server (New in 5.5.0)
-| NO_FTP_UPLOADS      | Uploads will not be allowed in this conference when connected via the /X FTP server (New in 5.5.0)
+| EXCLUDE_FTP         | Conf should not be visible when connecting to the /X FTP server (New in 5.5.0) |
+| FTP_DIR_DAYS        | Number of days worth of files to show for this conf when connected to the /X FTP server (New in 5.5.0) |
+| NO_FTP_UPLOADS      | Uploads will not be allowed in this conference when connected via the /X FTP server (New in 5.5.0) |
+| FTPDIRNAME          | Override the directory name for this conference when displayed from FTP (useful if your conference name has a slash in it for example) (New in 5.5.0) |
+| FTP_NO_DIRLIST      | By default the FTP server displays the file list based on the /X file list. This can be slow for large numbers of files. FTP_NO_DIRLIST changes that behaviour so that it uses the actual download path folder contents to build the file list instead. This also allows you to have long filenames and subfolders accessible via FTP (New in 5.5.0) |
 
 ### \<CONF\>\<Directory\>
 
