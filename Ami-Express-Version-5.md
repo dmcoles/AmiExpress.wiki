@@ -40,7 +40,7 @@ Thanks to everyone else still active in the /X BBS community for their support. 
 ---
 ### Version 5.5.0
 * IEMSI support (auto login)
-* FTP Server support (see [[Setting up the /X FTP Server|Ami-Express-FTP-Server]])
+* FTP Direct Server support (see [[Setting up the /X FTP Server|Ami-Express-FTP-Server]])
 * Improved CPS display in ACP
 * XMODEM support
 * HYDRA support
