@@ -1,14 +1,14 @@
-Version 5.5.0 of Ami-Express has introduced a new FTP Server capability.
+Version 5.5.0 of Ami-Express has introduced a new FTP Direct Server capability.
 
-The new FTP server is different to the previous FTP capability which was implemented as a transfer protocol and was only started at upload/download time and still required the user to connect via traditional telnet method.
+The new FTP Direct server is different to the previous FTP capability which was implemented as a transfer protocol and was only started at upload/download time and still required the user to connect via traditional telnet method.
 
-The new FTP server allows the user to log on purely via FTP using their normal /X username and password. Initially they will see a list of conferences displayed as directories and then within those conferences they will see a file list built up from the actual files uploaded to the bbs.
+The FTP Direct server allows the user to log on purely via FTP using their normal /X username and password. Initially they will see a list of conferences displayed as directories and then within those conferences they will see a file list built up from the actual files uploaded to the bbs.
 
-To enable the FTP functionality the sysop needs to specify a FTPPORT in the ACP.info and which nodes should be used for FTP connections by putting FTP tooltype in each node<x>.info - this is a similar approach to that used when setting up native telnet.
+To enable the FTP Direct functionality the sysop needs to specify a FTPPORT in the ACP.info and which nodes should be used for FTP connections by putting FTP tooltype in each node<x>.info - this is a similar approach to that used when setting up native telnet.
 
 The sysop should also specify FTPDATAPORT in either bbsconfig.info or in relevant node<x>.info files. This tooltype is shared with the old FTP protocol system but this should not be a problem. You will need to specify a list of data ports so that when multiple users are connected the system is still able to function. Make sure you specify enough ports according to however many nodes you have.
 
-This is the minimal setup required to get ftp server access up and running.
+This is the minimal setup required to get FTP  Direct server access up and running.
 
 There are additional configuration options to control which confs can be accessed via ftp, how many days worth of files are displayed, whether uploads are allowed via ftp in each conf and whether the file listings are built from the actual conference download path folder contents or from the conference file listings.
 
