@@ -11,7 +11,7 @@ To install AmiExpress you must have the following things:
 * a Amiga Model (500/600/1000/1200/2000/2500/3000/4000)
 * the installed Version of Kickstart V2.0 (Soft or Hardware Version)
 * at least 2 MB free Space to be able to get uploads
-* Minimum of 2MB of RAM to run a single node - 4MB for Multiple nodes. Recommended 8mb+ of RAM
+* Minimum of 2MB of RAM to run a single node - Recommended 8mb+ of RAM. Each node requires roughly about an extra 1MB although this can be reduced if you make Express resident.
 * the installed .INFO Files in the directories.
 
 In addition to the above machine requirements there are some features which have additional requirements
