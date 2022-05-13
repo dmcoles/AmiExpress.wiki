@@ -7,7 +7,6 @@ To install AmiExpress you must have the following things:
 
 ### Machine Requirements
 * The Workbench should be installed to run ACP
-* a stack of at least 50000 bytes
 * a Amiga Model (500/600/1000/1200/2000/2500/3000/4000)
 * the installed Version of Kickstart V2.0 (Soft or Hardware Version)
 * at least 2 MB free Space to be able to get uploads
