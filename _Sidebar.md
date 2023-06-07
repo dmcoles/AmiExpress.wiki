@@ -11,6 +11,7 @@
   * [[The Standard Documentation|Standard Documentation]]
   * [[Programlogic of AmiExpress|Program Logic]]
   * [[Main Menu Commands|Main Menu Commands]]
+  * [[SysCmd Documentation|SysCmd Documentation]]
   * [[AmiExpress HOST Addresses|Host Addresses]]
   * [[MCI imbedded Control Sequence|Mci Control Sequences]]
   * [[Connecting to QWK and FTN message networks|External Message Networks]]
