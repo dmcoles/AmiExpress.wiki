@@ -1,5 +1,6 @@
-Copyright (c) 1993-94  LightSpeed Technologies Inc. All Rights Reserved
-<BR/>V5.x Copyright (c)2018-2022 Darren Coles
+(c)1989-91 Mike Thomas, Synthetic Technologies
+<BR/>(c)1993-94 LightSpeed Technologies Inc. All Rights Reserved
+<BR/>V5.x Copyright (c)2018-2023 Darren Coles
 
 Complete Run-Thru Docs for AmiExpress Professional v5.5.0
 
