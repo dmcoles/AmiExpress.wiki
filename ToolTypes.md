@@ -471,7 +471,6 @@ This Icon will specify some information about how to install the Node in AmiExpr
 |  IDLENODE           | tells ACP not to start the node and wait for click.|
 |  KEEP_UPLOAD_CREDIT= \<numb\> | specifies the user which upload credit will be kept if he downloaded something. Can have 1 of 2 values '0' or '1'. There meaning is as follows:<BR>'0' = Do not penalize a user 'time' for uploads.<BR>'1' = Do not penalize a user 'time' for uploads and give them an additional %50 time increase to the remaining time on-line.|
 |  MAILSCAN_PROMPT    | prompts the user as to whether they wish to scan for new messages and files |
-|  MAX_MSG_LEN        | controls the maximum message length (in lines) that can be entered on this node. The default is 800 lines |
 |  MAX_MSG_QUE        | this allows you to specify the maximum number of messages (olm/chat) that can be queued to that node. Anything that is sent after the maximum will be ignored. If this tooltype is not specified then express defaults to 5.|
 |  NAME_PROMPT=       | This tooltype lets you specify the prompt to use for the LOGON procedure.|
 |  NEWUSER_PASSWORD=  | tells ACP that a user is required to enter the specified password prior to join as a new user.|
