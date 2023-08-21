@@ -333,7 +333,7 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
  | QUICKMODE           | This simply tells AmiExpress not to run the Module in question if the user has logged onto the BBS using the QUICK LOGON option.|
  | STACK= \<numb\>        | tells /X the stacksize to use when launching this module. Default is 4096. |
  | TYPE= \<XIM \| AIM \| TIM \| IIM \| SIM \| MCI \> | tells /X which type of module it is to support:<BR>XIM = /X Standard Module<BR>AIM = Arexx Module (requires REXXDOOR in BBS:Utils directory)<BR>TIM = Traditional BBS Module (requires PARADOOR in the BBS:Utils directory)<BR>IIM = NO INTERFACE | This type of Module will SPAWN the specified MODULE and not wait on it to finish.<BR>SIM = Script BBS Module - This type will execute any normal BatchScript.<BR>MCI = MCI Commanding.|
-|  TRAPON               | This makes LOGON Output go to a Log for Error Checking.|
+|  TRAPON               | This makes Output go to a Log for Error Checking.|
 |  EXPERT_MODE          | This prevents /X from displaying the menu following the execution of this door. ie. it temporarily forces expert mode (Undocumented in /X 4)
 | DOORSILENT            | Prevents the door from displaying any message or receiving any input (new in 5.4.0) - useful for doors you run as examine doors to keep the process looking minimal |
 | BANNER=<screen>       | Shows a screen file (file should live in the bbs: folder) prior to running the door (new in 5.4.0)|
