@@ -567,7 +567,7 @@ This ICON should be placed in the NODE<x> directory and specifies the Window Pre
 |  WINDOW.HEIGHT=\<numb\> | Specifies the HEIGHT of the Node Window.|
 |  WINDOW.STATBAR       | This turns on the STATBAR in the Node Window|
 |  WINDOW.ICONIFIED     | Specifies if you want to have the Node Window ICONIFIED if you start the ACP.CTRL.|
-|  WINDOW.TO_FRONT      | Specifies if you want the Node Window to pop up automatically when starting ACP.|
+|  WINDOW.TO_FRONT      | Specifies if you want the Node Window to pop to the front each time there is a connection on this node (unless the screen is closed).|
 |  WINDOW.PUBSCREEN=    | (new in v5) opens this one on the spamed public screen, creates the public screen if it does not exist, specify an empty string to open the node window on the default public screen.|
 |  WINDOW.DISPLAYID=    | (new in v5) allows you to open the node screen on any monitor in any mode.|
 
