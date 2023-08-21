@@ -562,8 +562,8 @@ This ICON should be placed in the NODE<x> directory and specifies the Window Pre
 |--------------------------------|---------------------------------------------------------------------|
 |  WINDOW.NUM_COLORS=   | Specifies the Number of Colors you want to have for the Node Window.|
 |  WINDOW.INTERLACE=    | Specifies that you want to have this window in HighRes-Interlace Mode.|
-|  WINDOW.LEFTEDGE=     | Specifies the beginning of the Node Window in the Left Edge.|
-|  WINDOW.TOPEDGE=      | Specifies the beginning of the Node Window in the Top Edge.|
+|  WINDOW.LEFTEDGE=     | Specifies the Left Edge of the Node Window.|
+|  WINDOW.TOPEDGE=      | Specifies the Top Edge of the Node Window.|
 |  WINDOW.WIDTH=\<numb\>  | Specifies the WIDTH of the Node Window.|
 |  WINDOW.HEIGHT=\<numb\> | Specifies the HEIGHT of the Node Window.|
 |  WINDOW.STATBAR       | This turns on the STATBAR in the Node Window|
