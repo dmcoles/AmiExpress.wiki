@@ -39,7 +39,7 @@ Thanks to everyone else still active in the /X BBS community for their support. 
 
 ---
 ### Version 5.6.0
-* Improved passdword encryption
+* Improved password encryption
 * MUI Based Setup Tool
 * Full Installer based install process
 
