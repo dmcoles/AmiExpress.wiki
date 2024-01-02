@@ -38,6 +38,11 @@ Special thanks must go to the following people who have contributed to the devel
 Thanks to everyone else still active in the /X BBS community for their support. If you wish to help out with testing in the future please contact me.
 
 ---
+### Version 5.6.0
+* Improved passdword encryption
+* MUI Based Setup Tool
+* Full Installer based install process
+
 ### Version 5.5.0
 * IEMSI support (auto login)
 * FTP Direct Server support (see [[Setting up the /X FTP Server|Ami-Express-FTP-Server]])
