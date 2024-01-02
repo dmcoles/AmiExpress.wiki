@@ -1,8 +1,8 @@
 (c)1989-91 Mike Thomas, Synthetic Technologies
 <BR/>(c)1993-94 LightSpeed Technologies Inc. All Rights Reserved
-<BR/>V5.x Copyright (c)2018-2023 Darren Coles
+<BR/>V5.x Copyright (c)2018-2024 Darren Coles
 
-Complete Run-Thru Docs for AmiExpress Professional v5.5.0
+Complete Run-Thru Docs for AmiExpress Professional v5.6.0
 
 ## Ami-Express BBS Software Documentation
 
