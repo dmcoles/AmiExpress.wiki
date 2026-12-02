@@ -47,6 +47,9 @@ Thanks to everyone else still active in the /X BBS community for their support. 
 * Improved memory handling
 * new message list viewer
 * improved call log viewer
+* buffered i/o calls
+
+
 
 ### Version 5.6.0
 * Improved password encryption
