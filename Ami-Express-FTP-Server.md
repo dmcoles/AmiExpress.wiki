@@ -8,6 +8,8 @@ To enable the FTP Direct functionality the sysop needs to specify a FTPPORT in t
 
 The sysop should also specify FTPDATAPORT in either bbsconfig.info or in relevant node<x>.info files. This tooltype is shared with the old FTP protocol system but this should not be a problem. You will need to specify a list of data ports so that when multiple users are connected the system is still able to function. Make sure you specify enough ports according to however many nodes you have.
 
+Starting with Ami-Express 5.7.0 it is also possible to specify the data port (FTPDATAPORT) in ACP.info and then the data port is managed by ACP instead of by each node individually. This means that ACP will open that port at startup and correctly manage any incoming connections to that port and pass them onto the relevant node much the same way as it does for the main ftp command port.
+
 This is the minimal setup required to get FTP  Direct server access up and running.
 
 There are additional configuration options to control which confs can be accessed via ftp, how many days worth of files are displayed, whether uploads are allowed via ftp in each conf and whether the file listings are built from the actual conference download path folder contents or from the conference file listings.
