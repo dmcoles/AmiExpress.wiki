@@ -1,4 +1,4 @@
-To run AmiExpress you need a lot of ICONS contained in differentdirectories. These ICONS contain much of information to run /X.
+To run AmiExpress you need a lot of ICONS contained in different directories. These ICONS contain much of information to run /X.
 
 This Information are stored as TOOLTYPES. Now I will list for you all needed ICONS and the TOOLTYPES for it. To change the configuration of your BBS you should click on the icon and go with the right mousebutton to the workbench menu to view the information of the ICON. There you will find the TOOLTYPES to configurate your personal AmiExpress. For more information look at the example icons on disk.
 
@@ -95,7 +95,8 @@ This ICON only represents the definition to ACP, and required data for the BBS t
 | DOSCHECKTIME=         | Sets the denial of service check time (New in 5.2.0). Used in conjunction with DOSCHECKTRIGGER to determine the number of connection attempts (DOSCHECKTRIGGER) over a given period of time in seconds (DOSCHECKTIME) that will trigger a ban for DOSBANTIME minutes. |
 | DOSCHECKTRIGGER=      | Configures denial of service checking. See DOSCHECKTIME (New in 5.2.0) |
 | DOSBANTIME=           | Configures denial of service checking. See DOSCHECKTIME (New in 5.2.0) |
-| FTPPORT               | Configures the global FTP port used in the new /X FTP Server (New in 5.5.0) - Allows users to connect via FTP instead of telnet |
+| FTPPORT=              | Configures the global FTP port used in the new /X FTP Server (New in 5.5.0) - Allows users to connect via FTP instead of telnet |
+| FTPDATAPORT=           | Enables ACP to manage the ftp data port connections through a single port for all nodes (New in 5.7.0)|
 
 ### ACCESS.INFO
 The default access.info determines which rights are given to all users. If the permissions configured in the access level specific tooltype below include ACS.OVERRIDE_DEFAULTS option then the user specific and level specific rights will be the only rights granted to the user. IF ACS.OVERRIDE_DEFAULTS is not included then the user specific and level specific rights will be added to the default access rights to determine the users acecss rights.
@@ -241,18 +242,17 @@ This ICON tooltype controls bbs level options. Many of the settings relate to th
 | HOLD_ACCESS_LEVEL=         | Specifies the access level necessary to access the conference hold dirs. default value is 201. This access can also be granted by giving the ACS.HOLD_ACCESS permission |
 | USERNOTES=\<dir\>          | Specifys the directory where user notes are stored and enables the user notes feature. User notes can then be entered in the account editor (New in v5.1.0)|
 | MAIL_ON_PWD_FAIL           | If a user has defined an email address on their account and an SMTP host is defined then the user will be able to get a password reset code sent to their email if they cannot remember their password and that code will allow them to reset their password to allow them to log in to the bbs (New in v5.3.0)|
-|  FTPPORT            | Configures the main FTP port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
-|  FTPDATAPORT        | Configures the data port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously). This is also used to configure the data ports for the new /X FTP Server in 5.5.0
-|  HTTPPORT           | Configures the main HTTP port used for HTTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
+|  FTPPORT=           | Configures the main FTP port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
+|  FTPDATAPORT=       | Configures the data port used for FTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously). This is also used to configure the data ports for the new /X FTP Server in 5.5.0
+|  HTTPPORT=          | Configures the main HTTP port used for HTTP transfers. This can be a comma separated list (New in 5.4.0 - this had to be configured for each node previously)
+|  MAX_FTP_CONNECTIONS=     | Configures the maximum number of connections that is allowed at the same time for a user. If a user attempts to make more than this number of connections at the same time they will be rejected. Defaults to 5 - New in 5.5.0 |
 |  QUIET_JOIN | Makes the conference join less verbose - this applies to the initial conference rejoin and when switching confs (New in 5.4.0) 
-| FILEDIZ_SYSCMD | Specify which examine door extracts the file ID. Useful if you have a timestamp door that blindly appends timestamp to the file id even if none was extracted resulting in file id with just the timestamp info and no file description |
-| DEFAULT_MENUNAME    | Sets the default main menu name. If not specified this will default to MENU (New in 5.5.0)
-| AUTOVAL_PRESET | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
-| AUTOVAL_DELAY | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
-| AUTOVAL_PASSWORD | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
-| AUTOVAL_DELAY | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
-| AUTOVAL_PASSWORD | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
-|  FTPHOST=\<hostname\> | Same as FTPHOST at FTP protocol level. Specifies the FTP host address reported back to the FTP client during transfers (New in 5.5.0) |
+| FILEDIZ_SYSCMD= | Specify which examine door extracts the file ID. Useful if you have a timestamp door that blindly appends timestamp to the file id even if none was extracted resulting in file id with just the timestamp info and no file description |
+| DEFAULT_MENUNAME=    | Sets the default main menu name. If not specified this will default to MENU (New in 5.5.0)
+| AUTOVAL_PRESET= | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+| AUTOVAL_DELAY= | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+| AUTOVAL_PASSWORD= | same as corresponding tooltype at Node info level but for all nodes (New in 5.5.0)|
+| FTPHOST=\<hostname\> | Same as FTPHOST at FTP protocol level. Specifies the FTP host address reported back to the FTP client during transfers (New in 5.5.0) |
 
 ### COMMANDS\<Directory\>
 This ICON only represents a Directory. This Directory is required to be within the BBS: directory.
@@ -331,7 +331,7 @@ This ICON defines a MODULE for /X. The Name of the \<module\> should be the same
  | RESIDENT            | This indicates that the file we will be executing is a resident command and should not be prefixed with its path and /X should not check for its existence before it is executed. (Previously undocumented in /X 4)
  | QUICKMODE           | This simply tells AmiExpress not to run the Module in question if the user has logged onto the BBS using the QUICK LOGON option.|
  | STACK= \<numb\>        | tells /X the stacksize to use when launching this module. Default is 4096. |
- | TYPE= \<XIM \| AIM \| TIM \| IIM \| SIM \| MCI \> | tells /X which type of module it is to support:<BR>XIM = /X Standard Module<BR>AIM = Arexx Module (requires REXXDOOR in BBS:Utils directory)<BR>TIM = Traditional BBS Module (requires PARADOOR in the BBS:Utils directory)<BR>IIM = NO INTERFACE | This type of Module will SPAWN the specified MODULE and not wait on it to finish.<BR>SIM = Script BBS Module - This type will execute any normal BatchScript.<BR>MCI = MCI Commanding.|
+ | TYPE= \<XIM \| AIM \| TIM \| IIM \| SIM \| CLI \| MCI \> | tells /X which type of module it is to support:<BR>XIM = /X Standard Module<BR>AIM = Arexx Module (requires REXXDOOR in BBS:Utils directory)<BR>TIM = Traditional BBS Module (requires PARADOOR in the BBS:Utils directory)<BR>IIM = NO INTERFACE  This type of Module will SPAWN the specified MODULE and not wait on it to finish.<BR>SIM = Script BBS Module - This type will execute any normal BatchScript.<BR>MCI = MCI Commanding.<BR>CLI = CLI based BBS Module standard input and output are redirected to Ami-Express (requires fifo.library and fifo-handler to be installed).|
 |  TRAPON               | This makes Output go to a Log for Error Checking.|
 |  EXPERT_MODE          | This prevents /X from displaying the menu following the execution of this door. ie. it temporarily forces expert mode (Undocumented in /X 4)
 | DOORSILENT            | Prevents the door from displaying any message or receiving any input (new in 5.4.0) - useful for doors you run as examine doors to keep the process looking minimal |
@@ -666,6 +666,7 @@ This ICON tooltypes specify the options for for each XFERLibrary you use in your
 |  FTPTEMP=\<dirname\> | Specifies the directory used for the shortcuts used by the FTP server during transfers - defaults to RAM: (New in 5.2.0) |
 |  HTTPHOST=\<hostname\> | Specifies the HTTP host address displayed to the user to initiate http transfers (New in 5.3.0) |
 |  HTTPTEMP=\<dirname\> | Specifies the directory used for the shortcuts used by the HTTP server during transfers - defaults to RAM: (New in 5.3.0) |  FTPAUTH | Specifies that ftp connections will require the user to log on with their bbs username and password (New in 5.4.0) |
+| FREE_SPACE_CHECK | Enables zmodem free space checking. If there is not enough space in the planpen area for the file being uploaded it will be skipped (New n 5.7.0) |
 
 ### HYDRA.INFO
 
