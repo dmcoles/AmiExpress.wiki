@@ -40,6 +40,14 @@ Special thanks must go to the following people who have contributed to the devel
 Thanks to everyone else still active in the /X BBS community for their support. If you wish to help out with testing in the future please contact me.
 
 ---
+### Version 5.7.0
+* Multi-threaded FTP access
+* Support for CLI doors
+* MUI Based User Editor
+* Improved memory handling
+* new message list viewer
+* improved call log viewer
+
 ### Version 5.6.0
 * Improved password encryption
 * MUI Based Setup Tool
