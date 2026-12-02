@@ -5,3 +5,6 @@ It is recommended to start with either a partition or an assign BBS: which is wh
 ACP can be launched either from WBStartup, Manually or from S:User-Startup. Express would normally be copied to the root of your BBS: but can actually be configured to run from any location.
 
 Ami-Express relies heavily on configuration files that drive the way the software operates. This will be described in the next section.
+
+It is recommended to use the provided installer if you are setting up Ami-Express for the first time as this will install everything
+needed to get started and give you a fully functional bbs setup.
