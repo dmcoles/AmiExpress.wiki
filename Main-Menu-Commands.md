@@ -377,6 +377,13 @@ If the Option "RELATIVE_CONFERENCES" is turned on in the CONF.DEF ICON the BBS w
 
 Displays the JoinMsgBase{sec}.txt file and allows the user to select a new message base to join.
 
+####   [ L ] - List messages:
+Displays the list of messages for this conference allowing the user to page through the list, filter the list and view the individual messages.
+
+####   [ LR ] - List messages reverse:
+
+Displays the list of messages for this conference in reverse, allowing the user to page through the list, filter the list and view the individual messages.
+
 ####   [ M ] - Mode Select:
 
 This command switches between ANSI color output or Plain Monochrome output on the users end.  When ANSI is on, the BBS tries to display files that have the extension by default. The normal plain (.TXT) files are reverted to if extension  files are not found.
