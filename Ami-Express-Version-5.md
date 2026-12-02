@@ -26,6 +26,8 @@ Here is a list of a few of the things improved:
 * [OwnDevUnit.library support for locking/releasing serial devices](ToolTypes#nodexinfo-1)
 * [Kalacon.device (or any other) replacement console device support](ToolTypes#nodexinfo-1)
 * ACP and Express will be started as commodities (unless disabled in the configuration for ACP or the node)
+* MUI Based configuration editor and user editor
+* Full FTP capability
 
 ---
 
